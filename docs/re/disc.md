@@ -13,6 +13,17 @@ marked verified here and in text.md / graphics.md.
 | `ENDING.STR` | 20971520 | all zeros, referenced nowhere (**verified**); looks like padding |
 | `VOICE.DAT`, `BGMALL.XA` | - | XA audio |
 
+## Disc rebuild (verified)
+
+`python -X utf8 tools/build.py --identity` verifies the BIN against `rom.sha1`, unpacks the single track
+in a fresh `work/disc-*/` directory and repacks it with mkpsxiso 2.30. All 262,605 raw sectors match byte
+for byte. Keep the generated layout, including the mixed sectors, data-mode `ENDING.STR` and final 150
+dummy sectors. The cue points to the new BIN and retains track 01 MODE2/2352 at 00:00:00.
+
+Apply future changes to the staged `tree/` before packing in normal builds only. The persistent
+`work/disc/` tree is for analysis. The identity check runs through `tests/test_rom.py` and leaves
+`build/` alone.
+
 ## DATAFILE.DAT index (verified)
 u16 pairs (start sector, sector count) right after the string `\DATAFILE.DAT;1` in the EXE; 2048-byte sectors. The
 1433 pairs are contiguous and cover all 24101 sectors. The table ends at EXE offset 0x3C00. A grown entry means
