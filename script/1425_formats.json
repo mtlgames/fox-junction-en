@@ -1,0 +1,156 @@
+[
+ {
+  "id": "1425_0008c",
+  "offset": 140,
+  "max": 24,
+  "ptr": [],
+  "box": "menu_format",
+  "jp": "%s．%s　を消します　　　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1425_000a8",
+  "offset": 168,
+  "max": 18,
+  "ptr": [],
+  "box": "menu_format",
+  "jp": "%s　を　　　　　　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1425_000bc",
+  "offset": 188,
+  "max": 18,
+  "ptr": [],
+  "box": "menu_format",
+  "jp": "%s　に写します　　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1425_000d0",
+  "offset": 208,
+  "max": 24,
+  "ptr": [],
+  "box": "menu_format",
+  "jp": "%s．%s　　　　　　　　　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1425_000ec",
+  "offset": 236,
+  "max": 20,
+  "ptr": [],
+  "box": "menu_format",
+  "jp": "　　%s%s　　%s%s　　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1425_00104",
+  "offset": 260,
+  "max": 20,
+  "ptr": [],
+  "box": "menu_format",
+  "jp": "すか？　%s%s　%s%s　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1425_0011c",
+  "offset": 284,
+  "max": 8,
+  "ptr": [],
+  "box": "menu_format",
+  "jp": "%s．%s　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1425_00128",
+  "offset": 296,
+  "max": 16,
+  "ptr": [],
+  "box": "menu_format",
+  "jp": "%s．ＮＯＤＡＴＡ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1425_0013c",
+  "offset": 316,
+  "max": 26,
+  "ptr": [],
+  "box": "menu_format",
+  "jp": "%s%s：%s%s｜%s｜%s%s%s%s%s",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1425_00158",
+  "offset": 344,
+  "max": 32,
+  "ptr": [],
+  "box": "menu_format",
+  "jp": "－－：－－｜・・・・｜－－－－－",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1425_0017c",
+  "offset": 380,
+  "max": 32,
+  "ptr": [],
+  "box": "menu_format",
+  "jp": "ます（必要ブロック１　空き%s%s）",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1425_001b4",
+  "offset": 436,
+  "max": 18,
+  "ptr": [],
+  "box": "ranking_format",
+  "jp": "総クリア回数%s%s%s",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1425_001c8",
+  "offset": 456,
+  "max": 24,
+  "ptr": [],
+  "box": "ranking_format",
+  "jp": "　%s．　%s%s：%s%s　%s　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1425_001e4",
+  "offset": 484,
+  "max": 24,
+  "ptr": [],
+  "box": "ranking_format",
+  "jp": "　%s．　%s%s%s%s%s　%s　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ }
+]

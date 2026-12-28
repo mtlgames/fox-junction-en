@@ -1,0 +1,101 @@
+[
+ {
+  "id": "1429_01070",
+  "offset": 4208,
+  "max": 2,
+  "ptr": [],
+  "box": "part_code",
+  "jp": "Ｊ",
+  "en": "",
+  "status": "lookup",
+  "notes": ""
+ },
+ {
+  "id": "1429_01076",
+  "offset": 4214,
+  "max": 2,
+  "ptr": [],
+  "box": "part_code",
+  "jp": "Ｌ",
+  "en": "",
+  "status": "lookup",
+  "notes": ""
+ },
+ {
+  "id": "1429_0107c",
+  "offset": 4220,
+  "max": 2,
+  "ptr": [],
+  "box": "part_code",
+  "jp": "Ｓ",
+  "en": "",
+  "status": "lookup",
+  "notes": ""
+ },
+ {
+  "id": "1429_01082",
+  "offset": 4226,
+  "max": 2,
+  "ptr": [],
+  "box": "part_code",
+  "jp": "Ｈ",
+  "en": "",
+  "status": "lookup",
+  "notes": ""
+ },
+ {
+  "id": "1429_01088",
+  "offset": 4232,
+  "max": 4,
+  "ptr": [],
+  "box": "part_code",
+  "jp": "ＣＫ",
+  "en": "",
+  "status": "lookup",
+  "notes": ""
+ },
+ {
+  "id": "1429_0108e",
+  "offset": 4238,
+  "max": 2,
+  "ptr": [],
+  "box": "part_code",
+  "jp": "Ｐ",
+  "en": "",
+  "status": "lookup",
+  "notes": ""
+ },
+ {
+  "id": "1429_01094",
+  "offset": 4244,
+  "max": 2,
+  "ptr": [],
+  "box": "part_code",
+  "jp": "Ｔ",
+  "en": "",
+  "status": "lookup",
+  "notes": ""
+ },
+ {
+  "id": "1429_0109c",
+  "offset": 4252,
+  "max": 20,
+  "ptr": [],
+  "box": "digits",
+  "jp": "０１２３４５６７８９",
+  "en": "",
+  "status": "lookup",
+  "notes": ""
+ },
+ {
+  "id": "1429_010b0",
+  "offset": 4272,
+  "max": 128,
+  "ptr": [],
+  "box": "compass",
+  "jp": "北東東南北東東南　北　東　北　東西北北東西北北東　西　北　西　北南西西北南西西北　南　西　南　西東南南西東南南西　東　南　東　南",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ }
+]

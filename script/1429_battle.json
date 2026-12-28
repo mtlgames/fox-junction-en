@@ -1,0 +1,1951 @@
+[
+ {
+  "id": "1429_61d20",
+  "offset": 400672,
+  "max": 8,
+  "ptr": [
+   399768
+  ],
+  "box": "battle",
+  "jp": "開発中！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61d2c",
+  "offset": 400684,
+  "max": 78,
+  "ptr": [
+   399764
+  ],
+  "box": "battle",
+  "jp": "プレイありがとうございます[n]今回のバージョンはここまでです[n]製品版をお楽しみに",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61d80",
+  "offset": 400768,
+  "max": 32,
+  "ptr": [],
+  "box": "transfer_pad",
+  "jp": "　　　　　　　　　　　　　　　　",
+  "en": "",
+  "status": "padding",
+  "notes": ""
+ },
+ {
+  "id": "1429_61da0",
+  "offset": 400800,
+  "max": 22,
+  "ptr": [
+   399772
+  ],
+  "box": "transfer",
+  "jp": "  ＠転送する  ＄しない",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61dbc",
+  "offset": 400828,
+  "max": 28,
+  "ptr": [],
+  "box": "transfer",
+  "jp": "　＠セーブして転送　＄しない",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61ddc",
+  "offset": 400860,
+  "max": 22,
+  "ptr": [],
+  "box": "transfer",
+  "jp": "　＠上昇する　＄しない",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61df8",
+  "offset": 400888,
+  "max": 8,
+  "ptr": [
+   399776
+  ],
+  "box": "battle",
+  "jp": "を入手！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61e04",
+  "offset": 400900,
+  "max": 28,
+  "ptr": [
+   399780
+  ],
+  "box": "battle",
+  "jp": "持ち物がいっぱいで取れない！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61e24",
+  "offset": 400932,
+  "max": 10,
+  "ptr": [
+   399784
+  ],
+  "box": "battle",
+  "jp": "パルゼーマ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61e34",
+  "offset": 400948,
+  "max": 12,
+  "ptr": [
+   399788
+  ],
+  "box": "battle",
+  "jp": "パルガゼーマ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61e44",
+  "offset": 400964,
+  "max": 14,
+  "ptr": [
+   399792
+  ],
+  "box": "battle",
+  "jp": "パルメガゼーマ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61e58",
+  "offset": 400984,
+  "max": 10,
+  "ptr": [
+   399796
+  ],
+  "box": "battle",
+  "jp": "パルエスト",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61e68",
+  "offset": 401000,
+  "max": 12,
+  "ptr": [
+   399800
+  ],
+  "box": "battle",
+  "jp": "パルガエスト",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61e78",
+  "offset": 401016,
+  "max": 14,
+  "ptr": [
+   399804
+  ],
+  "box": "battle",
+  "jp": "パルメガエスト",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61e8c",
+  "offset": 401036,
+  "max": 10,
+  "ptr": [
+   399808
+  ],
+  "box": "battle",
+  "jp": "ギアゼーマ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61e9c",
+  "offset": 401052,
+  "max": 12,
+  "ptr": [
+   399812
+  ],
+  "box": "battle",
+  "jp": "ギアガゼーマ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61eac",
+  "offset": 401068,
+  "max": 14,
+  "ptr": [
+   399816
+  ],
+  "box": "battle",
+  "jp": "ギアメガゼーマ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61ec0",
+  "offset": 401088,
+  "max": 14,
+  "ptr": [
+   399820
+  ],
+  "box": "battle",
+  "jp": "ＺＰアクティフ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61ed4",
+  "offset": 401108,
+  "max": 14,
+  "ptr": [
+   399824
+  ],
+  "box": "battle",
+  "jp": "ＨＰアクティフ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61ee8",
+  "offset": 401128,
+  "max": 10,
+  "ptr": [
+   399828
+  ],
+  "box": "battle",
+  "jp": "メガゼスト",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61ef8",
+  "offset": 401144,
+  "max": 8,
+  "ptr": [
+   399832
+  ],
+  "box": "battle",
+  "jp": "Ｋエスト",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61f04",
+  "offset": 401156,
+  "max": 10,
+  "ptr": [
+   399836
+  ],
+  "box": "battle",
+  "jp": "Ｋガエスト",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61f14",
+  "offset": 401172,
+  "max": 12,
+  "ptr": [
+   399840
+  ],
+  "box": "battle",
+  "jp": "Ｋメガエスト",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61f24",
+  "offset": 401188,
+  "max": 12,
+  "ptr": [
+   399844
+  ],
+  "box": "battle",
+  "jp": "エストラゴン",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61f34",
+  "offset": 401204,
+  "max": 12,
+  "ptr": [
+   399848
+  ],
+  "box": "battle",
+  "jp": "メガフォート",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61f44",
+  "offset": 401220,
+  "max": 12,
+  "ptr": [
+   399852
+  ],
+  "box": "battle",
+  "jp": "メガウォール",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61f54",
+  "offset": 401236,
+  "max": 16,
+  "ptr": [
+   399856
+  ],
+  "box": "battle",
+  "jp": "ＺＰアクティフＰ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61f68",
+  "offset": 401256,
+  "max": 16,
+  "ptr": [
+   399860
+  ],
+  "box": "battle",
+  "jp": "ＨＰアクティフＰ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61f7c",
+  "offset": 401276,
+  "max": 12,
+  "ptr": [
+   399864
+  ],
+  "box": "battle",
+  "jp": "シールドギア",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61f8c",
+  "offset": 401292,
+  "max": 10,
+  "ptr": [
+   399868
+  ],
+  "box": "battle",
+  "jp": "ライフギア",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61f9c",
+  "offset": 401308,
+  "max": 10,
+  "ptr": [
+   399872
+  ],
+  "box": "battle",
+  "jp": "スナイプス",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61fac",
+  "offset": 401324,
+  "max": 8,
+  "ptr": [
+   399876
+  ],
+  "box": "battle",
+  "jp": "ヴェノム",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61fb8",
+  "offset": 401336,
+  "max": 10,
+  "ptr": [
+   399880
+  ],
+  "box": "battle",
+  "jp": "イビルアイ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61fc8",
+  "offset": 401352,
+  "max": 14,
+  "ptr": [
+   399884
+  ],
+  "box": "battle",
+  "jp": "イビルチェイン",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61fdc",
+  "offset": 401372,
+  "max": 12,
+  "ptr": [
+   399888
+  ],
+  "box": "battle",
+  "jp": "イビルブート",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61fec",
+  "offset": 401388,
+  "max": 12,
+  "ptr": [
+   399892
+  ],
+  "box": "battle",
+  "jp": "イビルゼーマ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_61ffc",
+  "offset": 401404,
+  "max": 12,
+  "ptr": [
+   399896
+  ],
+  "box": "battle",
+  "jp": "イビルエスト",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6200c",
+  "offset": 401420,
+  "max": 12,
+  "ptr": [
+   399900
+  ],
+  "box": "battle",
+  "jp": "イビルゼスト",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6201c",
+  "offset": 401436,
+  "max": 12,
+  "ptr": [
+   399904
+  ],
+  "box": "battle",
+  "jp": "ホーリーアイ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6202c",
+  "offset": 401452,
+  "max": 12,
+  "ptr": [
+   399908
+  ],
+  "box": "battle",
+  "jp": "デスヴァイン",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6203c",
+  "offset": 401468,
+  "max": 12,
+  "ptr": [
+   399912
+  ],
+  "box": "battle",
+  "jp": "インビジブル",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6204c",
+  "offset": 401484,
+  "max": 14,
+  "ptr": [
+   399916
+  ],
+  "box": "battle",
+  "jp": "ミュートランス",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62060",
+  "offset": 401504,
+  "max": 8,
+  "ptr": [
+   399920
+  ],
+  "box": "battle",
+  "jp": "リブート",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6206c",
+  "offset": 401516,
+  "max": 10,
+  "ptr": [
+   399924
+  ],
+  "box": "battle",
+  "jp": "マップギア",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6207c",
+  "offset": 401532,
+  "max": 16,
+  "ptr": [
+   399928
+  ],
+  "box": "battle",
+  "jp": "チェインブレイカ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62090",
+  "offset": 401552,
+  "max": 8,
+  "ptr": [
+   399932
+  ],
+  "box": "battle",
+  "jp": "デラスト",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6209c",
+  "offset": 401564,
+  "max": 10,
+  "ptr": [
+   399936
+  ],
+  "box": "battle",
+  "jp": "ゲインギア",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_620ac",
+  "offset": 401580,
+  "max": 16,
+  "ptr": [
+   399940
+  ],
+  "box": "battle",
+  "jp": "パルメガフォート",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_620c0",
+  "offset": 401600,
+  "max": 16,
+  "ptr": [
+   399944
+  ],
+  "box": "battle",
+  "jp": "パルメガウォール",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_620d4",
+  "offset": 401620,
+  "max": 14,
+  "ptr": [
+   399948,
+   399952,
+   399956,
+   399960,
+   399964,
+   399968,
+   399972,
+   399976,
+   399980,
+   399984,
+   399988,
+   399992,
+   399996,
+   400000,
+   400004,
+   400008,
+   400012,
+   400016,
+   400020,
+   400024,
+   400028,
+   400032
+  ],
+  "box": "battle",
+  "jp": "ネクロバースト",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_620e8",
+  "offset": 401640,
+  "max": 20,
+  "ptr": [
+   400036
+  ],
+  "box": "battle",
+  "jp": "ボディ　パルティータ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62100",
+  "offset": 401664,
+  "max": 18,
+  "ptr": [
+   400040
+  ],
+  "box": "battle",
+  "jp": "ボディ　カデンツァ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62118",
+  "offset": 401688,
+  "max": 24,
+  "ptr": [
+   400044
+  ],
+  "box": "battle",
+  "jp": "ボディ　ヘッケルフォーン",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62134",
+  "offset": 401716,
+  "max": 20,
+  "ptr": [
+   400048
+  ],
+  "box": "battle",
+  "jp": "ボディ　リブレッテイ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6214c",
+  "offset": 401740,
+  "max": 20,
+  "ptr": [
+   400052
+  ],
+  "box": "battle",
+  "jp": "ボディ　ハーモニウム",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62164",
+  "offset": 401764,
+  "max": 22,
+  "ptr": [
+   400056
+  ],
+  "box": "battle",
+  "jp": "ボディ　クラヴィコード",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62180",
+  "offset": 401792,
+  "max": 16,
+  "ptr": [
+   400060
+  ],
+  "box": "battle",
+  "jp": "ボディ　カリヨン",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62194",
+  "offset": 401812,
+  "max": 18,
+  "ptr": [
+   400064
+  ],
+  "box": "battle",
+  "jp": "ボディ　クイントン",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_621ac",
+  "offset": 401836,
+  "max": 18,
+  "ptr": [
+   400068
+  ],
+  "box": "battle",
+  "jp": "ボディ　サクソルン",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_621c4",
+  "offset": 401860,
+  "max": 18,
+  "ptr": [
+   400072
+  ],
+  "box": "battle",
+  "jp": "ボディ　ソルダート",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_621dc",
+  "offset": 401884,
+  "max": 18,
+  "ptr": [
+   400076
+  ],
+  "box": "battle",
+  "jp": "ボディ　オルナート",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_621f4",
+  "offset": 401908,
+  "max": 18,
+  "ptr": [
+   400080
+  ],
+  "box": "battle",
+  "jp": "ボディ　トルナード",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6220c",
+  "offset": 401932,
+  "max": 18,
+  "ptr": [
+   400084
+  ],
+  "box": "battle",
+  "jp": "ボディ　ファウスト",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62224",
+  "offset": 401956,
+  "max": 16,
+  "ptr": [
+   400088
+  ],
+  "box": "battle",
+  "jp": "ボディ　メッサー",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62238",
+  "offset": 401976,
+  "max": 16,
+  "ptr": [
+   400092
+  ],
+  "box": "battle",
+  "jp": "ボディ　ガーベル",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6224c",
+  "offset": 401996,
+  "max": 16,
+  "ptr": [
+   400096
+  ],
+  "box": "battle",
+  "jp": "ボディ　クライス",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62260",
+  "offset": 402016,
+  "max": 16,
+  "ptr": [
+   400100
+  ],
+  "box": "battle",
+  "jp": "ボディ　シュトス",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62274",
+  "offset": 402036,
+  "max": 18,
+  "ptr": [
+   400104
+  ],
+  "box": "battle",
+  "jp": "ボディ　ヘルツァス",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6228c",
+  "offset": 402060,
+  "max": 16,
+  "ptr": [
+   400108
+  ],
+  "box": "battle",
+  "jp": "ボディ　レムンク",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_622a0",
+  "offset": 402080,
+  "max": 14,
+  "ptr": [
+   400112
+  ],
+  "box": "battle",
+  "jp": "ボディ　テスラ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_622b4",
+  "offset": 402100,
+  "max": 14,
+  "ptr": [
+   400116
+  ],
+  "box": "battle",
+  "jp": "ボディ　ドルン",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_622c8",
+  "offset": 402120,
+  "max": 16,
+  "ptr": [
+   400120
+  ],
+  "box": "battle",
+  "jp": "ボディ　アドラー",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_622dc",
+  "offset": 402140,
+  "max": 14,
+  "ptr": [
+   400124
+  ],
+  "box": "battle",
+  "jp": "ボディ　ガイエ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_622f0",
+  "offset": 402160,
+  "max": 16,
+  "ptr": [
+   400128
+  ],
+  "box": "battle",
+  "jp": "ボディ　メーヴェ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62304",
+  "offset": 402180,
+  "max": 16,
+  "ptr": [
+   400132
+  ],
+  "box": "battle",
+  "jp": "ボディ　リッター",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62318",
+  "offset": 402200,
+  "max": 16,
+  "ptr": [
+   400136
+  ],
+  "box": "battle",
+  "jp": "ボディ　グラーフ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6232c",
+  "offset": 402220,
+  "max": 20,
+  "ptr": [
+   400140
+  ],
+  "box": "battle",
+  "jp": "ボディ　ヘルツォーク",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62344",
+  "offset": 402244,
+  "max": 14,
+  "ptr": [
+   400144
+  ],
+  "box": "battle",
+  "jp": "武器　バイテル",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62358",
+  "offset": 402264,
+  "max": 14,
+  "ptr": [
+   400148
+  ],
+  "box": "battle",
+  "jp": "武器　クーゲル",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6236c",
+  "offset": 402284,
+  "max": 14,
+  "ptr": [
+   400152
+  ],
+  "box": "battle",
+  "jp": "武器　シーゲル",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62380",
+  "offset": 402304,
+  "max": 14,
+  "ptr": [
+   400156
+  ],
+  "box": "battle",
+  "jp": "武器　キンケル",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62394",
+  "offset": 402324,
+  "max": 14,
+  "ptr": [
+   400160
+  ],
+  "box": "battle",
+  "jp": "武器　ＧＨ－１",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_623a8",
+  "offset": 402344,
+  "max": 14,
+  "ptr": [
+   400164
+  ],
+  "box": "battle",
+  "jp": "武器　ヴァクス",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_623bc",
+  "offset": 402364,
+  "max": 14,
+  "ptr": [
+   400168
+  ],
+  "box": "battle",
+  "jp": "武器　リヒテル",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_623d0",
+  "offset": 402384,
+  "max": 14,
+  "ptr": [
+   400172
+  ],
+  "box": "battle",
+  "jp": "武器　ヘルムノ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_623e4",
+  "offset": 402404,
+  "max": 18,
+  "ptr": [
+   400176
+  ],
+  "box": "battle",
+  "jp": "武器　アルトゥール",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_623fc",
+  "offset": 402428,
+  "max": 14,
+  "ptr": [
+   400180
+  ],
+  "box": "battle",
+  "jp": "武器　ＧＨ－２",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62410",
+  "offset": 402448,
+  "max": 20,
+  "ptr": [
+   400184
+  ],
+  "box": "battle",
+  "jp": "武器　ハントシャール",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62428",
+  "offset": 402472,
+  "max": 18,
+  "ptr": [
+   400188
+  ],
+  "box": "battle",
+  "jp": "武器　ランゲマルク",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62440",
+  "offset": 402496,
+  "max": 16,
+  "ptr": [
+   400192
+  ],
+  "box": "battle",
+  "jp": "武器　ワロニエン",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62454",
+  "offset": 402516,
+  "max": 18,
+  "ptr": [
+   400196
+  ],
+  "box": "battle",
+  "jp": "武器　ノルトラント",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6246c",
+  "offset": 402540,
+  "max": 14,
+  "ptr": [
+   400200
+  ],
+  "box": "battle",
+  "jp": "武器　ＧＨ－３",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62480",
+  "offset": 402560,
+  "max": 12,
+  "ptr": [
+   400204
+  ],
+  "box": "battle",
+  "jp": "武器　ヤクト",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62490",
+  "offset": 402576,
+  "max": 12,
+  "ptr": [
+   400208
+  ],
+  "box": "battle",
+  "jp": "武器　ヘルト",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_624a0",
+  "offset": 402592,
+  "max": 12,
+  "ptr": [
+   400212
+  ],
+  "box": "battle",
+  "jp": "武器　ロット",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_624b0",
+  "offset": 402608,
+  "max": 12,
+  "ptr": [
+   400216
+  ],
+  "box": "battle",
+  "jp": "武器　トート",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_624c0",
+  "offset": 402624,
+  "max": 14,
+  "ptr": [
+   400220
+  ],
+  "box": "battle",
+  "jp": "武器　カミカゼ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_624d4",
+  "offset": 402644,
+  "max": 16,
+  "ptr": [
+   400224
+  ],
+  "box": "battle",
+  "jp": "武器　メルクール",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_624e8",
+  "offset": 402664,
+  "max": 14,
+  "ptr": [
+   400228
+  ],
+  "box": "battle",
+  "jp": "武器　ヴェヌス",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_624fc",
+  "offset": 402684,
+  "max": 14,
+  "ptr": [
+   400232
+  ],
+  "box": "battle",
+  "jp": "武器　ネプトン",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62510",
+  "offset": 402704,
+  "max": 14,
+  "ptr": [
+   400236
+  ],
+  "box": "battle",
+  "jp": "武器　ウルカン",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62524",
+  "offset": 402724,
+  "max": 16,
+  "ptr": [
+   400240
+  ],
+  "box": "battle",
+  "jp": "武器　オライオン",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62538",
+  "offset": 402744,
+  "max": 14,
+  "ptr": [
+   400588
+  ],
+  "box": "battle",
+  "jp": "のトラップ！！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62548",
+  "offset": 402760,
+  "max": 22,
+  "ptr": [
+   400592
+  ],
+  "box": "battle",
+  "jp": "パルがさびてしまった！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62564",
+  "offset": 402788,
+  "max": 24,
+  "ptr": [
+   400596
+  ],
+  "box": "battle",
+  "jp": "動けなくなってしまった！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62580",
+  "offset": 402816,
+  "max": 18,
+  "ptr": [
+   400600
+  ],
+  "box": "battle",
+  "jp": "暴走してしまった！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62598",
+  "offset": 402840,
+  "max": 22,
+  "ptr": [
+   400604
+  ],
+  "box": "battle",
+  "jp": "倍速になってしまった！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_625b4",
+  "offset": 402868,
+  "max": 28,
+  "ptr": [
+   400608
+  ],
+  "box": "battle",
+  "jp": "スピードが低下してしまった！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_625d4",
+  "offset": 402900,
+  "max": 24,
+  "ptr": [
+   400612
+  ],
+  "box": "battle",
+  "jp": "マップを忘れてしまった！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_625f0",
+  "offset": 402928,
+  "max": 18,
+  "ptr": [
+   400616
+  ],
+  "box": "battle",
+  "jp": "混乱してしまった！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62608",
+  "offset": 402952,
+  "max": 14,
+  "ptr": [
+   400620
+  ],
+  "box": "battle",
+  "jp": "地雷をふんだ！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6261c",
+  "offset": 402972,
+  "max": 26,
+  "ptr": [
+   400624
+  ],
+  "box": "battle",
+  "jp": "時限装置をふんでしまった！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6263c",
+  "offset": 403004,
+  "max": 20,
+  "ptr": [
+   400628
+  ],
+  "box": "battle",
+  "jp": "強制転送スイッチだ！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62654",
+  "offset": 403028,
+  "max": 32,
+  "ptr": [
+   400632
+  ],
+  "box": "battle",
+  "jp": "敵とアイテムが消失してしまった！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62678",
+  "offset": 403064,
+  "max": 30,
+  "ptr": [
+   400636
+  ],
+  "box": "battle",
+  "jp": "建物が見えなくなってしまった！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6269c",
+  "offset": 403100,
+  "max": 24,
+  "ptr": [
+   400640
+  ],
+  "box": "battle",
+  "jp": "敵に気づかれてしまった！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_626b8",
+  "offset": 403128,
+  "max": 26,
+  "ptr": [
+   400644
+  ],
+  "box": "battle",
+  "jp": "パルため攻撃が封印された！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_626d8",
+  "offset": 403160,
+  "max": 26,
+  "ptr": [
+   400648
+  ],
+  "box": "battle",
+  "jp": "パル通常攻撃が封印された！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_626f8",
+  "offset": 403192,
+  "max": 30,
+  "ptr": [
+   400652
+  ],
+  "box": "battle",
+  "jp": "アイテムが全てワナに変化した！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6271c",
+  "offset": 403228,
+  "max": 28,
+  "ptr": [
+   400656
+  ],
+  "box": "battle",
+  "jp": "持てるアイテムが１つ減った！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6273c",
+  "offset": 403260,
+  "max": 12,
+  "ptr": [
+   400660
+  ],
+  "box": "battle",
+  "jp": "が紛失した！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6274c",
+  "offset": 403276,
+  "max": 32,
+  "ptr": [
+   400664
+  ],
+  "box": "battle",
+  "jp": "トラップをふんだが効果がなかった",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62770",
+  "offset": 403312,
+  "max": 12,
+  "ptr": [],
+  "box": "battle",
+  "jp": "ドラムＮｏ．",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62780",
+  "offset": 403328,
+  "max": 16,
+  "ptr": [
+   400668
+  ],
+  "box": "battle",
+  "jp": "なかに入れない！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62794",
+  "offset": 403348,
+  "max": 52,
+  "ptr": [],
+  "box": "destination",
+  "jp": "次の目的地まで＄１－＄２　から＄１エリア　　　　　　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_627cc",
+  "offset": 403404,
+  "max": 52,
+  "ptr": [],
+  "box": "destination",
+  "jp": "次の目的地まで＄１－＄２　から　約＄１～＄２の方向　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62804",
+  "offset": 403460,
+  "max": 22,
+  "ptr": [],
+  "box": "battle",
+  "jp": "　　　　　　　　　　　",
+  "en": "",
+  "status": "padding",
+  "notes": ""
+ },
+ {
+  "id": "1429_6281c",
+  "offset": 403484,
+  "max": 18,
+  "ptr": [
+   400340
+  ],
+  "box": "battle",
+  "jp": "ヴェノムを使った！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62830",
+  "offset": 403504,
+  "max": 32,
+  "ptr": [
+   400512
+  ],
+  "box": "battle",
+  "jp": "ダメージをはね返すようになった！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62854",
+  "offset": 403540,
+  "max": 22,
+  "ptr": [
+   400372
+  ],
+  "box": "battle",
+  "jp": "デスヴァインを使った！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6286c",
+  "offset": 403564,
+  "max": 28,
+  "ptr": [
+   400544
+  ],
+  "box": "battle",
+  "jp": "敵を一撃で倒しやすくなった！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6288c",
+  "offset": 403596,
+  "max": 20,
+  "ptr": [
+   400388
+  ],
+  "box": "battle",
+  "jp": "マップギアを使った！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_628a4",
+  "offset": 403620,
+  "max": 20,
+  "ptr": [],
+  "box": "battle",
+  "jp": "　　　　　　　　　　",
+  "en": "",
+  "status": "padding",
+  "notes": ""
+ },
+ {
+  "id": "1429_628bc",
+  "offset": 403644,
+  "max": 20,
+  "ptr": [
+   400344
+  ],
+  "box": "battle",
+  "jp": "イビルアイを使った！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_628d4",
+  "offset": 403668,
+  "max": 14,
+  "ptr": [
+   400516
+  ],
+  "box": "battle",
+  "jp": "敵が混乱した！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_628e4",
+  "offset": 403684,
+  "max": 24,
+  "ptr": [
+   400348
+  ],
+  "box": "battle",
+  "jp": "イビルチェインを使った！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62900",
+  "offset": 403712,
+  "max": 20,
+  "ptr": [
+   400520
+  ],
+  "box": "battle",
+  "jp": "敵が動けなくなった！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62918",
+  "offset": 403736,
+  "max": 22,
+  "ptr": [
+   400356
+  ],
+  "box": "battle",
+  "jp": "イビルゼーマを使った！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62930",
+  "offset": 403760,
+  "max": 24,
+  "ptr": [
+   400528
+  ],
+  "box": "battle",
+  "jp": "敵のゼンマイが減少した！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6294c",
+  "offset": 403788,
+  "max": 22,
+  "ptr": [
+   400360
+  ],
+  "box": "battle",
+  "jp": "イビルエストを使った！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62964",
+  "offset": 403812,
+  "max": 20,
+  "ptr": [
+   400532
+  ],
+  "box": "battle",
+  "jp": "敵のＨＰが減少した！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_6297c",
+  "offset": 403836,
+  "max": 22,
+  "ptr": [
+   400352
+  ],
+  "box": "battle",
+  "jp": "イビルブートを使った！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62994",
+  "offset": 403860,
+  "max": 24,
+  "ptr": [
+   400524
+  ],
+  "box": "battle",
+  "jp": "敵のスピードが低下した！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_629b0",
+  "offset": 403888,
+  "max": 22,
+  "ptr": [
+   400376
+  ],
+  "box": "battle",
+  "jp": "インビジブルを使った！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_629c8",
+  "offset": 403912,
+  "max": 22,
+  "ptr": [],
+  "box": "battle",
+  "jp": "　　　　　　　　　　　",
+  "en": "",
+  "status": "padding",
+  "notes": ""
+ },
+ {
+  "id": "1429_629e0",
+  "offset": 403936,
+  "max": 24,
+  "ptr": [
+   400380
+  ],
+  "box": "battle",
+  "jp": "ミュートランスを使った！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_629fc",
+  "offset": 403964,
+  "max": 24,
+  "ptr": [],
+  "box": "battle",
+  "jp": "　　　　　　　　　　　　",
+  "en": "",
+  "status": "padding",
+  "notes": ""
+ },
+ {
+  "id": "1429_62a18",
+  "offset": 403992,
+  "max": 24,
+  "ptr": [
+   400412
+  ],
+  "box": "battle",
+  "jp": "ネクロバーストを使った！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62a34",
+  "offset": 404020,
+  "max": 28,
+  "ptr": [
+   400584
+  ],
+  "box": "battle",
+  "jp": "まわりの敵のＨＰが減少した！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_62a54",
+  "offset": 404052,
+  "max": 14,
+  "ptr": [],
+  "box": "battle",
+  "jp": "効果がなかった",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ }
+]

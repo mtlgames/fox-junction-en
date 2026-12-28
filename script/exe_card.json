@@ -1,0 +1,271 @@
+[
+ {
+  "id": "exe_5e338",
+  "offset": 385848,
+  "max": 36,
+  "ptr": [],
+  "box": "card_title",
+  "jp": "ＦＯＸ　ＪＵＮＣＴＩＯＮ　　０：００",
+  "en": "",
+  "status": "lookup",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e360",
+  "offset": 385888,
+  "max": 10,
+  "ptr": [],
+  "box": "default_name",
+  "jp": "マックス　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e36c",
+  "offset": 385900,
+  "max": 10,
+  "ptr": [],
+  "box": "default_name",
+  "jp": "キット　　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e378",
+  "offset": 385912,
+  "max": 10,
+  "ptr": [],
+  "box": "default_name",
+  "jp": "リキ　　　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e384",
+  "offset": 385924,
+  "max": 10,
+  "ptr": [],
+  "box": "default_name",
+  "jp": "リョウ　　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e390",
+  "offset": 385936,
+  "max": 10,
+  "ptr": [],
+  "box": "default_name",
+  "jp": "ラン　　　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e39c",
+  "offset": 385948,
+  "max": 10,
+  "ptr": [],
+  "box": "default_name",
+  "jp": "ケイ　　　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e3a8",
+  "offset": 385960,
+  "max": 10,
+  "ptr": [],
+  "box": "default_name",
+  "jp": "ロング　　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e3b4",
+  "offset": 385972,
+  "max": 10,
+  "ptr": [],
+  "box": "default_name",
+  "jp": "ビッグ　　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e3c0",
+  "offset": 385984,
+  "max": 10,
+  "ptr": [],
+  "box": "default_name",
+  "jp": "ファイン　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e3cc",
+  "offset": 385996,
+  "max": 10,
+  "ptr": [],
+  "box": "default_name",
+  "jp": "ドク　　　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e3e0",
+  "offset": 386016,
+  "max": 80,
+  "ptr": [
+   386764
+  ],
+  "box": "memory_card",
+  "jp": "メモリーカードがありません。データが失われますが続けますか？[n]　　はい　　いいえ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e434",
+  "offset": 386100,
+  "max": 88,
+  "ptr": [
+   386768
+  ],
+  "box": "memory_card",
+  "jp": "セーブ出来るブロックがありませんデータを保存出来ませんが続けますか？　　はい　　　いいえ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e490",
+  "offset": 386192,
+  "max": 92,
+  "ptr": [
+   386772
+  ],
+  "box": "memory_card",
+  "jp": "このメモリーカードはフォーマットされていません。フォーマットしますか？　　はい　　　　いいえ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e4f0",
+  "offset": 386288,
+  "max": 42,
+  "ptr": [
+   386776
+  ],
+  "box": "memory_card",
+  "jp": "上書きしますか？[n][n]　　　はい　　　いいえ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e51c",
+  "offset": 386332,
+  "max": 14,
+  "ptr": [],
+  "box": "memory_card",
+  "jp": "ＳＡＶＥ完了！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e52c",
+  "offset": 386348,
+  "max": 60,
+  "ptr": [
+   386780
+  ],
+  "box": "memory_card",
+  "jp": "データが失われますがよろしいですか？[n]　　　はい　　　いいえ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e56c",
+  "offset": 386412,
+  "max": 26,
+  "ptr": [],
+  "box": "memory_card",
+  "jp": "　　メモリーカードセーブ中",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e588",
+  "offset": 386440,
+  "max": 56,
+  "ptr": [],
+  "box": "memory_card",
+  "jp": "メモリーカード差込口１にメモリーカードを差してください。",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e5c4",
+  "offset": 386500,
+  "max": 86,
+  "ptr": [
+   386784
+  ],
+  "box": "memory_card",
+  "jp": "フォックスジャンクションのセーブデータがありません。セーブしますか？　　はい　　いいえ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e61c",
+  "offset": 386588,
+  "max": 56,
+  "ptr": [
+   386788
+  ],
+  "box": "memory_card",
+  "jp": "データが失われますがよろしいですか？[n]　　はい　　いいえ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e658",
+  "offset": 386648,
+  "max": 82,
+  "ptr": [
+   386792
+  ],
+  "box": "memory_card",
+  "jp": "メモリーカードがありません。セーブしないでこのまま続けますか？[n]　　はい　　いいえ",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "exe_5e6ac",
+  "offset": 386732,
+  "max": 30,
+  "ptr": [],
+  "box": "memory_card",
+  "jp": "メモリーカードが抜かれました。",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ }
+]

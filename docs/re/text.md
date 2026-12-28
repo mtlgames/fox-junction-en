@@ -1,13 +1,17 @@
 # Text: encoding, drawing, records, pointers
 
-Addresses are RAM addresses for the dump in `rom.sha1`. `python -X utf8 tools/sjis_dump.py` lists every string.
+Addresses are RAM addresses for the dump in `rom.sha1` unless marked as file offsets.
+`python -X utf8 tools/extract.py --out work/dump` creates a fresh copy of the source script from the verified
+BIN. Use an empty destination. The default is `script/` and the dumper refuses to overwrite any bank.
+The old `sjis_dump.py` was a recon scan and misses single glyphs and adjacent fields.
 
 ## Encoding (verified: decoded strings match the screen; printer disassembly)
-- Shift-JIS (cp932), two bytes a character, NUL-terminated, stored uncompressed. No ASCII: menu letters and digits are
-  fullwidth. `.tbl` needed: none, cp932.
+- Shift-JIS (cp932), stored uncompressed. Most fields use two bytes per cell, with a NUL and sometimes alignment
+  zeros. Menu letters and digits are fullwidth. HUD labels and formats also use ASCII. `extract.japanese_table()`
+  builds the codec in memory from cp932 and the control below, using the skill's `tools/tbl.py`.
 - Printers read two bytes, little-endian, so code 0x0A0D = bytes `0D 0A` = newline, and 0 ends the string.
 - A line holds 16 cells; the printer also breaks after the 16th (`sltiu x, 0x10` in 0x8014e81c and 0x8001a1b0).
-- Controls found: CR LF (EXE memory-card messages), `%s` (`printf`-style formats in 1425/1429), `＠` (81 97) and `＄`
+- Controls found: CR LF (`[n]` in JSON, EXE memory-card messages and 1429 demo text), `%s` (`printf`-style formats in 1425/1429), `＠` (81 97) and `＄`
   (81 90) in 1429 prompts: 0x8014e78c stores the pen position when it meets them (the two cursor spots). `｜` in 1425
   formats has no special case in any printer (drawn as a glyph). Trailing fullwidth spaces (81 40) pad every
   fixed-width record.
@@ -26,24 +30,55 @@ Addresses are RAM addresses for the dump in `rom.sha1`. `python -X utf8 tools/sj
 Menu and stage UI strings do not go through 0x80019700: they use the renderers 0x80011bf0 and 0x80020718, which
 read glyphs through libkanji 0x80052ce0 (**verified**: breakpoints, and the string viewer; see flow.md).
 
-## Where the text is (verified: NUL-terminated cp932 scan; ranges hold 1117 strings)
-| File | File offsets | Load base | Content |
-|---|---|---|---|
-| `SLPS_013.55` | 0x5E338-0x5E6CA | 0x8000F800 | name list (12-byte records), memory-card messages |
-| entry 1425 | 0x8C-0x1FC | 0x80141418 | save/menu `%s` formats |
-| entry 1425 | 0x6FB4-0x89EC | 0x80141418 | Tiz's menu talk (33-byte rows: 16 cells), menu items, name-entry grid, ranking |
-| entry 1429 | 0x6A8-0x812 | 0x80141418 | build/assembly messages |
-| entry 1429 | 0x5BBC0-0x5D2CC | 0x80141418 | item names (17-byte records: 8 cells) and descriptions (53: 26 cells, 2 lines of 13) |
-| entry 1429 | 0x5D5A8-0x611CA | 0x80141418 | tutorial and message-drum text (27-byte rows: 13 cells), then part lists and options |
-| entry 1429 | 0x61D20-0x62A62 | 0x80141418 | battle and status messages |
+## Where the text is (verified against the original BIN)
+
+`python -X utf8 -m pytest -q tests/test_extract.py` checks all 1,197 records and 30,771 payload bytes.
+Offsets below include terminators and alignment zeros, with end exclusive. The EXE loads at file offset
+plus 0x8000F800, 1425 and 1429 at offset plus 0x80141418, 1430 at offset plus 0x801BA4A8.
+
+| Bank | File offsets | Rows | Content |
+|---|---|---:|---|
+| exe_card | 0x5E338-0x5E6CC | 23 | card title, ten default names (12-byte stride), memory-card messages |
+| 1425_formats | 0x8C-0x1FE | 14 | save/menu and ranking formats |
+| 1425_menu | 0x6FB4-0x89F0 | 228 | 169 talk rows (33 bytes), digits, menu, area names, name grid, choices, four adjacent 32-byte ranking rows |
+| 1425_cursor | 0x8A2C-0x8A32 | 2 | arrow and blank |
+| 1429_assembly | 0x668-0x814 | 9 | map and condition HUD, assembly formats |
+| 1429_compass | 0x1070-0x1134 | 9 | part codes, ten digits then 128 bytes of compass pairs |
+| 1429_life | 0x5B820-0x5B848 | 2 | Life Gear messages |
+| 1429_items | 0x5BBC0-0x5D2E8 | 181 | 85 item names (17 bytes), 81 descriptions/effects (52 bytes plus NUL and occasional alignment), nine part names and six suffixes |
+| 1429_drums | 0x5D5A8-0x60B74 | 510 | tutorial and message drums (27-byte stride) |
+| 1429_options | 0x60B74-0x611CB | 43 | destinations, player name, area HUD, prompts, options, part codes |
+| 1429_battle | 0x61D20-0x62A66 | 150 | battle and status messages, transfer prompts, destination variables |
+| 1429_hud | 0x70024-0x70063 | 8 | cursor and numeric formats |
+| 1430_actions | 0x104-0x184 | 18 | ASCII action labels, visibility unknown |
+
+`BANKS` in `tools/extract.py` names each binary gap. The coverage test independently excludes those intervals
+and verifies every other nonzero byte appears exactly once. The colour table before 1429:0x60D3C ends in
+bytes that look like ASCII. The first glyph of the message is ゼ, confirmed by the code references.
+An unmasked scan of all 1,433 entries and the EXE checks kana runs and known names. The non-text hits are
+two MIPS instructions at 1429:0x3ED30 and the compressed TIM at 1432:0x754-0x4C65C (`ctim.scan`).
+
+## JSON for insertion
+
+- IDs are `file_hexoffset`. `offset` and `max` are the source offset and exact original payload length in bytes.
+  Keep these for insertion. Measure the display limits separately in phase 5. `box` is a provisional group.
+- Keep the 32 `padding` records, 48 `ascii` labels/formats and 29 `lookup` fields out of ordinary translation
+  batches. Inspect them in the engine pass, especially the name grid, the card title and the digits. The
+  remaining 1,088 records start as `untranslated`. Keep controls, spaces and per-ID context intact.
+- Compass pairs require fixed cell positions. In the two destination messages at 0x62794 and 0x627CC,
+  preserve the numbered ＄１ and ＄２ variables. The standalone ＄ in the transfer prompts marks a cursor.
 
 Name entry is katakana only and builds the name from the grid in 1425: English needs a new grid and checks that the
 name's byte length still fits saves.
 
 ## Pointers (verified: word and lui/addiu scan)
-- Plain 32-bit RAM addresses: tables in 1429 at 0x61994-0x61D1C, in the EXE at 0x5E6CC-0x5E6E8.
-- `lui` + `addiu` pairs in the overlay that owns the string (most UI strings).
-- Everything else is a fixed-stride record array indexed by code: only the first record is referenced. Longer English
+- `ptr` lists file offsets of direct 32-bit RAM pointer words. 1429 at 0x61994-0x61D1C has 160 pointers and
+  67 sentinel words. The EXE at 0x5E6CC-0x5E6E8 has eight. Both ranges here include the last word.
+- `python -X utf8 tools/text_refs.py 1429 0x61da0` also finds candidate LUI pairs near each other in the
+  owning file. Verify the code before relocating. 1429:0x308D4 addresses the 32-byte blank field at 0x61D80.
+  The pointer at 0x6199C targets the following prompt at 0x61DA0 with two ASCII spaces. No NUL separates
+  them. EXE:0xC1C0 writes into the clock at 0x5E352 inside the card title. Keep that layout fixed.
+- Fixed-stride arrays can be indexed from a base. An empty `ptr` does not imply unused text. Longer English
   in these needs a wider record (patch the stride in code) or a pointer table (new code).
 
 ## Open

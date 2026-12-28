@@ -1,0 +1,90 @@
+[
+ {
+  "id": "1429_70024",
+  "offset": 458788,
+  "max": 2,
+  "ptr": [],
+  "box": "cursor",
+  "jp": "⇒",
+  "en": "",
+  "status": "lookup",
+  "notes": ""
+ },
+ {
+  "id": "1429_70027",
+  "offset": 458791,
+  "max": 2,
+  "ptr": [],
+  "box": "cursor",
+  "jp": "　",
+  "en": "",
+  "status": "padding",
+  "notes": ""
+ },
+ {
+  "id": "1429_7003c",
+  "offset": 458812,
+  "max": 7,
+  "ptr": [],
+  "box": "status_hud",
+  "jp": "%4d/%4d",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1429_70044",
+  "offset": 458820,
+  "max": 4,
+  "ptr": [],
+  "box": "status_hud",
+  "jp": "--/3",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1429_7004c",
+  "offset": 458828,
+  "max": 4,
+  "ptr": [],
+  "box": "status_hud",
+  "jp": "%d/3",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1429_70054",
+  "offset": 458836,
+  "max": 3,
+  "ptr": [],
+  "box": "status_hud",
+  "jp": "%5d",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1429_70058",
+  "offset": 458840,
+  "max": 3,
+  "ptr": [],
+  "box": "status_hud",
+  "jp": "%4d",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1429_7005c",
+  "offset": 458844,
+  "max": 6,
+  "ptr": [],
+  "box": "status_hud",
+  "jp": "%s%2d ",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ }
+]

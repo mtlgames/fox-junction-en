@@ -1,0 +1,101 @@
+[
+ {
+  "id": "1429_00668",
+  "offset": 1640,
+  "max": 14,
+  "ptr": [],
+  "box": "map_hud",
+  "jp": "  TOWER%2dF   ",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1429_00678",
+  "offset": 1656,
+  "max": 16,
+  "ptr": [],
+  "box": "map_hud",
+  "jp": "GRANDMAP %d-%d  ",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1429_006a8",
+  "offset": 1704,
+  "max": 38,
+  "ptr": [],
+  "box": "assembly",
+  "jp": "%s　　　　　タイプ%sボディ　レベル%s　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_006e4",
+  "offset": 1764,
+  "max": 38,
+  "ptr": [],
+  "box": "assembly",
+  "jp": "武器：%s　　を装備しました。　　　　　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_00724",
+  "offset": 1828,
+  "max": 17,
+  "ptr": [],
+  "box": "condition_hud",
+  "jp": "COND./RUST       ",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1429_00738",
+  "offset": 1848,
+  "max": 17,
+  "ptr": [],
+  "box": "condition_hud",
+  "jp": "COND./NORMAL     ",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1429_0078c",
+  "offset": 1932,
+  "max": 38,
+  "ptr": [],
+  "box": "assembly",
+  "jp": "%sが完成！　しかし一杯で追加出来ない　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_007b4",
+  "offset": 1972,
+  "max": 38,
+  "ptr": [],
+  "box": "assembly",
+  "jp": "%sが完成！　　　　　　　　　　　　　　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_007f8",
+  "offset": 2040,
+  "max": 26,
+  "ptr": [],
+  "box": "assembly_choice",
+  "jp": "　　%sはい　　%sいいえ　　",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ }
+]

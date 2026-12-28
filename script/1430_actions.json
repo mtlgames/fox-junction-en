@@ -1,0 +1,200 @@
+[
+ {
+  "id": "1430_00104",
+  "offset": 260,
+  "max": 7,
+  "ptr": [],
+  "box": "action_label",
+  "jp": "CONFUSE",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1430_0010c",
+  "offset": 268,
+  "max": 5,
+  "ptr": [],
+  "box": "action_label",
+  "jp": "STEER",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1430_00114",
+  "offset": 276,
+  "max": 3,
+  "ptr": [],
+  "box": "action_label",
+  "jp": "AT2",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1430_00118",
+  "offset": 280,
+  "max": 3,
+  "ptr": [],
+  "box": "action_label",
+  "jp": "AT1",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1430_0011c",
+  "offset": 284,
+  "max": 6,
+  "ptr": [],
+  "box": "action_label",
+  "jp": "ESCAPE",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1430_00124",
+  "offset": 292,
+  "max": 6,
+  "ptr": [],
+  "box": "action_label",
+  "jp": "FREEZE",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1430_0012c",
+  "offset": 300,
+  "max": 5,
+  "ptr": [],
+  "box": "action_label",
+  "jp": "ASIDE",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1430_00134",
+  "offset": 308,
+  "max": 6,
+  "ptr": [],
+  "box": "action_label",
+  "jp": "HUNGRY",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1430_0013c",
+  "offset": 316,
+  "max": 5,
+  "ptr": [],
+  "box": "action_label",
+  "jp": "press",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1430_00144",
+  "offset": 324,
+  "max": 5,
+  "ptr": [],
+  "box": "action_label",
+  "jp": "break",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1430_0014c",
+  "offset": 332,
+  "max": 6,
+  "ptr": [],
+  "box": "action_label",
+  "jp": "damage",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1430_00154",
+  "offset": 340,
+  "max": 5,
+  "ptr": [],
+  "box": "action_label",
+  "jp": "atack",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1430_0015c",
+  "offset": 348,
+  "max": 6,
+  "ptr": [],
+  "box": "action_label",
+  "jp": "charge",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1430_00164",
+  "offset": 356,
+  "max": 5,
+  "ptr": [],
+  "box": "action_label",
+  "jp": "TRACE",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1430_0016c",
+  "offset": 364,
+  "max": 4,
+  "ptr": [],
+  "box": "action_label",
+  "jp": "WALK",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1430_00174",
+  "offset": 372,
+  "max": 4,
+  "ptr": [],
+  "box": "action_label",
+  "jp": "stop",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1430_0017c",
+  "offset": 380,
+  "max": 3,
+  "ptr": [],
+  "box": "action_label",
+  "jp": "ON ",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ },
+ {
+  "id": "1430_00180",
+  "offset": 384,
+  "max": 3,
+  "ptr": [],
+  "box": "action_label",
+  "jp": "OFF",
+  "en": "",
+  "status": "ascii",
+  "notes": ""
+ }
+]

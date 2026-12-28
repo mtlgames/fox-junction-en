@@ -1,0 +1,24 @@
+[
+ {
+  "id": "1429_5b820",
+  "offset": 374816,
+  "max": 18,
+  "ptr": [],
+  "box": "battle",
+  "jp": "ライフギアを使った",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ },
+ {
+  "id": "1429_5b834",
+  "offset": 374836,
+  "max": 16,
+  "ptr": [],
+  "box": "battle",
+  "jp": "効果がなかった！",
+  "en": "",
+  "status": "untranslated",
+  "notes": ""
+ }
+]

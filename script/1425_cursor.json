@@ -1,0 +1,24 @@
+[
+ {
+  "id": "1425_08a2c",
+  "offset": 35372,
+  "max": 2,
+  "ptr": [],
+  "box": "cursor",
+  "jp": "⇒",
+  "en": "",
+  "status": "lookup",
+  "notes": ""
+ },
+ {
+  "id": "1425_08a2f",
+  "offset": 35375,
+  "max": 2,
+  "ptr": [],
+  "box": "cursor",
+  "jp": "　",
+  "en": "",
+  "status": "padding",
+  "notes": ""
+ }
+]
