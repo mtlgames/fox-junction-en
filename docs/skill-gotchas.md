@@ -2,6 +2,11 @@
 
 One line each: the skill reference file it belongs in, then the fact.
 
+- emulator-qa.md: when patching data during a PS1 overlay load, wait for the actual data word. An earlier code word matched before the later sectors loaded and the next CD read replaced the test glyphs.
+
+- pipeline.md: prefix the header in **both** TSVs with `#`. Otherwise boxes.py treats the header as a group called group.
+- platform-ps1.md: libkanji may call Krom2RawAdd only for a range base and add its own offset. Hook the public lookup too or the menu never passes a Latin pair to the BIOS stub.
+
 - emulator-qa.md: a PS1 warp can patch code from Lua through `getMemPtr` before it first runs (no `--debugger`); rewriting code that already ran needs `PCSX.invalidateCache()`.
 - emulator-qa.md: `emu.py` rejects `--var KEYS=...` (driver global); name route variables something else.
 

@@ -92,9 +92,14 @@ if SCENE and SCENE ~= "" and not scene then error("warp.lua: no scene " .. tostr
 
 local presses = {}
 for f, b in ((scene and scene.keys) or ""):gmatch("(%d+):([%a%d+]+)") do presses[tonumber(f)] = b end
+for f, b in (EXTRA_KEYS or ""):gmatch("(%d+):([%a%d+]+)") do presses[tonumber(f)] = b end
 
 local views = {}
-VIEW = VIEW or (scene and scene.sample) or ""
+VIEW = VIEW or (VIEW_HEX and "") or (scene and scene.sample) or ""
+for hex in (VIEW_HEX or ""):gmatch("%x+") do
+  local s = hex:gsub("%x%x", function(pair) return string.char(tonumber(pair, 16)) end)
+  views[#views + 1] = { id = "probe" .. (#views + 1), text = s }
+end
 for name, off in VIEW:gmatch("([^,:%s]+):(0x%x+)") do
   local file = assert(io.open(ROOT .. assert(BASES[name], "VIEW: unknown file " .. name) .. name, "rb"))
   file:seek("set", tonumber(off))
@@ -115,6 +120,7 @@ local function once(key, addr, orig, new)
 end
 
 local function setText(s)
+  assert(#s < TRAMPOLINE - SCRATCH)
   for i = 1, #s do poke8(SCRATCH + i - 1, s:byte(i)) end
   poke8(SCRATCH + #s, 0)
 end
@@ -169,6 +175,29 @@ L.on_frame(function(n)
       once("area2", 0x8015879c, 0x905300d0, ADDIU_S3 + scene.area)
     end
     if scene.view then viewer(n) end
+    -- The code arrives several sectors before the grid. Wait for the keys themselves.
+    if GRID_TEST and word(0x80149c90)[0] == 0x20422041 then
+      local i = 0
+      for pair in GRID_TEST:gmatch("%x%x") do
+        assert(i < 180)
+        poke8(0x80149c90 + i, tonumber(pair, 16))
+        i = i + 1
+      end
+      L.log("grid probe frame " .. n)
+    end
+    if ITEMS and n == 1600 then
+      -- Status inventory: 40 byte-sized item indices and a halfword count.
+      assert(ITEMS <= 40 and ITEMS >= 0)
+      for i = 1, ITEMS do poke8(0x80091871 + i, i) end
+      poke16(0x8009189a, ITEMS)
+      poke8(0x801b1488, ITEMS)
+    end
+    -- Replace only the no-save question's pointer (EXE table index 5).
+    if CARD_HEX and n == 2400 and word(0x8006dee0)[0] == 0x8006ddc4 then
+      setText((CARD_HEX:gsub("%x%x", function(pair) return string.char(tonumber(pair, 16)) end)))
+      word(0x8006dee0)[0] = SCRATCH
+      L.log("card probe frame " .. n)
+    end
     local r = scene.result
     if r and n == r[1] then
       poke16(0x80059b80, r[2])                              -- the stage's result code

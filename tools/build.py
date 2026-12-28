@@ -35,7 +35,7 @@ def verify_identity(image):
     print(f"Identity passed: all {image.stat().st_size:,} bytes match the original.")
 
 
-def build(identity):
+def build(identity, markers=False):
     check_rom.check()
     work = ROOT / "work"
     work.mkdir(exist_ok=True)
@@ -43,6 +43,9 @@ def build(identity):
         stage = Path(tmp)
         # Feed the verified single-track BIN directly. Keep "tree" relative in layout.xml.
         run("dumpsxiso", "-x", "tree", "-s", "layout.xml", DISC, cwd=stage)
+        if markers:
+            import markers as probes
+            probes.insert(stage / "tree")
         image = stage / "foxjunction_en.bin"
         cue = image.with_suffix(".cue")
         run("mkpsxiso", "-y", "-o", image.name, "-c", cue.name, "layout.xml", cwd=stage)
@@ -63,5 +66,8 @@ def build(identity):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--identity", action="store_true", help="compare unmodified rebuild with the dump")
-    build(parser.parse_args().identity)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--identity", action="store_true", help="compare unmodified rebuild with the dump")
+    mode.add_argument("--markers", action="store_true", help="install Latin renderer and width probes")
+    args = parser.parse_args()
+    build(args.identity, args.markers)
