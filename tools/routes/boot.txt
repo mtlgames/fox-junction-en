@@ -1,5 +1,5 @@
-# Cold boot to the main menu (story mode / memory card / options). Measured on the original, PCSX-Redux qa-3.
-# Logos to ~frame 1000, then the scrolling music-box intro (~1200); start skips it, menu is up by frame 1800.
+# Smoke route: cold boot past the logos into the scrolling music-box intro (PCSX-Redux qa-3). It does not reach
+# the menu: use tools/debug/warp.lua's main_menu scene for that.
 1200 -
 6 start
 114 -

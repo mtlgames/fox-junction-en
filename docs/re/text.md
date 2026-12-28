@@ -23,6 +23,9 @@ Addresses are RAM addresses for the dump in `rom.sha1`. `python -X utf8 tools/sj
   shared glyph routine, but pen advance and line breaking live in every loop.
 - A Latin bitmap font (A-Z, 0-9) sits in the HUD textures (DATAFILE entries 1406 and 1416, see graphics.md).
 
+Menu and stage UI strings do not go through 0x80019700: they use the renderers 0x80011bf0 and 0x80020718, which
+read glyphs through libkanji 0x80052ce0 (**verified**: breakpoints, and the string viewer; see flow.md).
+
 ## Where the text is (verified: NUL-terminated cp932 scan; ranges hold 1117 strings)
 | File | File offsets | Load base | Content |
 |---|---|---|---|
