@@ -1,0 +1,7 @@
+# Cold boot to the main menu (story mode / memory card / options). Measured on the original, PCSX-Redux qa-3.
+# Logos to ~frame 1000, then the scrolling music-box intro (~1200); start skips it, menu is up by frame 1800.
+1200 -
+6 start
+114 -
+6 start
+774 -

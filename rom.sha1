@@ -1,2 +1,2 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+4e708569278b74b71fb712f5e32456fa8150570f  rom/Fox Junction (Japan).bin
