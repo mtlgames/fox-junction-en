@@ -17,8 +17,8 @@
   "ptr": [],
   "box": "default_name",
   "jp": "マックス　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Max",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "ptr": [],
   "box": "default_name",
   "jp": "キット　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Kit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "ptr": [],
   "box": "default_name",
   "jp": "リキ　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Riki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "ptr": [],
   "box": "default_name",
   "jp": "リョウ　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Ryo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "ptr": [],
   "box": "default_name",
   "jp": "ラン　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Ran",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "ptr": [],
   "box": "default_name",
   "jp": "ケイ　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Kei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "ptr": [],
   "box": "default_name",
   "jp": "ロング　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Long",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "ptr": [],
   "box": "default_name",
   "jp": "ビッグ　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Big",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "ptr": [],
   "box": "default_name",
   "jp": "ファイン　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Fine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "ptr": [],
   "box": "default_name",
   "jp": "ドク　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Doc",
+  "status": "done",
   "notes": ""
  },
  {
@@ -129,8 +129,8 @@
   ],
   "box": "memory_card",
   "jp": "メモリーカードがありません。データが失われますが続けますか？[n]　　はい　　いいえ",
-  "en": "",
-  "status": "untranslated",
+  "en": "No memory card. Data will be lost. Continue?[yesno]",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,8 +142,8 @@
   ],
   "box": "memory_card",
   "jp": "セーブ出来るブロックがありませんデータを保存出来ませんが続けますか？　　はい　　　いいえ",
-  "en": "",
-  "status": "untranslated",
+  "en": "There are no free blocks to save in. Can't save data. Continue?[yesno]",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   ],
   "box": "memory_card",
   "jp": "このメモリーカードはフォーマットされていません。フォーマットしますか？　　はい　　　　いいえ",
-  "en": "",
-  "status": "untranslated",
+  "en": "This memory card isn't formatted. Format it?[yesno]",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,8 +168,8 @@
   ],
   "box": "memory_card",
   "jp": "上書きしますか？[n][n]　　　はい　　　いいえ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Overwrite it?[n][yesno]",
+  "status": "done",
   "notes": ""
  },
  {
@@ -179,8 +179,8 @@
   "ptr": [],
   "box": "memory_card",
   "jp": "ＳＡＶＥ完了！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Save complete!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -192,8 +192,8 @@
   ],
   "box": "memory_card",
   "jp": "データが失われますがよろしいですか？[n]　　　はい　　　いいえ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Data will be lost. Is that okay?[yesno]",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "ptr": [],
   "box": "memory_card",
   "jp": "　　メモリーカードセーブ中",
-  "en": "",
-  "status": "untranslated",
+  "en": "    Saving to memory card",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,8 +214,8 @@
   "ptr": [],
   "box": "memory_card",
   "jp": "メモリーカード差込口１にメモリーカードを差してください。",
-  "en": "",
-  "status": "untranslated",
+  "en": "Please insert a memory card into memory card slot 1.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,8 +227,8 @@
   ],
   "box": "memory_card",
   "jp": "フォックスジャンクションのセーブデータがありません。セーブしますか？　　はい　　いいえ",
-  "en": "",
-  "status": "untranslated",
+  "en": "There is no Fox Junction save data. Create a save file?[yesno]",
+  "status": "done",
   "notes": ""
  },
  {
@@ -240,8 +240,8 @@
   ],
   "box": "memory_card",
   "jp": "データが失われますがよろしいですか？[n]　　はい　　いいえ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Data will be lost. Is that okay?[yesno]",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,8 +253,8 @@
   ],
   "box": "memory_card",
   "jp": "メモリーカードがありません。セーブしないでこのまま続けますか？[n]　　はい　　いいえ",
-  "en": "",
-  "status": "untranslated",
+  "en": "No memory card. Continue without saving?[yesno]",
+  "status": "done",
   "notes": ""
  },
  {
@@ -264,8 +264,8 @@
   "ptr": [],
   "box": "memory_card",
   "jp": "メモリーカードが抜かれました。",
-  "en": "",
-  "status": "untranslated",
+  "en": "Memory card was removed.",
+  "status": "done",
   "notes": ""
  }
 ]

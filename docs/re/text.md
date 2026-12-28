@@ -71,6 +71,24 @@ two MIPS instructions at 1429:0x3ED30 and the compressed TIM at 1432:0x754-0x4C6
 Name entry is katakana only and builds the name from the grid in 1425: English needs a new grid and checks that the
 name's byte length still fits saves.
 
+## Message tables (verified: code read at the addresses below, and every table row checked against the text)
+Tiz's talk and the drums keep a paragraph in fixed rows and find it through a table of row numbers. `tools/messages.py`
+holds the tables, and `messages.py mark` writes `msg` (the first row's id) and `speaker` on every row in `script/`; the
+English of a message sits on its first row.
+- **Talk (1425).** Table at 0x6D84, 70 entries of four halfwords: `face, voice clip, first row, end row` (end
+  exclusive), indexed by Tiz's line number (0x80149E9C). Rows are 33 bytes, 32 columns, 3 to a page. The row base
+  0x801483CC (0x6FB4) is loaded in four places: 0x801424EC, 0x80143ED8, 0x80144888, 0x801462F8. 169 rows; rows 83, 85
+  and 86 (07a67, 07aa9, 07aca) are in no entry.
+- **Drums (1429).** Entries of three halfwords `code, first row, last`, shown two rows at a time from first to last+1.
+  J.B. 0x5D2E8 (59), Silka 0x5D44C (19), Li-Li 0x5D4C0 (21), recipes 0x5D540 (9), Key 0x5D578 (4); the current entry's
+  pointer is in 0x801B14B0. Rows are 27 bytes, 26 columns; the base 0x8019E9C0 (0x5D5A8) is loaded at 0x80161088 and,
+  one row on, at 0x80161138. 510 rows, each in exactly one message.
+- So a message may take more or fewer rows than the Japanese. Only the pool's total is fixed: `batches.py` counts it.
+  The build has to re-lay the rows and rewrite first/end in the tables.
+- **Prompts the game finishes itself:** format 1425_00104 (yes/no) is drawn over the row where すか？ sits, and
+  1425_0017c (free blocks) over the ます row. `encode.OVERDRAWN` lists these six messages and the rows their English
+  may use; the build must keep their Japanese row count, blank rows included.
+
 ## Pointers (verified: word and lui/addiu scan)
 - `ptr` lists file offsets of direct 32-bit RAM pointer words. 1429 at 0x61994-0x61D1C has 160 pointers and
   67 sentinel words. The EXE at 0x5E6CC-0x5E6E8 has eight. Both ranges here include the last word.

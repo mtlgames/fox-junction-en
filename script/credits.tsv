@@ -1,0 +1,180 @@
+id	start	end	box	max	jp	en
+cr00_1	25	137	credit-title	24	フォックスジャンクション	Fox Junction
+cr01_1	138	167	credit-title	24	キャスト	Cast
+cr02_1	173	212	credit-role	30	ケイジ	Cage
+cr02_2	173	212	credit-name	24	宮崎 一成	Issei Miyazaki
+cr02_3	173	212	credit-role	30	ティズ	Tiz
+cr02_4	173	212	credit-name	24	西村 ちなみ	Chinami Nishimura
+cr03_1	218	257	credit-role	30	リィリィ	Li-Li
+cr03_2	218	257	credit-name	24	岩男 潤子	Junko Iwao
+cr03_3	218	257	credit-role	30	シルカ	Silka
+cr03_4	218	257	credit-name	24	山口 由里子	Yuriko Yamaguchi
+cr04_1	263	302	credit-role	30	司会者	Master of Ceremonies
+cr04_2	263	302	credit-name	24	茶 風 林	Chafurin
+cr04_3	263	302	credit-role	30	係　員	Event Staff
+cr04_4	263	302	credit-name	24	荘口 彰久	Akihisa Soguchi
+cr04_5	263	302	credit-note	34	（ニッポン放送）	(Nippon Broadcasting System)
+cr05_1	308	347	credit-role	30	ナレーション	Narration
+cr05_2	308	347	credit-name	24	渡辺 篤史	Atsushi Watanabe
+cr06_1	353	394	credit-role	30	J.B.	J.B.
+cr06_2	353	394	credit-name	24	池田 秀一	Shuichi Ikeda
+cr07_1	455	487	credit-title	24	スタッフ	Staff
+cr08_1	493	542	credit-role	30	エグゼクティブプロデューサー	Executive Producer
+cr08_2	493	542	credit-name	24	三井 明雄	Akio Mitsui
+cr09_1	548	597	credit-role	30	プロデューサー	Producer
+cr09_2	548	597	credit-name	24	三井 博士	Hiroshi Mitsui
+cr10_1	603	652	credit-role	30	オリジナルプラン	Original Concept
+cr10_2	603	652	credit-name	24	須藤 森	Shin Sudo
+cr11_1	658	707	credit-role	30	システムプラン	System Planning
+cr11_2	658	707	credit-name	24	杉原 大策	Daisaku Sugihara
+cr11_3	658	707	credit-name	24	杉山 剛	Tsuyoshi Sugiyama
+cr11_4	658	707	credit-name	24	後藤 志乃武	Shinobu Goto
+cr12_1	713	762	credit-role	30	メインプログラム	Main Programming
+cr12_2	713	762	credit-name	24	北澤 達也	Tatsuya Kitazawa
+cr13_1	768	817	credit-role	30	プログラム	Programming
+cr13_2	768	817	credit-name	24	諸永 力	Tsutomu Moronaga
+cr13_3	768	817	credit-name	24	大野 竜	Ryu Ono
+cr13_4	768	817	credit-name	24	白土 学	Manabu Shirato
+cr14_1	823	872	credit-role	30	グラフィックディレクター	Graphics Director
+cr14_2	823	872	credit-name	24	しみず けい	Kei Shimizu
+cr15_1	878	927	credit-role	30	グラフィック	Graphics
+cr15_2	878	927	credit-name	24	しみず けい	Kei Shimizu
+cr15_3	878	927	credit-name	24	薗田 誠	Makoto Sonoda
+cr15_4	878	927	credit-name	24	上田 哲也	Tetsuya Ueda
+cr15_5	878	927	credit-name	24	中市 博子	Hiroko Nakaichi
+cr16_1	933	984	credit-role	30	3Dモデリング	3D Modeling
+cr16_2	933	984	credit-name	24	南條 楽	Gaku Nanjo
+cr16_3	933	984	credit-name	24	後藤 志乃武	Shinobu Goto
+cr17_1	1045	1096	credit-role	30	キャラクターデザイン	Character Design
+cr17_2	1045	1096	credit-name	24	沙倉 拓実	Takumi Sakura
+cr18_1	1102	1151	credit-role	30	メカニックデザイン	Mechanical Design
+cr18_2	1102	1151	credit-name	24	岡地 伸晃	Nobuaki Okachi
+cr18_3	1102	1151	credit-name	24	高倉 武史	Takeshi Takakura
+cr18_4	1102	1151	credit-role	30	美術デザイン	Art Design
+cr18_5	1102	1151	credit-name	24	佐藤 明機	Akinori Sato
+cr19_1	1157	1206	credit-role	30	シナリオ	Scenario
+cr19_2	1157	1206	credit-org	30	ケンローズオフィス	Kenrose Office
+cr19_3	1157	1206	credit-name	24	畔柳 賢朗	Kenro Kuroyanagi
+cr19_4	1157	1206	credit-name	24	近澤 浩和	Hirokazu Chikazawa
+cr20_1	1212	1261	credit-role	30	音楽プロデュース	Music Producer
+cr20_2	1212	1261	credit-org	30	エインシャント	Ancient
+cr20_3	1212	1261	credit-name	24	古代 祐三	Yuzo Koshiro
+cr21_1	1267	1316	credit-role	30	音 楽	Music
+cr21_2	1267	1316	credit-org	30	エインシャント	Ancient
+cr21_3	1267	1316	credit-name	24	川島 基宏	Motohiro Kawashima
+cr21_4	1267	1316	credit-name	24	古代 祐三	Yuzo Koshiro
+cr21_5	1267	1316	credit-name	24	井内 竜次	Ryuji Iuchi
+cr21_6	1267	1316	credit-role	30	ＳＥ	Sound Effects
+cr21_7	1267	1316	credit-org	30	エインシャント	Ancient
+cr21_8	1267	1316	credit-name	24	古代 祐三	Yuzo Koshiro
+cr22_1	1322	1373	credit-role	30	チェック	Testing
+cr22_2	1322	1373	credit-name	24	小西 浩之	Hiroyuki Konishi
+cr22_3	1322	1373	credit-name	24	高田 圭	Kei Takada
+cr23_1	1429	1481	credit-role	30	ムービーディレクション	Movie Direction
+cr23_2	1429	1481	credit-org	30	ダーツ	Darts
+cr23_3	1429	1481	credit-name	24	村上 豊	Yutaka Murakami
+cr23_4	1429	1481	credit-role	30	絵コンテ／演出	Storyboards & Staging
+cr23_5	1429	1481	credit-org	30	ダーツ	Darts
+cr23_6	1429	1481	credit-name	24	柿沼 秀樹	Hideki Kakinuma
+cr24_1	1487	1536	credit-role	30	作画	Animation
+cr24_2	1487	1536	credit-name	24	沙倉 拓実	Takumi Sakura
+cr24_3	1487	1536	credit-name	24	桂 樹	Itsuki Katsura
+cr24_4	1487	1536	credit-org	30	ゴリラ	Gorilla
+cr24_5	1487	1536	credit-name	24	大宅 光子	Mitsuko Oya
+cr24_6	1487	1536	credit-name	24	神戸 環	Tamaki Kanbe
+cr25_1	1542	1591	credit-role	30	作画	Animation
+cr25_2	1542	1591	credit-org	30	ゴリラ	Gorilla
+cr25_3	1542	1591	credit-name	24	清島 裕子	Yuko Kiyoshima
+cr25_4	1542	1591	credit-name	24	佐久間 しげ子	Shigeko Sakuma
+cr25_5	1542	1591	credit-name	24	湯川 信子	Nobuko Yukawa
+cr26_1	1597	1646	credit-role	30	美術	Background Art
+cr26_2	1597	1646	credit-name	24	井上 大助	Daisuke Inoue
+cr26_3	1597	1646	credit-role	30	撮影	Photography
+cr26_4	1597	1646	credit-name	24	J.C.STAFF	J.C.STAFF
+cr27_1	1652	1701	credit-role	30	デジタル撮影監督	Digital Photography Director
+cr27_2	1652	1701	credit-name	24	中出 三記夫	Mikio Nakade
+cr27_3	1652	1701	credit-role	30	デジタル撮影	Digital Photography
+cr27_4	1652	1701	credit-name	24	宇津崎 耕平	Kohei Utsuzaki
+cr27_5	1652	1701	credit-role	30	デジタル編集	Digital Editing
+cr27_6	1652	1701	credit-name	24	小野島 寛	Hiroshi Onojima
+cr28_1	1707	1758	credit-role	30	カラースキャン	Color Scanning
+cr28_2	1707	1758	credit-name	24	伊澤 剛	Tsuyoshi Izawa
+cr28_3	1707	1758	credit-role	30	カラーモデル	Color Models
+cr28_4	1707	1758	credit-name	24	東原 麻里	Mari Higashihara
+cr28_5	1707	1758	credit-role	30	インク＆ペイント	Ink & Paint
+cr28_6	1707	1758	credit-name	24	鈴木 美和子	Miwako Suzuki
+cr28_7	1707	1758	credit-name	24	安藤 智美	Tomomi Ando
+cr29_1	1814	1866	credit-role	30	音響効果	Sound Effects
+cr29_2	1814	1866	credit-name	24	稲船 義之	Yoshiyuki Inafune
+cr30_1	1872	1921	credit-role	30	サウンドエンジニア	Sound Engineer
+cr30_2	1872	1921	credit-name	24	黒川 博光	Hiromitsu Kurokawa
+cr30_3	1872	1921	credit-role	30	レコーディングエンジニア	Recording Engineers
+cr30_4	1872	1921	credit-name	24	下河 達也	Tatsuya Shimokawa
+cr30_5	1872	1921	credit-name	24	高橋 章	Akira Takahashi
+cr31_1	1927	1977	credit-role	30	テーマソング	Theme Song
+cr31_2	1927	1977	credit-name	24	「ゼンマイ仕掛けのRuby Angel」	"Clockwork Ruby Angel"
+cr31_3	1927	1977	credit-role	30	作詞	Lyrics
+cr31_4	1927	1977	credit-name	24	須藤 森	Shin Sudo
+cr31_5	1927	1977	credit-role	30	作曲[n]編曲	Music & Arrangement
+cr31_6	1927	1977	credit-name	24	松岡 基樹	Motoki Matsuoka
+cr31_7	1927	1977	credit-note	34	（ヴァーゴミュージック）	(Virgo Music)
+cr31_8	1927	1977	credit-role	30	唄	Vocals
+cr31_9	1927	1977	credit-name	24	岩男 潤子	Junko Iwao
+cr32_1	2034	2086	credit-role	30	プロモーション	Promotion
+cr32_2	2034	2086	credit-name	24	植木 久彦	Hisahiko Ueki
+cr33_1	2092	2141	credit-role	30	プロモーション	Promotion
+cr33_2	2092	2141	credit-name	24	大宮司 久寛	Hisahiro Daiguji
+cr34_1	2147	2198	credit-role	30	グラフィックデザイン	Graphic Design
+cr34_2	2147	2198	credit-name	24	伴野 晴彦	Haruhiko Banno
+cr35_1	2255	2297	credit-role	30	協力	Special Thanks
+cr35_2	2255	2297	credit-org	30	アクトインターナショナル	Act International
+cr35_3	2255	2297	credit-name	24	後藤 龍三	Ryuzo Goto
+cr35_4	2255	2297	credit-org	30	オフィスて・ら	Office Te-Ra
+cr35_5	2255	2297	credit-name	24	田中 聡	Satoshi Tanaka
+cr35_6	2255	2297	credit-name	24	木澤 浩一	Koichi Kizawa
+cr36_1	2303	2342	credit-role	30	協力	Special Thanks
+cr36_2	2303	2342	credit-org	30	キョウエイアドインターナショナル	Kyoei Ad International
+cr36_3	2303	2342	credit-name	24	湯地 昭仁	Akihito Yuji
+cr36_4	2303	2342	credit-name	24	太田 雅大	Masahiro Ota
+cr36_5	2303	2342	credit-org	30	伊藤印刷所	Ito Printing
+cr36_6	2303	2342	credit-name	24	伊藤 悦男	Etsuo Ito
+cr37_1	2348	2389	credit-role	30	協力	Special Thanks
+cr37_2	2348	2389	credit-org	30	ニッポン放送	Nippon Broadcasting System
+cr37_3	2348	2389	credit-note	34	「スーパーアニメガヒットTOP10」	"Super Anime-ga-Hit TOP 10"
+cr37_4	2348	2389	credit-name	24	越知 雄一	Yuichi Ochi
+cr37_5	2348	2389	credit-name	24	神田 比呂志	Hiroshi Kanda
+cr37_6	2348	2389	credit-name	24	田所 健太郎	Kentaro Tadokoro
+cr37_7	2348	2389	credit-name	24	大久保 太郎	Taro Okubo
+cr37_8	2348	2389	credit-name	24	遠藤 竜也	Tatsuya Endo
+cr38_1	2445	2487	credit-role	30	協力	Special Thanks
+cr38_2	2445	2487	credit-org	30	FMサウンズ	FM Sounds
+cr38_3	2445	2487	credit-name	24	内田 義夫	Yoshio Uchida
+cr38_4	2445	2487	credit-org	30	81プロデュース	81 Produce
+cr38_5	2445	2487	credit-name	24	南沢 道義	Michiyoshi Minamizawa
+cr38_6	2445	2487	credit-name	24	中野 徹	Toru Nakano
+cr38_7	2445	2487	credit-name	24	森 正一	Shoichi Mori
+cr39_1	2493	2534	credit-role	30	協力	Special Thanks
+cr39_2	2493	2534	credit-org	30	俳協	Haikyo
+cr39_3	2493	2534	credit-name	24	垂木 勉	Tsutomu Taruki
+cr39_4	2493	2534	credit-name	24	佐藤 康則	Yasunori Sato
+cr39_5	2493	2534	credit-org	30	ヴァーゴミュージック	Virgo Music
+cr39_6	2493	2534	credit-name	24	高橋 淳	Jun Takahashi
+cr40_1	2590	2632	credit-role	30	協力	Special Thanks
+cr40_2	2590	2632	credit-name	24	熊田 誠	Makoto Kumada
+cr40_3	2590	2632	credit-name	24	中村 秀裄	Hideyuki Nakamura
+cr40_4	2590	2632	credit-name	24	矢部 円香	Madoka Yabe
+cr40_5	2590	2632	credit-name	24	たなべ さとる	Satoru Tanabe
+cr41_1	2638	2677	credit-role	30	協力	Special Thanks
+cr41_2	2638	2677	credit-name	24	松代 守弘	Morihiro Matsushiro
+cr41_3	2638	2677	credit-name	24	藤井 卓	Takashi Fujii
+cr41_4	2638	2677	credit-name	24	長谷部 幸生	Yukio Hasebe
+cr41_5	2638	2677	credit-name	24	周田 直道	Naomichi Suda
+cr41_6	2638	2677	credit-name	24	山内 聡子	Satoko Yamauchi
+cr42_1	2683	2724	credit-role	30	協力	Special Thanks
+cr42_2	2683	2724	credit-name	24	安田 哲彦	Tetsuhiko Yasuda
+cr42_3	2683	2724	credit-name	24	荒井 智康	Tomoyasu Arai
+cr42_4	2683	2724	credit-name	24	吉田 康一郎	Koichiro Yoshida
+cr43_1	2780	2814	credit-role	30	ディレクター	Director
+cr43_2	2780	2814	credit-name	24	須藤 森	Shin Sudo
+cr44_1	2917	3011	credit-role	30	制作	Produced by
+cr44_2	2917	3011	credit-name	24	株式会社トリップス	Trips Inc.

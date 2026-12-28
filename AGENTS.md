@@ -10,6 +10,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Warp:     `python -X utf8 tools/skill.py emu.py build/foxjunction_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
 - States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/foxjunction_en.cue --warp tools/debug/warp.lua --out work/states --jobs 4` (all scenes from cold boot, ~6 min)
 - Viewer:   warp to `viewer_talk` or `viewer_status` with `--var "VIEW='1425.bin:0x6fb4,...'"` (any string in the game's box)
+- Text:     `python -X utf8 tools/check_translation.py` (lint, graphics, story verdicts); edit lines with `tools/batches.py fix FILE.tsv --since none`; codex reviews with `tools/review.py batch|story FILE...`
+- Graphics: `python -X utf8 tools/gfx.py` (draws the English graphics into build/gfx/)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

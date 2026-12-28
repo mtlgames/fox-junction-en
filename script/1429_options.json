@@ -6,8 +6,8 @@
   "ptr": [],
   "box": "destination",
   "jp": "目的地周辺の地形情報　　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Terrain around your goal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "ptr": [],
   "box": "destination",
   "jp": "次の目的地の範囲　　　　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Area of your next goal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "ptr": [],
   "box": "player_name",
   "jp": "ケイジ　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Cage",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ゼンマイ切れで使えません。　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "You can't use that. Its spring has run down.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "ptr": [],
   "box": "description",
   "jp": "パルマータがセットされてません。　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "No Palmata is set.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "ptr": [],
   "box": "description",
   "jp": "選択出来る武器がありません　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "There are no weapons you can choose.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "ptr": [],
   "box": "item_prompt",
   "jp": "パルマータを捨てますか？　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Discard this Palmata?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "ptr": [],
   "box": "item_prompt",
   "jp": "　使用しますか？　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "  Use it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "ptr": [],
   "box": "item_prompt",
   "jp": "　捨てますか？　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "  Discard it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "ptr": [],
   "box": "item_prompt",
   "jp": "　組み合わせますか？　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "  Combine it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "ptr": [],
   "box": "item_prompt",
   "jp": "どれを組み合わせますか？　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Combine it with what?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "ptr": [],
   "box": "description",
   "jp": "　使用出来ません　　　　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "  You can't use that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "ptr": [],
   "box": "description",
   "jp": "　複数は使えません　　　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "  You can only use one.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "ptr": [],
   "box": "description",
   "jp": "選択したアイテムはがらくたになってしまった！　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "The item you chose turned into junk!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "ptr": [],
   "box": "option_help",
   "jp": "一時中断し、セーブして終了します　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Pause here, save, and quit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "ptr": [],
   "box": "option_help",
   "jp": "控え室に戻ります　　　　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Return to the lobby",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "ptr": [],
   "box": "option_help",
   "jp": "サウンドをステレオにします　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Set the sound to stereo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "ptr": [],
   "box": "option_help",
   "jp": "サウンドをモノラルにします　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Set the sound to mono",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
   "ptr": [],
   "box": "option_prompt",
   "jp": "ゲームを中断しますか？　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Save and quit the game?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "ptr": [],
   "box": "option_prompt",
   "jp": "控え室に戻りますか？　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Return to the lobby?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "ptr": [],
   "box": "option_prompt",
   "jp": "現在は使用出来ません　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "You can't use that now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,8 +468,8 @@
   "ptr": [],
   "box": "item_prompt",
   "jp": "　ドラムが有りません　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "  You have no drums.",
+  "status": "done",
   "notes": ""
  }
 ]

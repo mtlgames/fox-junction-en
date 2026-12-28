@@ -7,8 +7,25 @@ Each row has w/2 code bytes: the row above's, XORed with the next literal byte w
 is one output word: 0 = next literal word, 1-15 = copy the word 1, 2, 4, w, w+1, 2w, 2w+1, 2w+2, 4w, 4w+1, 4w+2, 8w,
 8w+1, 8w+2 or 16w back. A 256-colour CLUT with flags 8 means the image is really 8-bit.
 
-Redraws need an **encoder** (not written yet): same format, and the result must fit the space the original used (or the
-entry grows and the DATAFILE index in the EXE moves).
+**Encoder** (verified: `ctim.encode` round-trips 44 images from 40 files, none larger than the original): the code bytes
+of a column form a chain down the rows, so the smallest result is found exactly. `ctim.replace` keeps the header and
+palette and fails if the new image is longer than the old one. The game masks the literal length to 16 bits.
+Stone or noise packs badly; a patch that repeats the 16 rows beside it packs to almost nothing (code 15).
+
+## Redraws (`tools/gfx.py`, phase 6)
+`python -X utf8 tools/gfx.py` draws every row of the survey below into `build/gfx/` from `script/intro.tsv` and
+`script/credits.tsv`: `NAME.ctim` is the block to put back at the same place, `credits/crNN.png` a transparent text layer
+per credit card. `--check` does it in memory (part of `tools/check.py`). Nothing with the game's art in it is committed.
+All eight pictures and 45 cards were looked at zoomed in, offline. Not yet seen in the game: that is phase 7.
+- The title's katakana ribbon only spells the English logo above it, so its ornament closes into a plain bar.
+- The sound-test labels keep the original's blank alternate lines and stay inside the old labels' widths; the widths
+  the code draws were not traced.
+- Credits: frame numbers per card are in `credits.tsv`. Every card lies on the same wall (frame 1702 is empty), shown
+  whole between start and end; between cards the picture changes in vertical strips, which phase 7 must rebuild.
+- Movie subtitles: `script/fmv.tsv`, seconds from the start of each movie, two lines of 40 at most. The Japanese was
+  transcribed by `tools/fmv_transcribe.py` and corrected against the plot; the speakers were checked on the frame at
+  the middle of every line (15 frames a second). m1_30 to m1_36 could be either official; the English fits both.
+- The karaoke scene shows only the music box: no lyrics on screen.
 
 ## Survey (phase 1)
 Method: `tools/ctim.py` (212 distinct images, every sheet looked at), `tools/tim_sweep.py` (20 raw TIMs),

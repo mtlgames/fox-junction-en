@@ -6,8 +6,8 @@
   "ptr": [],
   "box": "battle",
   "jp": "ライフギアを使った",
-  "en": "",
-  "status": "untranslated",
+  "en": "Used Life Gear!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "ptr": [],
   "box": "battle",
   "jp": "効果がなかった！",
-  "en": "",
-  "status": "untranslated",
+  "en": "No effect!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -1,0 +1,83 @@
+"""messages.py: paragraphs spread over fixed-width rows (Tiz's talk rows and the message drums).
+
+    python -X utf8 tools/messages.py mark    write "msg" (the first row's id) and "speaker" on every row of a message
+
+The game addresses rows by index through tables (docs/re/text.md, Message tables), so a message may take more or
+fewer rows than the Japanese as long as each pool's total holds. The build re-lays the rows and rewrites the tables.
+In script/ the whole English paragraph sits on the message's first row."""
+import json
+import struct
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SCRIPT = ROOT / "script"
+
+# file offset, entries, bytes per entry, (first, last) field offsets, rows shown past `last`, speaker
+TALK = [(0x6D84, 70, 8, 4, 0, "Tiz")]
+DRUMS = [(0x5D2E8, 59, 6, 2, 2, "J.B."), (0x5D44C, 19, 6, 2, 2, "Silka"), (0x5D4C0, 21, 6, 2, 2, "Li-Li"),
+         (0x5D540, 9, 6, 2, 2, ""), (0x5D578, 4, 6, 2, 2, "")]
+RECIPES = 0x5D540  # parts lists: every row is its own record, never one paragraph
+# bank: (tables, box, columns per row, rows per page)
+POOLS = {"1425_menu": (TALK, "talk", 32, 3), "1429_drums": (DRUMS, "drum", 26, 2)}
+
+
+def spans(data, tables):
+    """[(table entry offset, first row, end row, speaker, table)] with end exclusive."""
+    out = []
+    for start, count, size, field, extra, who in tables:
+        for i in range(count):
+            pos = start + i * size
+            first, last = struct.unpack_from("<2h", data, pos + field)
+            out.append((pos + field, first, last + extra, who, start))
+    return out
+
+
+def wrap(text, cols):
+    """Rows of at most cols half-width columns. [n] forces a break; fullwidth characters take two columns and must
+    start on an even one (one cell holds two letters)."""
+    rows = []
+    for part in text.split("[n]"):
+        line, *words = part.split(" ")
+        for word in words:
+            if line.strip() and columns(f"{line} {word}") > cols:
+                rows.append(line)
+                line = word
+            else:
+                line += f" {word}"
+        rows.append(line)
+    return rows
+
+
+def columns(text):
+    n = 0
+    for c in text:
+        n += 1 if c.isascii() else 2 + n % 2
+    return n
+
+
+def mark():
+    """Read the tables from the verified disc and tag the rows; safe to run again."""
+    import extract
+    files = extract.original()
+    for bank, (tables, box, _, _) in POOLS.items():
+        path = SCRIPT / f"{bank}.json"
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        rows = [r for r in doc if r["box"] == box]
+        seen = {}
+        for _, first, end, who, table in spans(files[bank.split("_")[0]], tables):
+            for i in range(first, end):
+                head = rows[i if table == RECIPES else first]["id"]
+                if seen.setdefault(i, head) != head:
+                    raise ValueError(f"{bank} row {i} is in two messages: {seen[i]}, {head}")
+                rows[i]["msg"] = head
+                rows[i]["speaker"] = who
+        free = [r["id"] for i, r in enumerate(rows) if i not in seen]
+        path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+        print(f"{bank}: {len(rows)} rows, {len(set(seen.values()))} messages, not in a table: {free}")
+
+
+if __name__ == "__main__":
+    if sys.argv[1:] != ["mark"]:
+        sys.exit(__doc__)
+    mark()

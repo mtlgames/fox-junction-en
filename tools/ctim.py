@@ -1,4 +1,4 @@
-"""ctim.py: the game's compressed TIM format, decoder and contact sheets (EXE unpacker at 0x800182e8).
+"""ctim.py: the game's compressed TIM format, decoder, encoder and contact sheets (EXE unpacker at 0x800182e8).
 
     python -X utf8 tools/ctim.py [--out work/ctim]
 
@@ -14,6 +14,7 @@ import argparse
 import struct
 from pathlib import Path
 
+import numpy as np
 from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -74,6 +75,57 @@ def decode(data, t):
                     out.append(data[word] | data[word + 1] << 8)
                     word += 2
     return struct.pack(f"<{len(out)}H", *out), word
+
+
+def encode(pixels, w, h):
+    """The image block's data (two u32 lengths, mask, literal bytes, literal words) for w words x h rows.
+
+    Which nibbles are valid depends only on the finished pixels, so the code bytes of one column form a chain down the
+    rows: 8 bits to change the byte, 16 per nibble that takes a literal word. The cheapest chain is found exactly."""
+    px = np.frombuffer(pixels, "<u2").astype(np.int32)
+    cost = np.full((w * h, 16), 1000, np.int32)  # bits for word i when its nibble is n
+    cost[:, 0] = 16
+    for n, (rows, words) in enumerate(BACK, 1):
+        back = rows * w + words
+        before = np.concatenate([np.zeros(back, np.int32), px[:-back]])  # the decoder reads 0 before the start
+        cost[before == px, n] = 0
+    cost = cost.reshape(h, w // 2, 2, 16)
+    pair = (cost[:, :, 0, :, None] + cost[:, :, 1, None, :]).reshape(h, w // 2, 256)
+    total = np.full((w // 2, 256), 8, np.int32)  # the row above the first is all zero bytes
+    total[:, 0] = 0
+    came = np.empty((h, w // 2, 256), np.uint8)  # the byte above, for each byte
+    for y in range(h):
+        best = total.argmin(axis=1)
+        jump = total[np.arange(w // 2), best] + 8
+        stay = total <= jump[:, None]
+        came[y] = np.where(stay, np.arange(256), best[:, None])
+        total = np.where(stay, total, jump[:, None]) + pair[y]
+    code = np.empty((h, w // 2), np.uint8)
+    state = total.argmin(axis=1)
+    for y in range(h - 1, -1, -1):
+        code[y] = state
+        state = came[y][np.arange(w // 2), state]
+    change = code ^ np.vstack([np.zeros((1, w // 2), np.uint8), code[:-1]])
+    lits = change[change != 0].tobytes()
+    lits += b"\0" * (len(lits) % 2)
+    assert len(lits) < 0x10000, "the game masks the literal length to 16 bits"
+    nibbles = np.stack([code >> 4, code & 15], axis=2).reshape(-1)
+    mask = np.packbits(change.reshape(-1) != 0).tobytes()
+    mask += b"\0" * (len(mask) % 2)
+    return struct.pack("<II", len(mask), len(lits)) + mask + lits + px[nibbles == 0].astype("<u2").tobytes()
+
+
+def replace(data, off, pixels):
+    """The compressed TIM at off with new pixels: header and palette kept, padded with zeros to its old length (an
+    image that ends its file may also use the zeros after it, up to the end of the sector)."""
+    t = parse(data, off)
+    _, end = decode(data, t)
+    if not any(data[end:]):
+        end = len(data)
+    new = data[off:t["mask"] - 8] + encode(pixels, t["w"], t["h"])
+    if len(new) > end - off:
+        raise ValueError(f"{len(new)} bytes, the original has {end - off}")
+    return new + b"\0" * (end - off - len(new))
 
 
 def depth(t):

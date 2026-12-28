@@ -1,0 +1,17 @@
+id	box	max	jp	en
+in01	intro	42	忘れてはいませんか？[n]誰もが心に持っている[n]新しいけれど古い、古いけれど新しい[n]大切な、大切な記憶たち	Have you forgotten them?[n]The memories we all keep in our hearts,[n]new and yet old, old and yet new,[n]so very, very precious...
+in02	intro	44	このお話の舞台は[n]そんな想い出のような大昔の街跡が[n]いたるところにちらばる世界・・・	Our story is set in a world[n]where the ruins of ancient cities lie[n]scattered all around, like those memories...
+in03	intro	42	危険なトラップと[n]不気味なオートマータがうごめき[n]しかし、かつての技術や生活が[n]たくさん詰まった[n]その都市の成れの果てを[n]人々は手に入れたがりました	Deadly traps lay in wait there,[n]and eerie automata prowled.[n]But the ruins also held the technology[n]and traces of everyday life[n]from an age long past,[n]and people longed to claim them.
+in04	intro	42	「ハンター」と呼ばれる人たちが[n]携帯機器を駆使して[n]旧都市を開放して歩き[n]人々の憧れと尊敬を集めたのは[n]むしろ当たり前だったのかもしれません	Those called "hunters" went out[n]with their portable devices,[n]freeing one old city after another.[n]That people admired and respected them[n]was perhaps only natural.
+in05	intro	42	そしてこのたび[n]また新たな過去の街が開放されました[n]実はここで大変なことが[n]起こってしまったのです	And now, one more city[n]of the past has been freed.[n]But there, as it happens,[n]something terrible took place.
+in06	intro	42	ここから先は、ハンターとしては[n]まだ未知数の少年「ケイジ」[n]彼に案内してもらうとしましょう	From here on, let us have as our guide[n]a boy still untested as a hunter:[n]Cage.
+in07	intro	42	あなたの探し物[n]どうか、みつけてください・・・	Whatever it is you are looking for,[n]please, find it...
+gx01	title-card	24	旅立ちの旋律	Melody of Departure
+gx02	title-card	24	過去への旋律	Melody to the Past
+gx03	title-card	24	時を刻む旋律	Melody That Keeps Time
+gx05	sound-test	24	選曲できます	Choose a song
+gx06	sound-test	24	演奏中	Playing
+gx07	sound-test	12	再生	Play
+gx08	sound-test	12	停止	Stop
+gx09	sign	24	動画的広告	Ad in Motion
+gx10	sign	24	射的	Shooting Gallery

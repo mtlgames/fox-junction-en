@@ -6,9 +6,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "もう戻って来ちゃったの？お父さん",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Back already? Dad always used to say, if you get into a fight, don't come home until you've won.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_06fb4",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_06fd5",
@@ -18,8 +20,10 @@
   "box": "talk",
   "jp": "がよく言ってたよ。ケンカしたら勝",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_06fb4",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_06ff6",
@@ -29,8 +33,10 @@
   "box": "talk",
   "jp": "つまで帰ってくるなって。　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_06fb4",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07017",
@@ -39,9 +45,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "またやられちゃったの？もうやめて",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "They beat you again? Want to quit and play some video games? Nah, you'd never do that. Okay, get back out there!",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07017",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07038",
@@ -51,8 +59,10 @@
   "box": "talk",
   "jp": "テレビゲームでもする？そんなこと",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07017",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07059",
@@ -62,8 +72,10 @@
   "box": "talk",
   "jp": "ないよね。　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07017",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0707a",
@@ -73,8 +85,10 @@
   "box": "talk",
   "jp": "じゃあ、もう一度頑張って。　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07017",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0709b",
@@ -83,9 +97,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "ケイジ、もう少しだよ。ここであき",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Cage, you're almost there. Quit now and it was all for nothing!",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0709b",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_070bc",
@@ -95,8 +111,10 @@
   "box": "talk",
   "jp": "らめたら今までの苦労が水の泡だよ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0709b",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_070dd",
@@ -105,9 +123,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "ねえ、ケイジ。怒らないから正直に",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Hey, Cage. I won't get mad, so be honest. Who's your type: me, Silka, or Li-Li?",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_070dd",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_070fe",
@@ -117,8 +137,10 @@
   "box": "talk",
   "jp": "言って。わたしとシルカとリイリイ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_070dd",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0711f",
@@ -128,8 +150,10 @@
   "box": "talk",
   "jp": "のうち、誰がタイプ？　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_070dd",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07140",
@@ -138,9 +162,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "Ｊ．Ｂ．ってステキね。わたし、フ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "J.B. is so dreamy. I think I'm a fan now. You're still my number one, of course, Cage.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07140",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07161",
@@ -150,8 +176,10 @@
   "box": "talk",
   "jp": "ァンになっちゃった。もちろん、ケ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07140",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07182",
@@ -161,8 +189,10 @@
   "box": "talk",
   "jp": "イジが一番だけどね。　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07140",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_071a3",
@@ -171,9 +201,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "ケイジ、頑張ってシルカを助け出し",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Go save Silka, Cage. So we can hear her music one more time.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_071a3",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_071c4",
@@ -183,8 +215,10 @@
   "box": "talk",
   "jp": "て。もう一度、シルカの曲を聴くた",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_071a3",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_071e5",
@@ -194,8 +228,10 @@
   "box": "talk",
   "jp": "めに。　　　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_071a3",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07206",
@@ -204,9 +240,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "ハンターの一人が言ってた。前にも",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "One of the hunters told me something. A city ran wild out of nowhere once before. And Silka was the guest that time, too.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07206",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07227",
@@ -216,8 +254,10 @@
   "box": "talk",
   "jp": "突然都市が暴走したことがあるって",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07206",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07248",
@@ -227,8 +267,10 @@
   "box": "talk",
   "jp": "そのときもシルカがゲストだったそ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07206",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07269",
@@ -238,8 +280,10 @@
   "box": "talk",
   "jp": "うよ。　　　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07206",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0728a",
@@ -248,9 +292,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "ケイジ、悔しいよ。わたしがハンタ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Oh, Cage, it's not fair. If I were a hunter, I could be out there fighting with you.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0728a",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_072ab",
@@ -260,8 +306,10 @@
   "box": "talk",
   "jp": "ーだったらケイジと一緒に戦えるの",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0728a",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_072cc",
@@ -271,8 +319,10 @@
   "box": "talk",
   "jp": "に。　　　　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0728a",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_072ed",
@@ -281,9 +331,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "ケイジはまだＪ．Ｂ．のことを恨ん",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Cage, do you still hold a grudge against J.B.? Your dad was a great hunter. You still think J.B. stole his glory?",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_072ed",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0730e",
@@ -293,8 +345,10 @@
   "box": "talk",
   "jp": "でいるの？名ハンターだったお父さ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_072ed",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0732f",
@@ -304,8 +358,10 @@
   "box": "talk",
   "jp": "んの栄光を奪った男だって。　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_072ed",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07350",
@@ -314,9 +370,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "街はこの事件の話題でもちきりだよ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "It's all anyone in town talks about: \"Silka Missing.\" If you crack this case, Cage, you'll be a hero overnight!",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07350",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07371",
@@ -326,8 +384,10 @@
   "box": "talk",
   "jp": "「シルカ行方不明」って。　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07350",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07392",
@@ -337,8 +397,10 @@
   "box": "talk",
   "jp": "もしケイジが解決したら、一躍ヒー",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07350",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_073b3",
@@ -348,8 +410,10 @@
   "box": "talk",
   "jp": "ローだよ！　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07350",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_073d4",
@@ -358,9 +422,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "せっかくのゲストの二人が空間に入",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Our two guests had only just stepped into the space when it happened... Poor Silka. Poor Li-Li...",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_073d4",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_073f5",
@@ -370,8 +436,10 @@
   "box": "talk",
   "jp": "った直後に事故が起こるなんて・・",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_073d4",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07416",
@@ -381,8 +449,10 @@
   "box": "talk",
   "jp": "シルカとリィリィがかわいそう・・",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_073d4",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07437",
@@ -391,9 +461,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "ケイジ、Ｊ．Ｂ．は一流のハンター",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "J.B. is a top hunter, Cage. Why not let him help you a little?",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07437",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07458",
@@ -403,8 +475,10 @@
   "box": "talk",
   "jp": "よ。少しは彼の力も借りたら？　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07437",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07479",
@@ -413,9 +487,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "Ｊ．Ｂ．からのメッセージは絶対に",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "J.B.'s messages are bound to be useful, you know.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07479",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0749a",
@@ -425,8 +501,10 @@
   "box": "talk",
   "jp": "ためになるはずよ。　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07479",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_074bb",
@@ -435,9 +513,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "ケイジ、無事に帰ってきてね　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Come back safe, Cage.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_074bb",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_074dc",
@@ -446,9 +526,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "ケイジ！絶対二人を見つけてね。　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Cage! You have to find them both!",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_074dc",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_074fd",
@@ -457,9 +539,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "何か手がかりはつかめたの？　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Did you find any clues?",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_074fd",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0751e",
@@ -468,9 +552,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "ケイジ、ひと休みした方がいいわ。",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "You should take a break, Cage. How about some of Silka's music? You love it so much...",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0751e",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0753f",
@@ -480,8 +566,10 @@
   "box": "talk",
   "jp": "大好きなシルカの曲でも聴いてリラ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0751e",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07560",
@@ -491,8 +579,10 @@
   "box": "talk",
   "jp": "ックスしたら・・・？　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0751e",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07581",
@@ -501,9 +591,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "Ｊ．Ｂ．もまだシルカを見つけられ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "J.B. hasn't found Silka either. We have to hurry... They say the runaway space is spreading even farther now.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07581",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_075a2",
@@ -513,8 +605,10 @@
   "box": "talk",
   "jp": "ないようだわ。早くしないと・・・",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07581",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_075c3",
@@ -524,8 +618,10 @@
   "box": "talk",
   "jp": "暴走はさらにひろがっているそうよ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07581",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_075e4",
@@ -534,9 +630,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "ケイジ、そのギアドライブでほんと",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Cage, will you really be safe with that old Gear Drive?",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_075e4",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07605",
@@ -546,8 +644,10 @@
   "box": "talk",
   "jp": "に大丈夫なの？　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_075e4",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07626",
@@ -558,7 +658,9 @@
   "jp": "ＲＥＡＤＹ　ＧＯ！　　　　　　　",
   "en": "",
   "status": "untranslated",
-  "notes": ""
+  "notes": "",
+  "msg": "1425_07626",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07647",
@@ -569,7 +671,9 @@
   "jp": "ＳＴＡＧＥ　ＣＬＥＡＲ！　　　　",
   "en": "",
   "status": "untranslated",
-  "notes": ""
+  "notes": "",
+  "msg": "1425_07647",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07668",
@@ -578,9 +682,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "メモリーカードがありません　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "There is no memory card.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07668",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07689",
@@ -589,9 +695,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "フォックスジャンクションのセーブ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "There is no Fox Junction save data.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07689",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_076aa",
@@ -601,8 +709,10 @@
   "box": "talk",
   "jp": "データがありません　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07689",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_076cb",
@@ -611,9 +721,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "スタートするファイルを選んでね　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Pick a file to start![n]Play time ｜  Area  ｜  Skill",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_076cb",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_076ec",
@@ -623,8 +735,10 @@
   "box": "talk",
   "jp": "　時：　分｜　場所　｜　熟練度　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_076cb",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0770d",
@@ -635,7 +749,9 @@
   "jp": "　　　　　　　　　　　　　　　　",
   "en": "",
   "status": "padding",
-  "notes": ""
+  "notes": "",
+  "msg": "1425_076cb",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0772e",
@@ -644,9 +760,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "頑張ってね　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Good luck!",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0772e",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0774f",
@@ -655,9 +773,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "気をつけてね　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Be careful!",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0774f",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07770",
@@ -666,9 +786,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "待ってるからね　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "I'll be waiting!",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07770",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07791",
@@ -677,9 +799,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "データを保存できませんが、続けま",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Can't save data. Continue?",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07791",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_077b2",
@@ -689,8 +813,10 @@
   "box": "talk",
   "jp": "すか？　　　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07791",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_077d3",
@@ -701,7 +827,9 @@
   "jp": "　　　　　　　　　　　　　　　　",
   "en": "",
   "status": "padding",
-  "notes": ""
+  "notes": "",
+  "msg": "1425_07791",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_077f4",
@@ -710,9 +838,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "ゲームデータを保存する領域を作り",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "This will create a save file.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_077f4",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07815",
@@ -722,8 +852,10 @@
   "box": "talk",
   "jp": "ます　　　　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_077f4",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07836",
@@ -734,7 +866,9 @@
   "jp": "　　　　　　　　　　　　　　　　",
   "en": "",
   "status": "padding",
-  "notes": ""
+  "notes": "",
+  "msg": "1425_077f4",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07857",
@@ -743,9 +877,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "メモリーカードが　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "The memory card[n]is full.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07857",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07878",
@@ -755,8 +891,10 @@
   "box": "talk",
   "jp": "いっぱいです　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07857",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07899",
@@ -765,9 +903,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "このメモリーカードはフォーマット",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "This memory card isn't formatted. Format it?",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07899",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_078ba",
@@ -777,8 +917,10 @@
   "box": "talk",
   "jp": "されていません。フォーマットしま",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07899",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_078db",
@@ -788,8 +930,10 @@
   "box": "talk",
   "jp": "すか？　　　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07899",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_078fc",
@@ -798,9 +942,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "　　　　　　　　　　　　　　　　",
-  "en": "",
+  "en": "[n]Is this okay?",
   "status": "padding",
-  "notes": ""
+  "notes": "",
+  "msg": "1425_078fc",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0791d",
@@ -810,8 +956,10 @@
   "box": "talk",
   "jp": "これでいいかな？　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_078fc",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0793e",
@@ -822,7 +970,9 @@
   "jp": "　　　　　　　　　　　　　　　　",
   "en": "",
   "status": "padding",
-  "notes": ""
+  "notes": "",
+  "msg": "1425_078fc",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0795f",
@@ -831,9 +981,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "ファイルを選んでね　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Pick a file![n]Play time ｜  Area  ｜  Skill",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0795f",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07980",
@@ -843,8 +995,10 @@
   "box": "talk",
   "jp": "　時：　分｜　場所　｜　熟練度　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0795f",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_079a1",
@@ -855,7 +1009,9 @@
   "jp": "　　　　　　　　　　　　　　　　",
   "en": "",
   "status": "padding",
-  "notes": ""
+  "notes": "",
+  "msg": "1425_0795f",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_079c2",
@@ -864,9 +1020,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "写す場所を選んでね　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Pick where to copy it![n]Play time ｜  Area  ｜  Skill",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_079c2",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_079e3",
@@ -876,8 +1034,10 @@
   "box": "talk",
   "jp": "　時：　分｜　場所　｜　熟練度　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_079c2",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07a04",
@@ -888,7 +1048,9 @@
   "jp": "　　　　　　　　　　　　　　　　",
   "en": "",
   "status": "padding",
-  "notes": ""
+  "notes": "",
+  "msg": "1425_079c2",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07a25",
@@ -897,9 +1059,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "ムービーを選んでね　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Pick a movie!",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07a25",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07a46",
@@ -908,9 +1072,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "どれがいいかな？　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Which one do you want?",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07a46",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07a67",
@@ -919,8 +1085,8 @@
   "ptr": [],
   "box": "talk",
   "jp": "あなたの名前を教えて　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Tell me your name!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -930,9 +1096,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "どれにする？　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "What'll it be?",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07a88",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07aa9",
@@ -941,8 +1109,8 @@
   "ptr": [],
   "box": "talk",
   "jp": "クリア時間ランキングです　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Here's the clear time ranking!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -952,8 +1120,8 @@
   "ptr": [],
   "box": "talk",
   "jp": "到達レベルランキングです　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Here's the skill level ranking!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -963,9 +1131,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "期待してたのになぁ残念。気を取り",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Aww, and I had such high hopes. Shake it off and try again!",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07aeb",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07b0c",
@@ -975,8 +1145,10 @@
   "box": "talk",
   "jp": "直してもう一度チャレンジよ。　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07aeb",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07b2d",
@@ -985,9 +1157,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "こんなにぼろぼろになってもハンタ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "So hunters have to keep fighting even when they're this beat up... I believe in you. I know you can do it, Cage.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07b2d",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07b4e",
@@ -997,8 +1171,10 @@
   "box": "talk",
   "jp": "ーって戦わなくちゃいけないんだね",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07b2d",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07b6f",
@@ -1008,8 +1184,10 @@
   "box": "talk",
   "jp": "わたし信じてるから。　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07b2d",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07b90",
@@ -1019,8 +1197,10 @@
   "box": "talk",
   "jp": "ケイジならきっとやれるって。　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07b2d",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07bb1",
@@ -1029,9 +1209,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "しっかりしてよ、こんなことでくじ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Pull yourself together! You can't let this get you down.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07bb1",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07bd2",
@@ -1041,8 +1223,10 @@
   "box": "talk",
   "jp": "けてちゃ駄目だよ。　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07bb1",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07bf3",
@@ -1051,9 +1235,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "よかった・・・死んじゃったかと思",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Thank goodness... I thought you were dead. Come on, no time to lie around in a place like this! There are people out there waiting for you to save them.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07bf3",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07c14",
@@ -1063,8 +1249,10 @@
   "box": "talk",
   "jp": "ったわ。さあさあこんなところでの",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07bf3",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07c35",
@@ -1074,8 +1262,10 @@
   "box": "talk",
   "jp": "んびりしてるヒマなんかないわよ。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07bf3",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07c56",
@@ -1085,8 +1275,10 @@
   "box": "talk",
   "jp": "あなたの助けを待ってる人がいるん",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07bf3",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07c77",
@@ -1096,8 +1288,10 @@
   "box": "talk",
   "jp": "だからね。　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07bf3",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07c98",
@@ -1106,9 +1300,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "もう、心配させないでよ。今回はた",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Don't scare me like that! You got lucky this time, because J.B. happened to find you and brought you home. It won't always work out that way, you know.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07c98",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07cb9",
@@ -1118,8 +1314,10 @@
   "box": "talk",
   "jp": "またまＪ．Ｂ．が見つけて、連れて",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07c98",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07cda",
@@ -1129,8 +1327,10 @@
   "box": "talk",
   "jp": "来てくれたからよかったようなもの",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07c98",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07cfb",
@@ -1140,8 +1340,10 @@
   "box": "talk",
   "jp": "の、いつもそううまくいくわけない",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07c98",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07d1c",
@@ -1151,8 +1353,10 @@
   "box": "talk",
   "jp": "んだから。　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07c98",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07d3d",
@@ -1161,9 +1365,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "こんなレベルでＪ．Ｂ．のお世話に",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "If you need J.B. to bail you out at this level, you're in for a rough time later on.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07d3d",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07d5e",
@@ -1173,8 +1379,10 @@
   "box": "talk",
   "jp": "なってるようじゃ、この先つらいわ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07d3d",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07d7f",
@@ -1184,8 +1392,10 @@
   "box": "talk",
   "jp": "よ。　　　　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07d3d",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07da0",
@@ -1194,9 +1404,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "いいところまで行ったんだけど、惜",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "You got pretty far, too. That was so close!",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07da0",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07dc1",
@@ -1206,8 +1418,10 @@
   "box": "talk",
   "jp": "しかったね。　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07da0",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07de2",
@@ -1216,9 +1430,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "あ、ケイジ気がついた？Ｊ．Ｂ．も",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Oh, Cage, you're awake? J.B. is having a hard time too, I think. He was covered in cuts.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07de2",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07e03",
@@ -1228,8 +1444,10 @@
   "box": "talk",
   "jp": "苦戦しているみたい。傷だらけだっ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07de2",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07e24",
@@ -1239,8 +1457,10 @@
   "box": "talk",
   "jp": "たよ。　　　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07de2",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07e45",
@@ -1249,9 +1469,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "ケイジ！　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Cage![n]I'm so glad you're back safe!",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07e45",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07e66",
@@ -1261,8 +1483,10 @@
   "box": "talk",
   "jp": "よかった、無事で帰ってきてくれて",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07e45",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07e87",
@@ -1271,9 +1495,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "Ｊ．Ｂ．が先にリィリィを助けちゃ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "It's too bad J.B. got to Li-Li first, but hey, he's a master.[n]The thing is, Silka's still trapped in there. J.B. already went on ahead.[n]And you, Cage... You're going too, aren't you? Okay...",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07e87",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07ea8",
@@ -1283,8 +1509,10 @@
   "box": "talk",
   "jp": "ったことは残念だけどま、相手は名",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07e87",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07ec9",
@@ -1294,8 +1522,10 @@
   "box": "talk",
   "jp": "人だしね。　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07e87",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07eea",
@@ -1305,8 +1535,10 @@
   "box": "talk",
   "jp": "でもね、まだシルカが取り残された",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07e87",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07f0b",
@@ -1316,8 +1548,10 @@
   "box": "talk",
   "jp": "ままなの。Ｊ．Ｂ．は先に行っちゃ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07e87",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07f2c",
@@ -1327,8 +1561,10 @@
   "box": "talk",
   "jp": "った。　　　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07e87",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07f4d",
@@ -1338,8 +1574,10 @@
   "box": "talk",
   "jp": "ケイジは・・・やっぱり行くんだよ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07e87",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07f6e",
@@ -1349,8 +1587,10 @@
   "box": "talk",
   "jp": "ね。わかった・・・　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07e87",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07f8f",
@@ -1359,9 +1599,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "わたしずっと待ってるからね　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "I'll be here waiting, always.[n]Go get 'em!",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07f8f",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07fb0",
@@ -1371,8 +1613,10 @@
   "box": "talk",
   "jp": "ガンバレ！　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07f8f",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07fd1",
@@ -1381,9 +1625,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "ケイジ！やったね！　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Cage! You did it![n]You're amazing! You saved Li-Li before J.B. could! Maybe you do have a gift for hunting, Cage.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07fd1",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_07ff2",
@@ -1393,8 +1639,10 @@
   "box": "talk",
   "jp": "すごいよ、Ｊ．Ｂ．より先にリィリ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07fd1",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_08013",
@@ -1404,8 +1652,10 @@
   "box": "talk",
   "jp": "ィを助けちゃうんだもの。ケイジ、",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07fd1",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_08034",
@@ -1415,8 +1665,10 @@
   "box": "talk",
   "jp": "ハンターの才能あるかも。　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_07fd1",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_08055",
@@ -1425,9 +1677,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "でもね、まだシルカが取り残された",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "The thing is, Silka's still trapped in there. J.B. already went on ahead.[n]And you, Cage... You're going too, aren't you? Okay...",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_08055",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_08076",
@@ -1437,8 +1691,10 @@
   "box": "talk",
   "jp": "ままなの。Ｊ．Ｂ．は先に行っちゃ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_08055",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_08097",
@@ -1448,8 +1704,10 @@
   "box": "talk",
   "jp": "った。　　　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_08055",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_080b8",
@@ -1459,8 +1717,10 @@
   "box": "talk",
   "jp": "ケイジは・・・やっぱり行くんだよ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_08055",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_080d9",
@@ -1470,8 +1730,10 @@
   "box": "talk",
   "jp": "ね。わかった・・・　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_08055",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_080fa",
@@ -1480,9 +1742,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "わたしずっと待ってるからね　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "I'll be here waiting, always.[n]Go get 'em!",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_080fa",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0811b",
@@ -1492,8 +1756,10 @@
   "box": "talk",
   "jp": "ガンバレ！　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_080fa",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0813c",
@@ -1502,9 +1768,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "トライアルモードは、時間を競うゲ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Trial Mode is a race against the clock. Visit two towers, then get to the goal. How much time can you shave off? You've got to make it through first, of course. Okay, good luck!",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0813c",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0815d",
@@ -1514,8 +1782,10 @@
   "box": "talk",
   "jp": "ームだよ。２つの塔をまわってから",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0813c",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0817e",
@@ -1525,8 +1795,10 @@
   "box": "talk",
   "jp": "目的地にいくまでをどれだけ縮めら",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0813c",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0819f",
@@ -1536,8 +1808,10 @@
   "box": "talk",
   "jp": "れるかが勝負。失敗しないことが大",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0813c",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_081c0",
@@ -1547,8 +1821,10 @@
   "box": "talk",
   "jp": "前提よ。じゃ、がんばってね。　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0813c",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_081e1",
@@ -1557,9 +1833,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "さぁ行くわよ！　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Okay, here we go!",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_081e1",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_08202",
@@ -1568,9 +1846,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "ケイジだったらこれくらいどうって",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "This should be nothing for you, right, Cage?",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_08202",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_08223",
@@ -1580,8 +1860,10 @@
   "box": "talk",
   "jp": "ことないわよね。　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_08202",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_08244",
@@ -1590,9 +1872,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "ちょっと焦っちゃったかな、　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Maybe you rushed it a little.[n]Try to stay calm next time.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_08244",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_08265",
@@ -1602,8 +1886,10 @@
   "box": "talk",
   "jp": "もう少し落ち着いてね。　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_08244",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_08286",
@@ -1612,9 +1898,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "おめでとう　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Congratulations!",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_08286",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_082a7",
@@ -1623,9 +1911,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "やったね！　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "You did it!",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_082a7",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_082c8",
@@ -1634,9 +1924,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "ランキング入賞だよ　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "You made the rankings!",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_082c8",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_082e9",
@@ -1647,7 +1939,9 @@
   "jp": "　　　　　　　　　　　　　　　　",
   "en": "",
   "status": "padding",
-  "notes": ""
+  "notes": "",
+  "msg": "1425_082e9",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0830a",
@@ -1658,7 +1952,9 @@
   "jp": "　　　　　　　　　　　　　　　　",
   "en": "",
   "status": "padding",
-  "notes": ""
+  "notes": "",
+  "msg": "1425_082e9",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0832b",
@@ -1669,7 +1965,9 @@
   "jp": "　　　　　　　　　　　　　　　　",
   "en": "",
   "status": "padding",
-  "notes": ""
+  "notes": "",
+  "msg": "1425_082e9",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0834c",
@@ -1678,9 +1976,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "　　メモリーカードチェック中　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "    Checking memory card...[n]    Please don't remove it.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0834c",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0836d",
@@ -1690,8 +1990,10 @@
   "box": "talk",
   "jp": "　　カードを抜かないで下さい　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0834c",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0838e",
@@ -1700,9 +2002,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "　　メモリーカードロード中　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "    Loading from memory card...[n]    Please don't remove it.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0838e",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_083af",
@@ -1712,8 +2016,10 @@
   "box": "talk",
   "jp": "　　カードを抜かないで下さい　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0838e",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_083d0",
@@ -1722,9 +2028,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "　　メモリーカードセーブ中　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "    Saving to memory card...[n]    Please don't remove it.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_083d0",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_083f1",
@@ -1734,8 +2042,10 @@
   "box": "talk",
   "jp": "　　カードを抜かないで下さい　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_083d0",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_08412",
@@ -1744,9 +2054,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "　メモリーカードが抜かれました　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "  The memory card was removed.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_08412",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_08433",
@@ -1755,9 +2067,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "セーブできるブロックがありません",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "No free blocks to save in. Can't save data. Continue?",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_08433",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_08454",
@@ -1767,8 +2081,10 @@
   "box": "talk",
   "jp": "データを保存できませんが、続けま",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_08433",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_08475",
@@ -1778,8 +2094,10 @@
   "box": "talk",
   "jp": "すか？　　　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_08433",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_08496",
@@ -1788,9 +2106,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "メモリーカードがありません。　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "There is no memory card.[n]Can't save data. Continue?",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_08496",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_084b7",
@@ -1800,8 +2120,10 @@
   "box": "talk",
   "jp": "データを保存できませんが、続けま",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_08496",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_084d8",
@@ -1811,8 +2133,10 @@
   "box": "talk",
   "jp": "すか？　　　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_08496",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_084f9",
@@ -1821,9 +2145,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "元のメモリーカードがありません。",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Original memory card is missing. Can't save data. Continue?",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_084f9",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0851a",
@@ -1833,8 +2159,10 @@
   "box": "talk",
   "jp": "データを保存できませんが、続けま",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_084f9",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0853b",
@@ -1844,8 +2172,10 @@
   "box": "talk",
   "jp": "すか？　　　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1425_084f9",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_0855c",
@@ -1854,9 +2184,11 @@
   "ptr": [],
   "box": "talk",
   "jp": "　　　ファイルがありません　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "      There are no files.",
+  "status": "done",
+  "notes": "",
+  "msg": "1425_0855c",
+  "speaker": "Tiz"
  },
  {
   "id": "1425_08580",
@@ -1997,8 +2329,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "ストーリーモード",
-  "en": "",
-  "status": "untranslated",
+  "en": "Story Mode",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2008,8 +2340,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "トライアルモード",
-  "en": "",
-  "status": "untranslated",
+  "en": "Trial Mode",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2019,8 +2351,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "メモリーカード　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Memory Card",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2030,8 +2362,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "オプション　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Options",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2074,8 +2406,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "スタート　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Start",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2085,8 +2417,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "ランキング　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Ranking",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2096,8 +2428,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "名前を変える　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Change Name",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2107,8 +2439,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "ファイルを写す　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Copy File",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2118,8 +2450,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "ファイルを消す　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Delete File",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2129,8 +2461,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "サウンド　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Sound",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2140,8 +2472,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "バイブレーション",
-  "en": "",
-  "status": "untranslated",
+  "en": "Vibration",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2151,8 +2483,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "おまけ！　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Extras!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2162,8 +2494,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "ステレオ　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Stereo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2173,8 +2505,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "モノラル　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Mono",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2184,8 +2516,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "振動オン　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Vibration On",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2195,8 +2527,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "振動オフ　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Vibration Off",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2206,8 +2538,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "ムービー１　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Movie 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2217,8 +2549,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "ムービー２　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Movie 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2228,8 +2560,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "ムービー３　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Movie 3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2239,8 +2571,8 @@
   "ptr": [],
   "box": "menu",
   "jp": "カラオケ　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Karaoke",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2250,8 +2582,8 @@
   "ptr": [],
   "box": "area_name",
   "jp": "砂漠都市",
-  "en": "",
-  "status": "untranslated",
+  "en": "Desert",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2261,8 +2593,8 @@
   "ptr": [],
   "box": "area_name",
   "jp": "幻想迷路",
-  "en": "",
-  "status": "untranslated",
+  "en": "Maze",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2272,8 +2604,8 @@
   "ptr": [],
   "box": "area_name",
   "jp": "夜の町　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Night",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2283,8 +2615,8 @@
   "ptr": [],
   "box": "area_name",
   "jp": "水路の町",
-  "en": "",
-  "status": "untranslated",
+  "en": "Water",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2294,8 +2626,8 @@
   "ptr": [],
   "box": "area_name",
   "jp": "氷壁都市",
-  "en": "",
-  "status": "untranslated",
+  "en": "Frozen",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2305,8 +2637,8 @@
   "ptr": [],
   "box": "area_name",
   "jp": "古代遺跡",
-  "en": "",
-  "status": "untranslated",
+  "en": "Ruins",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2316,8 +2648,8 @@
   "ptr": [],
   "box": "area_name",
   "jp": "看板の町",
-  "en": "",
-  "status": "untranslated",
+  "en": "CM Town",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2327,8 +2659,8 @@
   "ptr": [],
   "box": "area_name",
   "jp": "　工場　",
-  "en": "",
-  "status": "untranslated",
+  "en": " Factory",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2338,8 +2670,8 @@
   "ptr": [],
   "box": "area_name",
   "jp": "　洞窟　",
-  "en": "",
-  "status": "untranslated",
+  "en": "  Cave",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2349,8 +2681,8 @@
   "ptr": [],
   "box": "area_name",
   "jp": "空中都市",
-  "en": "",
-  "status": "untranslated",
+  "en": "Aero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2360,8 +2692,8 @@
   "ptr": [],
   "box": "area_name",
   "jp": "　草原　",
-  "en": "",
-  "status": "untranslated",
+  "en": " Grass",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2371,8 +2703,8 @@
   "ptr": [],
   "box": "area_name",
   "jp": "　森林　",
-  "en": "",
-  "status": "untranslated",
+  "en": " Forest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2382,8 +2714,8 @@
   "ptr": [],
   "box": "area_name",
   "jp": "　塔　　",
-  "en": "",
-  "status": "untranslated",
+  "en": " Tower",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2393,8 +2725,8 @@
   "ptr": [],
   "box": "area_name",
   "jp": "控え室　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Lobby",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2415,8 +2747,8 @@
   "ptr": [],
   "box": "player_name",
   "jp": "ストロード",
-  "en": "",
-  "status": "untranslated",
+  "en": "Strode",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2426,8 +2758,8 @@
   "ptr": [],
   "box": "choice",
   "jp": "はい　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Yes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2437,8 +2769,8 @@
   "ptr": [],
   "box": "choice",
   "jp": "いいえ　",
-  "en": "",
-  "status": "untranslated",
+  "en": "No",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2448,8 +2780,8 @@
   "ptr": [],
   "box": "choice",
   "jp": "なおす　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Redo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2459,8 +2791,8 @@
   "ptr": [],
   "box": "choice",
   "jp": "作らない",
-  "en": "",
-  "status": "untranslated",
+  "en": "Don't",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2470,8 +2802,8 @@
   "ptr": [],
   "box": "ranking",
   "jp": "　　　クリア時間ランキング　＞　",
-  "en": "",
-  "status": "untranslated",
+  "en": "      Clear Time Ranking    ＞",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2481,8 +2813,8 @@
   "ptr": [],
   "box": "ranking",
   "jp": "　＜　到達レベルランキング　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "  ＜  Skill Level Ranking",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2492,8 +2824,8 @@
   "ptr": [],
   "box": "ranking",
   "jp": "　順位　クリア時間　　名前　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "  Rank  Clear time  Name",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2503,8 +2835,8 @@
   "ptr": [],
   "box": "ranking",
   "jp": "　順位　　熟練度　　　名前　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "  Rank  Skill       Name",
+  "status": "done",
   "notes": ""
  }
 ]

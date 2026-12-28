@@ -17,8 +17,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "パルゼーマ　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Pal Zema",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "パルガゼーマ　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Pal Gazema",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "パルメガゼーマ　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Pal Megazema",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "パルエスト　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Pal Est",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "パルガエスト　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Pal Gaest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "パルメガエスト　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Pal Megaest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ギアゼーマ　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Gear Zema",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ギアガゼーマ　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Gear Gazema",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ギアメガゼーマ　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Gear Megazema",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "Ｋエスト　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Cage Est",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "Ｋガエスト　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Cage Gaest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "Ｋメガエスト　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Cage Megaest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "エストラゴン　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Estragon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "メガフォート　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Megafort",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "メガウォール　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Megawall",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ＺＰアクティフＰ",
-  "en": "",
-  "status": "untranslated",
+  "en": "ZP Actif Pal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ＨＰアクティフＰ",
-  "en": "",
-  "status": "untranslated",
+  "en": "HP Actif Pal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "シールドギア　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Shield Gear",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ライフギア　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Life Gear",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "スナイプス　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Snipes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ヴェノム　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Venom",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "イビルアイ　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Evil Eye",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "イビルチェイン　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Evil Chain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "イビルブート　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Evil Boot",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "イビルゼーマ　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Evil Zema",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "イビルエスト　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Evil Est",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ホーリーアイ　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Holy Eye",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "デスヴァイン　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Death Vine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "インビジブル　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Invisible",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ミュートランス　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Mutrans",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "リブート　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Reboot",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "マップギア　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Map Gear",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "チェインブレイカ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Chain Breaker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "デラスト　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Derust",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ゲインギア　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Gain Gear",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,8 +402,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "パルメガフォート",
-  "en": "",
-  "status": "untranslated",
+  "en": "Pal Megafort",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "パルメガウォール",
-  "en": "",
-  "status": "untranslated",
+  "en": "Pal Megawall",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ネクロバースト　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Necroburst",
+  "status": "done",
   "notes": ""
  },
  {
@@ -435,8 +435,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ソルダート　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Soldat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -446,8 +446,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "オルナート　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Ornat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -457,8 +457,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "トルナード　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Tornado",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,8 +468,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ファウスト　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Faust",
+  "status": "done",
   "notes": ""
  },
  {
@@ -479,8 +479,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "メッサー　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Messer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,8 +490,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ガーベル　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Gabel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -501,8 +501,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "クライス　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Kreis",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,8 +512,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "シュトス　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Stoss",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,8 +523,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ヘルツァス　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Herzas",
+  "status": "done",
   "notes": ""
  },
  {
@@ -534,8 +534,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "レムンク　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Lemunk",
+  "status": "done",
   "notes": ""
  },
  {
@@ -545,8 +545,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "テスラ　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Tesla",
+  "status": "done",
   "notes": ""
  },
  {
@@ -556,8 +556,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ドルン　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Dorn",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "アドラー　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Adler",
+  "status": "done",
   "notes": ""
  },
  {
@@ -578,8 +578,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ガイエ　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Geier",
+  "status": "done",
   "notes": ""
  },
  {
@@ -589,8 +589,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "メーヴェ　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Moewe",
+  "status": "done",
   "notes": ""
  },
  {
@@ -600,8 +600,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "リッター　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Ritter",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,8 +611,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "グラーフ　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Graf",
+  "status": "done",
   "notes": ""
  },
  {
@@ -622,8 +622,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ヘルツォーク　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Herzog",
+  "status": "done",
   "notes": ""
  },
  {
@@ -633,8 +633,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "バイテル　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Beitel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -644,8 +644,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "クーゲル　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Kugel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -655,8 +655,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ジーゲル　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Siegel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,8 +666,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "キンケル　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Kinkel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -688,8 +688,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ヴァクス　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Wachs",
+  "status": "done",
   "notes": ""
  },
  {
@@ -699,8 +699,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "リヒテル　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Richter",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ヘルムノ　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Helmno",
+  "status": "done",
   "notes": ""
  },
  {
@@ -721,8 +721,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "アルトゥール　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Artur",
+  "status": "done",
   "notes": ""
  },
  {
@@ -743,8 +743,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ハントシャール　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Handschar",
+  "status": "done",
   "notes": ""
  },
  {
@@ -754,8 +754,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ランゲマルク　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Langemarck",
+  "status": "done",
   "notes": ""
  },
  {
@@ -765,8 +765,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ワロニエン　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Wallonien",
+  "status": "done",
   "notes": ""
  },
  {
@@ -776,8 +776,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ノルトラント　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Nordland",
+  "status": "done",
   "notes": ""
  },
  {
@@ -798,8 +798,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ヤクト　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Jagd",
+  "status": "done",
   "notes": ""
  },
  {
@@ -809,8 +809,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ヘルト　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Held",
+  "status": "done",
   "notes": ""
  },
  {
@@ -820,8 +820,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ロット　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Rot",
+  "status": "done",
   "notes": ""
  },
  {
@@ -831,8 +831,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "トート　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Tod",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,8 +842,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "カミカゼ　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Kamikaze",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,8 +853,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "メルクール　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Merkur",
+  "status": "done",
   "notes": ""
  },
  {
@@ -864,8 +864,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ヴェヌス　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Venus",
+  "status": "done",
   "notes": ""
  },
  {
@@ -875,8 +875,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ネプトン　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Neptun",
+  "status": "done",
   "notes": ""
  },
  {
@@ -886,8 +886,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ヴルカン　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Vulkan",
+  "status": "done",
   "notes": ""
  },
  {
@@ -897,8 +897,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "オライオン　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Orion",
+  "status": "done",
   "notes": ""
  },
  {
@@ -908,8 +908,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "がらくた　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Junk",
+  "status": "done",
   "notes": ""
  },
  {
@@ -919,8 +919,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ＺＰアクティフ　",
-  "en": "",
-  "status": "untranslated",
+  "en": "ZP Actif",
+  "status": "done",
   "notes": ""
  },
  {
@@ -930,8 +930,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ＨＰアクティフ　",
-  "en": "",
-  "status": "untranslated",
+  "en": "HP Actif",
+  "status": "done",
   "notes": ""
  },
  {
@@ -941,8 +941,8 @@
   "ptr": [],
   "box": "description",
   "jp": "アイテムがありません　　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "You have no items.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -952,8 +952,8 @@
   "ptr": [],
   "box": "description",
   "jp": "パルマータのＺＰを３０％　回復　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Restores 30% of your Palmata's ZP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -963,8 +963,8 @@
   "ptr": [],
   "box": "description",
   "jp": "パルマータのＺＰを５０％　回復　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Restores 50% of your Palmata's ZP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -974,8 +974,8 @@
   "ptr": [],
   "box": "description",
   "jp": "パルマータのＺＰを完全回復　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Fully restores your Palmata's ZP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -985,8 +985,8 @@
   "ptr": [],
   "box": "description",
   "jp": "パルマータのＨＰを３０％　回復　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Restores 30% of your Palmata's HP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -996,8 +996,8 @@
   "ptr": [],
   "box": "description",
   "jp": "パルマータのＨＰを５０％　回復　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Restores 50% of your Palmata's HP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1007,8 +1007,8 @@
   "ptr": [],
   "box": "description",
   "jp": "パルマータのＨＰを完全回復　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Fully restores your Palmata's HP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1018,8 +1018,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ギアドライブのＺＰを３０％回復　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Restores 30% of your Gear Drive's ZP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1029,8 +1029,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ギアドライブのＺＰを５０％回復　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Restores 50% of your Gear Drive's ZP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1040,8 +1040,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ギアドライブのＺＰを完全回復　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Fully restores your Gear Drive's ZP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1051,8 +1051,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ケイジのＨＰを３０％回復　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Restores 30% of Cage's HP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1062,8 +1062,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ケイジのＨＰを５０％回復　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Restores 50% of Cage's HP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1073,8 +1073,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ケイジのＨＰを完全回復　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Fully restores Cage's HP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1084,8 +1084,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ケイジとパルマータのＨＰ、ＺＰ、ステータスを完全回復",
-  "en": "",
-  "status": "untranslated",
+  "en": "Fully restores Cage and Palmata (HP, ZP, status)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1095,8 +1095,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ケイジの攻撃力５０％ＵＰ　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Cage's attack up 50%",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1106,8 +1106,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ケイジの守備力５０％ＵＰ　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Cage's defense up 50%",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1117,8 +1117,8 @@
   "ptr": [],
   "box": "description",
   "jp": "パルマータのＺＰ最大値を　１０％ＵＰ　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Palmata's maximum ZP up 10%",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1128,8 +1128,8 @@
   "ptr": [],
   "box": "description",
   "jp": "パルマータのＨＰ最大値を　１０％ＵＰ　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Palmata's maximum HP up 10%",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1139,8 +1139,8 @@
   "ptr": [],
   "box": "description",
   "jp": "一定時間、無敵状態になる　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Makes you invincible for a while",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1150,8 +1150,8 @@
   "ptr": [],
   "box": "description",
   "jp": "持っているだけで戦闘不能　から完全回復　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Carry it to recover fully when knocked out",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1161,8 +1161,8 @@
   "ptr": [],
   "box": "description",
   "jp": "エリア内で攻撃が必ず当たる　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Your attacks always hit in this area",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1172,8 +1172,8 @@
   "ptr": [],
   "box": "description",
   "jp": "一定時間、自分が受けたダメージをそのまま相手に返す　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Reflects all damage you take for a while",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1183,8 +1183,8 @@
   "ptr": [],
   "box": "description",
   "jp": "敵を混乱させる　　　　　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Confuses foes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1194,8 +1194,8 @@
   "ptr": [],
   "box": "description",
   "jp": "敵をマヒさせる　　　　　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Paralyzes foes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1205,8 +1205,8 @@
   "ptr": [],
   "box": "description",
   "jp": "敵のスピードが落ちる　　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Slows foes down",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1216,8 +1216,8 @@
   "ptr": [],
   "box": "description",
   "jp": "イビルマータ（単体）のＺＰを減らす　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Lowers the ZP of one Evil Mata",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1227,8 +1227,8 @@
   "ptr": [],
   "box": "description",
   "jp": "イビルマータ（単体）のＨＰを減らす　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Lowers the HP of one Evil Mata",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1238,8 +1238,8 @@
   "ptr": [],
   "box": "description",
   "jp": "混乱状態がなおる　　　　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Cures confusion",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1249,8 +1249,8 @@
   "ptr": [],
   "box": "description",
   "jp": "敵を一撃で倒しやすくする　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Makes one-hit kills more likely",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1260,8 +1260,8 @@
   "ptr": [],
   "box": "description",
   "jp": "一定時間、自分が透明になる　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Turns you invisible for a while",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1271,8 +1271,8 @@
   "ptr": [],
   "box": "description",
   "jp": "転送画面にワープする　　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Takes you to the warp screen",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1282,8 +1282,8 @@
   "ptr": [],
   "box": "description",
   "jp": "歩くスピードが元に戻る　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Returns walking speed to normal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1293,8 +1293,8 @@
   "ptr": [],
   "box": "description",
   "jp": "エリア内のアイテム、トラップ、建物が見える　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Reveals the area's items, traps, and buildings",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1304,8 +1304,8 @@
   "ptr": [],
   "box": "description",
   "jp": "マヒ状態がなおる　　　　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Cures paralysis",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1315,8 +1315,8 @@
   "ptr": [],
   "box": "description",
   "jp": "さびたパルマータがなおる　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Fixes a rusted Palmata",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1326,8 +1326,8 @@
   "ptr": [],
   "box": "description",
   "jp": "持てるアイテムの最大数を１ふやす　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "You can carry 1 more item",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1337,8 +1337,8 @@
   "ptr": [],
   "box": "description",
   "jp": "パルマータの攻撃力５０％　増加　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Palmata's attack up 50%",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1348,8 +1348,8 @@
   "ptr": [],
   "box": "description",
   "jp": "パルマータの防御力５０％　増加　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Palmata's defense up 50%",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1359,8 +1359,8 @@
   "ptr": [],
   "box": "description",
   "jp": "イビルマータ（複数）のＨＰを減らす　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Lowers the HP of several Evil Mata",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1370,8 +1370,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ボディの原料になる　　　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Material for building a body",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1381,8 +1381,8 @@
   "ptr": [],
   "box": "description",
   "jp": "パンチ攻撃武器レベル１　　タイプＡ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 1 punch weapon for type A bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1392,8 +1392,8 @@
   "ptr": [],
   "box": "description",
   "jp": "パンチ攻撃武器レベル２　　タイプＡ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 2 punch weapon for type A bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1403,8 +1403,8 @@
   "ptr": [],
   "box": "description",
   "jp": "パンチ攻撃武器レベル３　　タイプＡ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 3 punch weapon for type A bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1414,8 +1414,8 @@
   "ptr": [],
   "box": "description",
   "jp": "パンチ攻撃武器レベル４　　タイプＡ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 4 punch weapon for type A bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1425,8 +1425,8 @@
   "ptr": [],
   "box": "description",
   "jp": "パンチ攻撃武器レベル５　　タイプＡ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 5 punch weapon for type A bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1436,8 +1436,8 @@
   "ptr": [],
   "box": "description",
   "jp": "フック攻撃武器レベル１　　タイプＡ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 1 hook weapon for type A bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1447,8 +1447,8 @@
   "ptr": [],
   "box": "description",
   "jp": "フック攻撃武器レベル２　　タイプＡ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 2 hook weapon for type A bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1458,8 +1458,8 @@
   "ptr": [],
   "box": "description",
   "jp": "フック攻撃武器レベル３　　タイプＡ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 3 hook weapon for type A bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1469,8 +1469,8 @@
   "ptr": [],
   "box": "description",
   "jp": "フック攻撃武器レベル４　　タイプＡ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 4 hook weapon for type A bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1480,8 +1480,8 @@
   "ptr": [],
   "box": "description",
   "jp": "フック攻撃武器レベル５　　タイプＡ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 5 hook weapon for type A bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1491,8 +1491,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ガン攻撃武器レベル１　　　タイプＢ・Ｃ系　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 1 gun for type B and C bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1502,8 +1502,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ガン攻撃武器レベル２　　　タイプＢ・Ｃ系　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 2 gun for type B and C bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1513,8 +1513,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ガン攻撃武器レベル３　　　タイプＢ・Ｃ系　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 3 gun for type B and C bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1524,8 +1524,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ガン攻撃武器レベル４　　　タイプＢ・Ｃ系　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 4 gun for type B and C bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1535,8 +1535,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ガン攻撃武器レベル５　　　タイプＢ・Ｃ系　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 5 gun for type B and C bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1546,8 +1546,8 @@
   "ptr": [],
   "box": "description",
   "jp": "特殊パンチ攻撃武器レベル１タイプＢ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 1 special punch for type B bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1557,8 +1557,8 @@
   "ptr": [],
   "box": "description",
   "jp": "特殊パンチ攻撃武器レベル２タイプＢ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 2 special punch for type B bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1568,8 +1568,8 @@
   "ptr": [],
   "box": "description",
   "jp": "特殊パンチ攻撃武器レベル３タイプＢ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 3 special punch for type B bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1579,8 +1579,8 @@
   "ptr": [],
   "box": "description",
   "jp": "特殊パンチ攻撃武器レベル４タイプＢ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 4 special punch for type B bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1590,8 +1590,8 @@
   "ptr": [],
   "box": "description",
   "jp": "特殊パンチ攻撃武器レベル５タイプＢ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 5 special punch for type B bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1601,8 +1601,8 @@
   "ptr": [],
   "box": "description",
   "jp": "液体攻撃武器レベル１　　　タイプＣ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 1 liquid weapon for type C bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1612,8 +1612,8 @@
   "ptr": [],
   "box": "description",
   "jp": "液体攻撃武器レベル２　　　タイプＣ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 2 liquid weapon for type C bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1623,8 +1623,8 @@
   "ptr": [],
   "box": "description",
   "jp": "液体攻撃武器レベル３　　　タイプＣ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 3 liquid weapon for type C bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1634,8 +1634,8 @@
   "ptr": [],
   "box": "description",
   "jp": "液体攻撃武器レベル４　　　タイプＣ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 4 liquid weapon for type C bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1645,8 +1645,8 @@
   "ptr": [],
   "box": "description",
   "jp": "液体攻撃武器レベル５　　　タイプＣ系　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Level 5 liquid weapon for type C bodies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1656,8 +1656,8 @@
   "ptr": [],
   "box": "description",
   "jp": "壊れたアイテムです　　　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "This item is broken",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1667,8 +1667,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ケイジのＺＰ最大値を１０％ＵＰ　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Cage's maximum ZP up 10%",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1678,8 +1678,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ケイジのＨＰ最大値を１０％ＵＰ　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Cage's maximum HP up 10%",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1689,8 +1689,8 @@
   "ptr": [],
   "box": "description",
   "jp": "戦闘補助アイテムをセットしました。　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Battle support item set.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1700,8 +1700,8 @@
   "ptr": [],
   "box": "description",
   "jp": "　　無敵状態になった！　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "  You're invincible!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1711,8 +1711,8 @@
   "ptr": [],
   "box": "description",
   "jp": "エリア内が見渡せるようになった！　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "You can see the whole area now!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1722,8 +1722,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ケイジの攻撃力が上がった！　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Cage's attack went up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1733,8 +1733,8 @@
   "ptr": [],
   "box": "description",
   "jp": "ケイジの防御力が上がった！　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Cage's defense went up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1744,8 +1744,8 @@
   "ptr": [],
   "box": "description",
   "jp": "パルマータの攻撃力が上がった！　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Palmata's attack went up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1755,8 +1755,8 @@
   "ptr": [],
   "box": "description",
   "jp": "パルマータの防御力が上がった！　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Palmata's defense went up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1766,8 +1766,8 @@
   "ptr": [],
   "box": "description",
   "jp": "　　混乱がなおった！　　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "  The confusion is gone!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1777,8 +1777,8 @@
   "ptr": [],
   "box": "description",
   "jp": "　　マヒがなおった！　　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "  The paralysis is gone!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1788,8 +1788,8 @@
   "ptr": [],
   "box": "description",
   "jp": "　　さびがなおった！　　　　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "  The rust is gone!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1799,8 +1799,8 @@
   "ptr": [],
   "box": "description",
   "jp": "歩くスピードが元に戻った！　　　　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Your walking speed is back to normal!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1810,8 +1810,8 @@
   "ptr": [],
   "box": "description",
   "jp": "持てるアイテムの数が１つ増えた！　　　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "You can carry 1 more item!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1821,8 +1821,8 @@
   "ptr": [],
   "box": "description",
   "jp": "すべてのステータスが完全に回復した！　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Everything is fully restored!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1832,8 +1832,8 @@
   "ptr": [],
   "box": "part_name",
   "jp": "パルティータ　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Partita",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1843,8 +1843,8 @@
   "ptr": [],
   "box": "part_name",
   "jp": "リブレッティ　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Libretti",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1854,8 +1854,8 @@
   "ptr": [],
   "box": "part_name",
   "jp": "カリヨン　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Carillon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1865,8 +1865,8 @@
   "ptr": [],
   "box": "part_name",
   "jp": "カデンツァ　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Cadenza",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1876,8 +1876,8 @@
   "ptr": [],
   "box": "part_name",
   "jp": "ハーモニウム　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Harmonium",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1887,8 +1887,8 @@
   "ptr": [],
   "box": "part_name",
   "jp": "クイントン　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Quinton",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1898,8 +1898,8 @@
   "ptr": [],
   "box": "part_name",
   "jp": "ヘッケルフォーン",
-  "en": "",
-  "status": "untranslated",
+  "en": "Heckelphone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1909,8 +1909,8 @@
   "ptr": [],
   "box": "part_name",
   "jp": "クラヴィコード　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Clavichord",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1920,8 +1920,8 @@
   "ptr": [],
   "box": "part_name",
   "jp": "サクルソン　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Saxhorn",
+  "status": "done",
   "notes": ""
  },
  {

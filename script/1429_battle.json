@@ -8,8 +8,8 @@
   ],
   "box": "battle",
   "jp": "開発中！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Not yet!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   ],
   "box": "battle",
   "jp": "プレイありがとうございます[n]今回のバージョンはここまでです[n]製品版をお楽しみに",
-  "en": "",
-  "status": "untranslated",
+  "en": "Thank you for playing![n]This version ends here.[n]Watch for the full version!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,8 +45,8 @@
   ],
   "box": "transfer",
   "jp": "  ＠転送する  ＄しない",
-  "en": "",
-  "status": "untranslated",
+  "en": "  ＠Warp  ＄Don't warp",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,8 +56,8 @@
   "ptr": [],
   "box": "transfer",
   "jp": "　＠セーブして転送　＄しない",
-  "en": "",
-  "status": "untranslated",
+  "en": "  ＠Save and warp ＄Don't",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "ptr": [],
   "box": "transfer",
   "jp": "　＠上昇する　＄しない",
-  "en": "",
-  "status": "untranslated",
+  "en": "  ＠Go up  ＄Don't",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,8 +80,8 @@
   ],
   "box": "battle",
   "jp": "を入手！",
-  "en": "",
-  "status": "untranslated",
+  "en": " found!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   ],
   "box": "battle",
   "jp": "持ち物がいっぱいで取れない！",
-  "en": "",
-  "status": "untranslated",
+  "en": "You can't carry any more!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -106,8 +106,8 @@
   ],
   "box": "battle",
   "jp": "パルゼーマ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Pal Zema",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   ],
   "box": "battle",
   "jp": "パルガゼーマ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Pal Gazema",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,8 +132,8 @@
   ],
   "box": "battle",
   "jp": "パルメガゼーマ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Pal Megazema",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   ],
   "box": "battle",
   "jp": "パルエスト",
-  "en": "",
-  "status": "untranslated",
+  "en": "Pal Est",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   ],
   "box": "battle",
   "jp": "パルガエスト",
-  "en": "",
-  "status": "untranslated",
+  "en": "Pal Gaest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   ],
   "box": "battle",
   "jp": "パルメガエスト",
-  "en": "",
-  "status": "untranslated",
+  "en": "Pal Megaest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,8 +184,8 @@
   ],
   "box": "battle",
   "jp": "ギアゼーマ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Gear Zema",
+  "status": "done",
   "notes": ""
  },
  {
@@ -197,8 +197,8 @@
   ],
   "box": "battle",
   "jp": "ギアガゼーマ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Gear Gazema",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   ],
   "box": "battle",
   "jp": "ギアメガゼーマ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Gear Megazema",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   ],
   "box": "battle",
   "jp": "ＺＰアクティフ",
-  "en": "",
-  "status": "untranslated",
+  "en": "ZP Actif",
+  "status": "done",
   "notes": ""
  },
  {
@@ -236,8 +236,8 @@
   ],
   "box": "battle",
   "jp": "ＨＰアクティフ",
-  "en": "",
-  "status": "untranslated",
+  "en": "HP Actif",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,8 +249,8 @@
   ],
   "box": "battle",
   "jp": "メガゼスト",
-  "en": "",
-  "status": "untranslated",
+  "en": "Megazest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   ],
   "box": "battle",
   "jp": "Ｋエスト",
-  "en": "",
-  "status": "untranslated",
+  "en": "Cage Est",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   ],
   "box": "battle",
   "jp": "Ｋガエスト",
-  "en": "",
-  "status": "untranslated",
+  "en": "Cage Gaest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -288,8 +288,8 @@
   ],
   "box": "battle",
   "jp": "Ｋメガエスト",
-  "en": "",
-  "status": "untranslated",
+  "en": "Cage Megaest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,8 +301,8 @@
   ],
   "box": "battle",
   "jp": "エストラゴン",
-  "en": "",
-  "status": "untranslated",
+  "en": "Estragon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   ],
   "box": "battle",
   "jp": "メガフォート",
-  "en": "",
-  "status": "untranslated",
+  "en": "Megafort",
+  "status": "done",
   "notes": ""
  },
  {
@@ -327,8 +327,8 @@
   ],
   "box": "battle",
   "jp": "メガウォール",
-  "en": "",
-  "status": "untranslated",
+  "en": "Megawall",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,8 +340,8 @@
   ],
   "box": "battle",
   "jp": "ＺＰアクティフＰ",
-  "en": "",
-  "status": "untranslated",
+  "en": "ZP Actif Pal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,8 +353,8 @@
   ],
   "box": "battle",
   "jp": "ＨＰアクティフＰ",
-  "en": "",
-  "status": "untranslated",
+  "en": "HP Actif Pal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -366,8 +366,8 @@
   ],
   "box": "battle",
   "jp": "シールドギア",
-  "en": "",
-  "status": "untranslated",
+  "en": "Shield Gear",
+  "status": "done",
   "notes": ""
  },
  {
@@ -379,8 +379,8 @@
   ],
   "box": "battle",
   "jp": "ライフギア",
-  "en": "",
-  "status": "untranslated",
+  "en": "Life Gear",
+  "status": "done",
   "notes": ""
  },
  {
@@ -392,8 +392,8 @@
   ],
   "box": "battle",
   "jp": "スナイプス",
-  "en": "",
-  "status": "untranslated",
+  "en": "Snipes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -405,8 +405,8 @@
   ],
   "box": "battle",
   "jp": "ヴェノム",
-  "en": "",
-  "status": "untranslated",
+  "en": "Venom",
+  "status": "done",
   "notes": ""
  },
  {
@@ -418,8 +418,8 @@
   ],
   "box": "battle",
   "jp": "イビルアイ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Evil Eye",
+  "status": "done",
   "notes": ""
  },
  {
@@ -431,8 +431,8 @@
   ],
   "box": "battle",
   "jp": "イビルチェイン",
-  "en": "",
-  "status": "untranslated",
+  "en": "Evil Chain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -444,8 +444,8 @@
   ],
   "box": "battle",
   "jp": "イビルブート",
-  "en": "",
-  "status": "untranslated",
+  "en": "Evil Boot",
+  "status": "done",
   "notes": ""
  },
  {
@@ -457,8 +457,8 @@
   ],
   "box": "battle",
   "jp": "イビルゼーマ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Evil Zema",
+  "status": "done",
   "notes": ""
  },
  {
@@ -470,8 +470,8 @@
   ],
   "box": "battle",
   "jp": "イビルエスト",
-  "en": "",
-  "status": "untranslated",
+  "en": "Evil Est",
+  "status": "done",
   "notes": ""
  },
  {
@@ -483,8 +483,8 @@
   ],
   "box": "battle",
   "jp": "イビルゼスト",
-  "en": "",
-  "status": "untranslated",
+  "en": "Evil Zest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -496,8 +496,8 @@
   ],
   "box": "battle",
   "jp": "ホーリーアイ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Holy Eye",
+  "status": "done",
   "notes": ""
  },
  {
@@ -509,8 +509,8 @@
   ],
   "box": "battle",
   "jp": "デスヴァイン",
-  "en": "",
-  "status": "untranslated",
+  "en": "Death Vine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,8 +522,8 @@
   ],
   "box": "battle",
   "jp": "インビジブル",
-  "en": "",
-  "status": "untranslated",
+  "en": "Invisible",
+  "status": "done",
   "notes": ""
  },
  {
@@ -535,8 +535,8 @@
   ],
   "box": "battle",
   "jp": "ミュートランス",
-  "en": "",
-  "status": "untranslated",
+  "en": "Mutrans",
+  "status": "done",
   "notes": ""
  },
  {
@@ -548,8 +548,8 @@
   ],
   "box": "battle",
   "jp": "リブート",
-  "en": "",
-  "status": "untranslated",
+  "en": "Reboot",
+  "status": "done",
   "notes": ""
  },
  {
@@ -561,8 +561,8 @@
   ],
   "box": "battle",
   "jp": "マップギア",
-  "en": "",
-  "status": "untranslated",
+  "en": "Map Gear",
+  "status": "done",
   "notes": ""
  },
  {
@@ -574,8 +574,8 @@
   ],
   "box": "battle",
   "jp": "チェインブレイカ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Chain Breaker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -587,8 +587,8 @@
   ],
   "box": "battle",
   "jp": "デラスト",
-  "en": "",
-  "status": "untranslated",
+  "en": "Derust",
+  "status": "done",
   "notes": ""
  },
  {
@@ -600,8 +600,8 @@
   ],
   "box": "battle",
   "jp": "ゲインギア",
-  "en": "",
-  "status": "untranslated",
+  "en": "Gain Gear",
+  "status": "done",
   "notes": ""
  },
  {
@@ -613,8 +613,8 @@
   ],
   "box": "battle",
   "jp": "パルメガフォート",
-  "en": "",
-  "status": "untranslated",
+  "en": "Pal Megafort",
+  "status": "done",
   "notes": ""
  },
  {
@@ -626,8 +626,8 @@
   ],
   "box": "battle",
   "jp": "パルメガウォール",
-  "en": "",
-  "status": "untranslated",
+  "en": "Pal Megawall",
+  "status": "done",
   "notes": ""
  },
  {
@@ -660,8 +660,8 @@
   ],
   "box": "battle",
   "jp": "ネクロバースト",
-  "en": "",
-  "status": "untranslated",
+  "en": "Necroburst",
+  "status": "done",
   "notes": ""
  },
  {
@@ -673,8 +673,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　パルティータ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Partita",
+  "status": "done",
   "notes": ""
  },
  {
@@ -686,8 +686,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　カデンツァ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Cadenza",
+  "status": "done",
   "notes": ""
  },
  {
@@ -699,8 +699,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　ヘッケルフォーン",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Heckelphone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -712,8 +712,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　リブレッテイ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Libretti",
+  "status": "done",
   "notes": ""
  },
  {
@@ -725,8 +725,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　ハーモニウム",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Harmonium",
+  "status": "done",
   "notes": ""
  },
  {
@@ -738,8 +738,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　クラヴィコード",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Clavichord",
+  "status": "done",
   "notes": ""
  },
  {
@@ -751,8 +751,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　カリヨン",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Carillon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -764,8 +764,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　クイントン",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Quinton",
+  "status": "done",
   "notes": ""
  },
  {
@@ -777,8 +777,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　サクソルン",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Saxhorn",
+  "status": "done",
   "notes": ""
  },
  {
@@ -790,8 +790,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　ソルダート",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Soldat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -803,8 +803,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　オルナート",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Ornat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -816,8 +816,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　トルナード",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Tornado",
+  "status": "done",
   "notes": ""
  },
  {
@@ -829,8 +829,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　ファウスト",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Faust",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,8 +842,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　メッサー",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Messer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -855,8 +855,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　ガーベル",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Gabel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -868,8 +868,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　クライス",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Kreis",
+  "status": "done",
   "notes": ""
  },
  {
@@ -881,8 +881,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　シュトス",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Stoss",
+  "status": "done",
   "notes": ""
  },
  {
@@ -894,8 +894,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　ヘルツァス",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Herzas",
+  "status": "done",
   "notes": ""
  },
  {
@@ -907,8 +907,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　レムンク",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Lemunk",
+  "status": "done",
   "notes": ""
  },
  {
@@ -920,8 +920,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　テスラ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Tesla",
+  "status": "done",
   "notes": ""
  },
  {
@@ -933,8 +933,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　ドルン",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Dorn",
+  "status": "done",
   "notes": ""
  },
  {
@@ -946,8 +946,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　アドラー",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Adler",
+  "status": "done",
   "notes": ""
  },
  {
@@ -959,8 +959,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　ガイエ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Geier",
+  "status": "done",
   "notes": ""
  },
  {
@@ -972,8 +972,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　メーヴェ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Moewe",
+  "status": "done",
   "notes": ""
  },
  {
@@ -985,8 +985,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　リッター",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Ritter",
+  "status": "done",
   "notes": ""
  },
  {
@@ -998,8 +998,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　グラーフ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Graf",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1011,8 +1011,8 @@
   ],
   "box": "battle",
   "jp": "ボディ　ヘルツォーク",
-  "en": "",
-  "status": "untranslated",
+  "en": "Body: Herzog",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1024,8 +1024,8 @@
   ],
   "box": "battle",
   "jp": "武器　バイテル",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Beitel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1037,8 +1037,8 @@
   ],
   "box": "battle",
   "jp": "武器　クーゲル",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Kugel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1050,8 +1050,8 @@
   ],
   "box": "battle",
   "jp": "武器　シーゲル",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Siegel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1063,8 +1063,8 @@
   ],
   "box": "battle",
   "jp": "武器　キンケル",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Kinkel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1076,8 +1076,8 @@
   ],
   "box": "battle",
   "jp": "武器　ＧＨ－１",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: GH-1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1089,8 +1089,8 @@
   ],
   "box": "battle",
   "jp": "武器　ヴァクス",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Wachs",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1102,8 +1102,8 @@
   ],
   "box": "battle",
   "jp": "武器　リヒテル",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Richter",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1115,8 +1115,8 @@
   ],
   "box": "battle",
   "jp": "武器　ヘルムノ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Helmno",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1128,8 +1128,8 @@
   ],
   "box": "battle",
   "jp": "武器　アルトゥール",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Artur",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1141,8 +1141,8 @@
   ],
   "box": "battle",
   "jp": "武器　ＧＨ－２",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: GH-2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1154,8 +1154,8 @@
   ],
   "box": "battle",
   "jp": "武器　ハントシャール",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Handschar",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1167,8 +1167,8 @@
   ],
   "box": "battle",
   "jp": "武器　ランゲマルク",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Langemarck",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1180,8 +1180,8 @@
   ],
   "box": "battle",
   "jp": "武器　ワロニエン",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Wallonien",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1193,8 +1193,8 @@
   ],
   "box": "battle",
   "jp": "武器　ノルトラント",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Nordland",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1206,8 +1206,8 @@
   ],
   "box": "battle",
   "jp": "武器　ＧＨ－３",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: GH-3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1219,8 +1219,8 @@
   ],
   "box": "battle",
   "jp": "武器　ヤクト",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Jagd",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1232,8 +1232,8 @@
   ],
   "box": "battle",
   "jp": "武器　ヘルト",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Held",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1245,8 +1245,8 @@
   ],
   "box": "battle",
   "jp": "武器　ロット",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Rot",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1258,8 +1258,8 @@
   ],
   "box": "battle",
   "jp": "武器　トート",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Tod",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1271,8 +1271,8 @@
   ],
   "box": "battle",
   "jp": "武器　カミカゼ",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Kamikaze",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1284,8 +1284,8 @@
   ],
   "box": "battle",
   "jp": "武器　メルクール",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Merkur",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1297,8 +1297,8 @@
   ],
   "box": "battle",
   "jp": "武器　ヴェヌス",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Venus",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1310,8 +1310,8 @@
   ],
   "box": "battle",
   "jp": "武器　ネプトン",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Neptun",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1323,8 +1323,8 @@
   ],
   "box": "battle",
   "jp": "武器　ウルカン",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Vulkan",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1336,8 +1336,8 @@
   ],
   "box": "battle",
   "jp": "武器　オライオン",
-  "en": "",
-  "status": "untranslated",
+  "en": "Arms: Orion",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1349,8 +1349,8 @@
   ],
   "box": "battle",
   "jp": "のトラップ！！",
-  "en": "",
-  "status": "untranslated",
+  "en": " trap!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1362,8 +1362,8 @@
   ],
   "box": "battle",
   "jp": "パルがさびてしまった！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Your Palmata rusted!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1375,8 +1375,8 @@
   ],
   "box": "battle",
   "jp": "動けなくなってしまった！",
-  "en": "",
-  "status": "untranslated",
+  "en": "You can't move!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1388,8 +1388,8 @@
   ],
   "box": "battle",
   "jp": "暴走してしまった！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Out of control!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1401,8 +1401,8 @@
   ],
   "box": "battle",
   "jp": "倍速になってしまった！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Your speed doubled!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1414,8 +1414,8 @@
   ],
   "box": "battle",
   "jp": "スピードが低下してしまった！",
-  "en": "",
-  "status": "untranslated",
+  "en": "You've slowed down!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1427,8 +1427,8 @@
   ],
   "box": "battle",
   "jp": "マップを忘れてしまった！",
-  "en": "",
-  "status": "untranslated",
+  "en": "You forgot the map!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1440,8 +1440,8 @@
   ],
   "box": "battle",
   "jp": "混乱してしまった！",
-  "en": "",
-  "status": "untranslated",
+  "en": "You're confused!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1453,8 +1453,8 @@
   ],
   "box": "battle",
   "jp": "地雷をふんだ！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Hit a mine!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1466,8 +1466,8 @@
   ],
   "box": "battle",
   "jp": "時限装置をふんでしまった！",
-  "en": "",
-  "status": "untranslated",
+  "en": "You set off a time bomb!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1479,8 +1479,8 @@
   ],
   "box": "battle",
   "jp": "強制転送スイッチだ！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Forced-warp switch!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1492,8 +1492,8 @@
   ],
   "box": "battle",
   "jp": "敵とアイテムが消失してしまった！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Foes and items vanished!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1505,8 +1505,8 @@
   ],
   "box": "battle",
   "jp": "建物が見えなくなってしまった！",
-  "en": "",
-  "status": "untranslated",
+  "en": "The buildings are invisible!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1518,8 +1518,8 @@
   ],
   "box": "battle",
   "jp": "敵に気づかれてしまった！",
-  "en": "",
-  "status": "untranslated",
+  "en": "A foe noticed you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1531,8 +1531,8 @@
   ],
   "box": "battle",
   "jp": "パルため攻撃が封印された！",
-  "en": "",
-  "status": "untranslated",
+  "en": "No Palmata charge attacks!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1544,8 +1544,8 @@
   ],
   "box": "battle",
   "jp": "パル通常攻撃が封印された！",
-  "en": "",
-  "status": "untranslated",
+  "en": "No normal Palmata attacks!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1557,8 +1557,8 @@
   ],
   "box": "battle",
   "jp": "アイテムが全てワナに変化した！",
-  "en": "",
-  "status": "untranslated",
+  "en": "All items turned into traps!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1570,8 +1570,8 @@
   ],
   "box": "battle",
   "jp": "持てるアイテムが１つ減った！",
-  "en": "",
-  "status": "untranslated",
+  "en": "You can carry 1 fewer item!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1583,8 +1583,8 @@
   ],
   "box": "battle",
   "jp": "が紛失した！",
-  "en": "",
-  "status": "untranslated",
+  "en": " was lost!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1596,8 +1596,8 @@
   ],
   "box": "battle",
   "jp": "トラップをふんだが効果がなかった",
-  "en": "",
-  "status": "untranslated",
+  "en": "You hit a trap. No effect!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1607,8 +1607,8 @@
   "ptr": [],
   "box": "battle",
   "jp": "ドラムＮｏ．",
-  "en": "",
-  "status": "untranslated",
+  "en": "Drum No.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1620,8 +1620,8 @@
   ],
   "box": "battle",
   "jp": "なかに入れない！",
-  "en": "",
-  "status": "untranslated",
+  "en": "You can't enter!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1631,8 +1631,8 @@
   "ptr": [],
   "box": "destination",
   "jp": "次の目的地まで＄１－＄２　から＄１エリア　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Next goal from ＄１－＄２＄１ areas away",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1642,8 +1642,8 @@
   "ptr": [],
   "box": "destination",
   "jp": "次の目的地まで＄１－＄２　から　約＄１～＄２の方向　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Next goal from ＄１－＄２Heading: about ＄１～＄２",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1666,8 +1666,8 @@
   ],
   "box": "battle",
   "jp": "ヴェノムを使った！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Used Venom!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1679,8 +1679,8 @@
   ],
   "box": "battle",
   "jp": "ダメージをはね返すようになった！",
-  "en": "",
-  "status": "untranslated",
+  "en": "You now reflect damage!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1692,8 +1692,8 @@
   ],
   "box": "battle",
   "jp": "デスヴァインを使った！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Used Death Vine!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1705,8 +1705,8 @@
   ],
   "box": "battle",
   "jp": "敵を一撃で倒しやすくなった！",
-  "en": "",
-  "status": "untranslated",
+  "en": "One-hit kills more likely!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1718,8 +1718,8 @@
   ],
   "box": "battle",
   "jp": "マップギアを使った！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Used Map Gear!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1742,8 +1742,8 @@
   ],
   "box": "battle",
   "jp": "イビルアイを使った！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Used Evil Eye!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1755,8 +1755,8 @@
   ],
   "box": "battle",
   "jp": "敵が混乱した！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Foe confused!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1768,8 +1768,8 @@
   ],
   "box": "battle",
   "jp": "イビルチェインを使った！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Used Evil Chain!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1781,8 +1781,8 @@
   ],
   "box": "battle",
   "jp": "敵が動けなくなった！",
-  "en": "",
-  "status": "untranslated",
+  "en": "The foe can't move!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1794,8 +1794,8 @@
   ],
   "box": "battle",
   "jp": "イビルゼーマを使った！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Used Evil Zema!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1807,8 +1807,8 @@
   ],
   "box": "battle",
   "jp": "敵のゼンマイが減少した！",
-  "en": "",
-  "status": "untranslated",
+  "en": "The foe's ZP went down!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1820,8 +1820,8 @@
   ],
   "box": "battle",
   "jp": "イビルエストを使った！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Used Evil Est!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1833,8 +1833,8 @@
   ],
   "box": "battle",
   "jp": "敵のＨＰが減少した！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Foe's HP went down!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1846,8 +1846,8 @@
   ],
   "box": "battle",
   "jp": "イビルブートを使った！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Used Evil Boot!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1859,8 +1859,8 @@
   ],
   "box": "battle",
   "jp": "敵のスピードが低下した！",
-  "en": "",
-  "status": "untranslated",
+  "en": "The foe slowed down!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1872,8 +1872,8 @@
   ],
   "box": "battle",
   "jp": "インビジブルを使った！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Used Invisible!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1896,8 +1896,8 @@
   ],
   "box": "battle",
   "jp": "ミュートランスを使った！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Used Mutrans!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1920,8 +1920,8 @@
   ],
   "box": "battle",
   "jp": "ネクロバーストを使った！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Used Necroburst!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1933,8 +1933,8 @@
   ],
   "box": "battle",
   "jp": "まわりの敵のＨＰが減少した！",
-  "en": "",
-  "status": "untranslated",
+  "en": "Nearby foes lost HP!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1944,8 +1944,8 @@
   "ptr": [],
   "box": "battle",
   "jp": "効果がなかった",
-  "en": "",
-  "status": "untranslated",
+  "en": "No effect.",
+  "status": "done",
   "notes": ""
  }
 ]

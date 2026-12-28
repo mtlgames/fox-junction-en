@@ -6,9 +6,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ケイジ君、できることなら私",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "If I could, Cage-kun, I'd search for the two of them with you. But when our Gear Drives get close, they interfere with each other and stop working. So we have no choice but to split up. We'll only meet when one of us has fallen.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d5a8",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d5c3",
@@ -18,8 +20,10 @@
   "box": "drum",
   "jp": "もキミとともに２人を探した",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d5a8",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d5de",
@@ -29,8 +33,10 @@
   "box": "drum",
   "jp": "い。だが、我々のギアドライ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d5a8",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d5f9",
@@ -40,8 +46,10 @@
   "box": "drum",
   "jp": "ブは接近すると相互に干渉し",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d5a8",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d614",
@@ -51,8 +59,10 @@
   "box": "drum",
   "jp": "合って、役に立たなくなる。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d5a8",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d62f",
@@ -62,8 +72,10 @@
   "box": "drum",
   "jp": "故に各自個別に行動せざるを",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d5a8",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d64a",
@@ -73,8 +85,10 @@
   "box": "drum",
   "jp": "得ない。我々が会えるのは、",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d5a8",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d665",
@@ -84,8 +98,10 @@
   "box": "drum",
   "jp": "片方が倒れたときだけなんだ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d5a8",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d680",
@@ -95,8 +111,10 @@
   "box": "drum",
   "jp": "よ。　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d5a8",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d69b",
@@ -105,9 +123,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "旧都市空間は常に変化してい",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "The old city never stops changing. Even the same area is laid out differently every time.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d69b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d6b6",
@@ -117,8 +137,10 @@
   "box": "drum",
   "jp": "る。つまり同じエリアでも、",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d69b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d6d1",
@@ -128,8 +150,10 @@
   "box": "drum",
   "jp": "来る度に中の構造は全く違っ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d69b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d6ec",
@@ -139,8 +163,10 @@
   "box": "drum",
   "jp": "たものになっている。　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d69b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d707",
@@ -149,9 +175,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ステージ内の塔を全てまわる",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Visit every tower in the stage, and a blue warp plate appears in one of the areas. It's the way in to your goal. So finding towers is your first step to a rescue, and the quickest way.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d707",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d722",
@@ -161,8 +189,10 @@
   "box": "drum",
   "jp": "と、どこかのエリアに青い転",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d707",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d73d",
@@ -172,8 +202,10 @@
   "box": "drum",
   "jp": "送プレートが出現する。これ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d707",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d758",
@@ -183,8 +215,10 @@
   "box": "drum",
   "jp": "が目的地への入り口だ。つま",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d707",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d773",
@@ -194,8 +228,10 @@
   "box": "drum",
   "jp": "り塔を探すことが救出への第",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d707",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d78e",
@@ -205,8 +241,10 @@
   "box": "drum",
   "jp": "一歩であり近道でもあるわけ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d707",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d7a9",
@@ -216,8 +254,10 @@
   "box": "drum",
   "jp": "だ。　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d707",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d7c4",
@@ -226,9 +266,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "このステージは縦横１０×１",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "This stage seems to be a grid of areas, 10 by 10. There's only one tower, so I doubt you'll get lost.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d7c4",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d7df",
@@ -238,8 +280,10 @@
   "box": "drum",
   "jp": "０エリアで構成されているら",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d7c4",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d7fa",
@@ -249,8 +293,10 @@
   "box": "drum",
   "jp": "しい。塔の数は１つだけなの",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d7c4",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d815",
@@ -260,8 +306,10 @@
   "box": "drum",
   "jp": "で、まあ迷うことはないだろ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d7c4",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d830",
@@ -271,8 +319,10 @@
   "box": "drum",
   "jp": "う。　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d7c4",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d84b",
@@ -281,9 +331,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ケイジ君、ギアドライブの表",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Cage-kun, HP on your Gear Drive display is your stamina. ZP is how far its spring is still wound.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d84b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d866",
@@ -293,8 +345,10 @@
   "box": "drum",
   "jp": "示のＨＰは君の体力、ＺＰは",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d84b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d881",
@@ -304,8 +358,10 @@
   "box": "drum",
   "jp": "キミのギアドライブのゼンマ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d84b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d89c",
@@ -315,8 +371,10 @@
   "box": "drum",
   "jp": "イの残量のことだ。　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d84b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d8b7",
@@ -325,9 +383,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "私たちが存在するこの空間に",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Enemy automata called \"Evil Mata\" prowl this space we're in. Be careful when you fight.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d8b7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d8d2",
@@ -337,8 +397,10 @@
   "box": "drum",
   "jp": "は、「イビルマータ」といわ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d8b7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d8ed",
@@ -348,8 +410,10 @@
   "box": "drum",
   "jp": "れる敵のオートマータがはい",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d8b7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d908",
@@ -359,8 +423,10 @@
   "box": "drum",
   "jp": "かいしている。注意して戦う",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d8b7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d923",
@@ -370,8 +436,10 @@
   "box": "drum",
   "jp": "ことだ。　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d8b7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d93e",
@@ -380,9 +448,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ＨＰが０になるとキミは倒れ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "At 0 HP, you collapse. At 0 ZP, your Palmata and Gear Drive stop working.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d93e",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d959",
@@ -392,8 +462,10 @@
   "box": "drum",
   "jp": "てしまう。また、ＺＰが０に",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d93e",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d974",
@@ -403,8 +475,10 @@
   "box": "drum",
   "jp": "なるとパルマータとギアドラ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d93e",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d98f",
@@ -414,8 +488,10 @@
   "box": "drum",
   "jp": "イブが使えなくなる。　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d93e",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d9aa",
@@ -424,9 +500,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "キミは倒したイビルマータか",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Gather parts from the Evil Mata you defeat, and you can build a \"Palmata,\" an automaton to travel at your side. Think of it as your weapon.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d9aa",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d9c5",
@@ -436,8 +514,10 @@
   "box": "drum",
   "jp": "らパーツを集めて、「パルマ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d9aa",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d9e0",
@@ -447,8 +527,10 @@
   "box": "drum",
   "jp": "ータ」という君のお供になる",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d9aa",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5d9fb",
@@ -458,8 +540,10 @@
   "box": "drum",
   "jp": "オートマータを作ることがで",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d9aa",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5da16",
@@ -469,8 +553,10 @@
   "box": "drum",
   "jp": "きる。これはキミにとって武",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d9aa",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5da31",
@@ -480,8 +566,10 @@
   "box": "drum",
   "jp": "器となるものだ。　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5d9aa",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5da4c",
@@ -490,9 +578,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "パルマータを作るのに役立つ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Here's a tip for building Palmata. A Palmata is made of a body and a weapon. An Evil Mata's weapon works just as it is, but for a body you'll have to combine several Evil Mata parts. A bit of a chore, I'm afraid.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5da4c",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5da67",
@@ -502,8 +592,10 @@
   "box": "drum",
   "jp": "アドバイスをひとつしてあげ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5da4c",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5da82",
@@ -513,8 +605,10 @@
   "box": "drum",
   "jp": "よう。パルマータはボディと",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5da4c",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5da9d",
@@ -524,8 +618,10 @@
   "box": "drum",
   "jp": "武器の２つからできている。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5da4c",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dab8",
@@ -535,8 +631,10 @@
   "box": "drum",
   "jp": "このうち武器はイビルマータ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5da4c",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dad3",
@@ -546,8 +644,10 @@
   "box": "drum",
   "jp": "のモノがそのまま使えるが、",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5da4c",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5daee",
@@ -557,8 +657,10 @@
   "box": "drum",
   "jp": "ボディはイビルマータのパー",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5da4c",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5db09",
@@ -568,8 +670,10 @@
   "box": "drum",
   "jp": "ツを幾つか組み合わせなけれ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5da4c",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5db24",
@@ -579,8 +683,10 @@
   "box": "drum",
   "jp": "ばならない。少々面倒くさい",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5da4c",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5db3f",
@@ -590,8 +696,10 @@
   "box": "drum",
   "jp": "がね。　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5da4c",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5db5a",
@@ -600,9 +708,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "メッセージドラムの中には、",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Some message drums tell you how to assemble a Palmata. Combine the parts they list, and you can build one.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5db5a",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5db75",
@@ -612,8 +722,10 @@
   "box": "drum",
   "jp": "パルマータの組み立て方の情",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5db5a",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5db90",
@@ -623,8 +735,10 @@
   "box": "drum",
   "jp": "報が入っているモノがある。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5db5a",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dbab",
@@ -634,8 +748,10 @@
   "box": "drum",
   "jp": "この情報に従ってパーツを組",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5db5a",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dbc6",
@@ -645,8 +761,10 @@
   "box": "drum",
   "jp": "み合わせれば、パルマータを",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5db5a",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dbe1",
@@ -656,8 +774,10 @@
   "box": "drum",
   "jp": "つくることができるぞ。　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5db5a",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dbfc",
@@ -666,9 +786,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "キミの頭上にＡＩＭマークが",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "When the AIM mark shows over your head, an enemy has you in its sights.[n]Be very careful how you move. And if its arrows are spinning, look out: a charge attack is coming.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dbfc",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dc17",
@@ -678,8 +800,10 @@
   "box": "drum",
   "jp": "表示されるとき、キミは敵に",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dbfc",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dc32",
@@ -689,8 +813,10 @@
   "box": "drum",
   "jp": "狙われているんだ。　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dbfc",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dc4d",
@@ -700,8 +826,10 @@
   "box": "drum",
   "jp": "くれぐれも慎重に行動したま",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dbfc",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dc68",
@@ -711,8 +839,10 @@
   "box": "drum",
   "jp": "え。また、ＡＩＭマークの矢",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dbfc",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dc83",
@@ -722,8 +852,10 @@
   "box": "drum",
   "jp": "印が回転しているときは敵が",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dbfc",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dc9e",
@@ -733,8 +865,10 @@
   "box": "drum",
   "jp": "チャージ攻撃をたくらんでい",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dbfc",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dcb9",
@@ -744,8 +878,10 @@
   "box": "drum",
   "jp": "るから気をつけろ。　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dbfc",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dcd4",
@@ -754,9 +890,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "もうパルマータはつくったか",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Have you built a Palmata yet? Like you, a Palmata has HP and ZP. If its HP hits 0, it's destroyed for good. Use items to patch it up often.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dcd4",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dcef",
@@ -766,8 +904,10 @@
   "box": "drum",
   "jp": "な？パルマータもキミと同じ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dcd4",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dd0a",
@@ -777,8 +917,10 @@
   "box": "drum",
   "jp": "くＨＰとＺＰを持っている。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dcd4",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dd25",
@@ -788,8 +930,10 @@
   "box": "drum",
   "jp": "パルマータのＨＰが０になる",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dcd4",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dd40",
@@ -799,8 +943,10 @@
   "box": "drum",
   "jp": "と、破壊消滅してしまう。パ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dcd4",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dd5b",
@@ -810,8 +956,10 @@
   "box": "drum",
   "jp": "ルマータはアイテムでこまめ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dcd4",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dd76",
@@ -821,8 +969,10 @@
   "box": "drum",
   "jp": "に回復させよう。　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dcd4",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dd91",
@@ -831,9 +981,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "パルマータのＺＰが０になる",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "When a Palmata's ZP hits 0, it shuts down. Wind its spring back up with a recovery item.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dd91",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ddac",
@@ -843,8 +995,10 @@
   "box": "drum",
   "jp": "と、機能停止状態になる。回",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dd91",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ddc7",
@@ -854,8 +1008,10 @@
   "box": "drum",
   "jp": "復アイテムでゼンマイを補給",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dd91",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dde2",
@@ -865,8 +1021,10 @@
   "box": "drum",
   "jp": "してやるといいぞ。　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dd91",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ddfd",
@@ -875,9 +1033,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "イビルマータも、キミやパル",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Evil Mata have HP and ZP too, just like you and your Palmata. At 0 HP, you can destroy one. At 0 ZP, it can no longer attack.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ddfd",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5de18",
@@ -887,8 +1047,10 @@
   "box": "drum",
   "jp": "マータと同じくＨＰとＺＰを",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ddfd",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5de33",
@@ -898,8 +1060,10 @@
   "box": "drum",
   "jp": "持っている。ＨＰが０になる",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ddfd",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5de4e",
@@ -909,8 +1073,10 @@
   "box": "drum",
   "jp": "と、そのイビルマータは破壊",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ddfd",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5de69",
@@ -920,8 +1086,10 @@
   "box": "drum",
   "jp": "できる。そしてＺＰが０にな",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ddfd",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5de84",
@@ -931,8 +1099,10 @@
   "box": "drum",
   "jp": "ると攻撃不能状態になる。　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ddfd",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5de9f",
@@ -941,9 +1111,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "Ｒ１かＬ１ボタンを押してい",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "While you hold R1 or L1, you're in battle mode. See the cursor on any Evil Mata in range? Attack with the Square button, guard with the X button.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5de9f",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5deba",
@@ -953,8 +1125,10 @@
   "box": "drum",
   "jp": "る間は戦闘モードにはいる。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5de9f",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ded5",
@@ -964,8 +1138,10 @@
   "box": "drum",
   "jp": "自分の射程圏内にいるイビル",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5de9f",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5def0",
@@ -975,8 +1151,10 @@
   "box": "drum",
   "jp": "マータにはカーソルが出るの",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5de9f",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5df0b",
@@ -986,8 +1164,10 @@
   "box": "drum",
   "jp": "で□ボタンで攻撃、×ボタン",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5de9f",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5df26",
@@ -997,8 +1177,10 @@
   "box": "drum",
   "jp": "でガードだ。　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5de9f",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5df41",
@@ -1007,9 +1189,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "パルマータは３体まで持つこ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "You can carry up to three Palmata. Care to switch, or to go it alone? Use the Palmata setup screen on your Gear Drive.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5df41",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5df5c",
@@ -1019,8 +1203,10 @@
   "box": "drum",
   "jp": "とができる。使うパルマータ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5df41",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5df77",
@@ -1030,8 +1216,10 @@
   "box": "drum",
   "jp": "を替えたい場合、もしくはパ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5df41",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5df92",
@@ -1041,8 +1229,10 @@
   "box": "drum",
   "jp": "ルマータを持っていても使い",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5df41",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dfad",
@@ -1052,8 +1242,10 @@
   "box": "drum",
   "jp": "たくない場合は、ギアドライ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5df41",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dfc8",
@@ -1063,8 +1255,10 @@
   "box": "drum",
   "jp": "ブのパルマータのセット画面",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5df41",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dfe3",
@@ -1074,8 +1268,10 @@
   "box": "drum",
   "jp": "で変更してくれ。　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5df41",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5dffe",
@@ -1084,9 +1280,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ケイジ君、この空間の暴走は",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Cage-kun, I doubt this space ran wild by accident. As for why... we'll know once we find those two.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dffe",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e019",
@@ -1096,8 +1294,10 @@
   "box": "drum",
   "jp": "ただの事故ではなさそうだ。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dffe",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e034",
@@ -1107,8 +1307,10 @@
   "box": "drum",
   "jp": "原因は・・・二人を見つけだ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dffe",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e04f",
@@ -1118,8 +1320,10 @@
   "box": "drum",
   "jp": "せば解るはずだ。　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5dffe",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e06a",
@@ -1128,9 +1332,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "キミが力つきるとパルマータ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "If you fall, you'll lose every item you have except your Palmata.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e06a",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e085",
@@ -1140,8 +1346,10 @@
   "box": "drum",
   "jp": "以外のアイテムを全て失って",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e06a",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e0a0",
@@ -1151,8 +1359,10 @@
   "box": "drum",
   "jp": "しまうぞ。　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e06a",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e0bb",
@@ -1161,9 +1371,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ギアドライブを使用していつ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Your Gear Drive can take you back to the lobby whenever you like.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e0bb",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e0d6",
@@ -1173,8 +1385,10 @@
   "box": "drum",
   "jp": "でも控え室に戻ることができ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e0bb",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e0f1",
@@ -1184,8 +1398,10 @@
   "box": "drum",
   "jp": "るぞ。　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e0bb",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e10c",
@@ -1194,9 +1410,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "手に入れたメッセージドラム",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Play the message drums you find on your Gear Drive and sort out what you know. It should all make sense.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e10c",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e127",
@@ -1206,8 +1424,10 @@
   "box": "drum",
   "jp": "をギアドライブで再生して、",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e10c",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e142",
@@ -1217,8 +1437,10 @@
   "box": "drum",
   "jp": "情報を整理してみよう。きっ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e10c",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e15d",
@@ -1228,8 +1450,10 @@
   "box": "drum",
   "jp": "と分かりやすくなるぞ。　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e10c",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e178",
@@ -1238,9 +1462,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "エリアの中にはあちらこちら",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "There are traps set all over these areas. If you run, you're sure to step on one. If you want to be careful, walk.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e178",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e193",
@@ -1250,8 +1476,10 @@
   "box": "drum",
   "jp": "にトラップがしかけてある。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e178",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e1ae",
@@ -1261,8 +1489,10 @@
   "box": "drum",
   "jp": "トラップは走っていると確実",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e178",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e1c9",
@@ -1272,8 +1502,10 @@
   "box": "drum",
   "jp": "に踏んでしまう。用心するな",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e178",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e1e4",
@@ -1283,8 +1515,10 @@
   "box": "drum",
   "jp": "ら歩くことだね。　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e178",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e1ff",
@@ -1293,9 +1527,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "イビルマータを倒すとアイテ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Defeat an Evil Mata and it may drop an item. Your odds are better if its spring has run down.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e1ff",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e21a",
@@ -1305,8 +1541,10 @@
   "box": "drum",
   "jp": "ムを落とすことがあるが、ゼ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e1ff",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e235",
@@ -1316,8 +1554,10 @@
   "box": "drum",
   "jp": "ンマイが切れたヤツは落とす",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e1ff",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e250",
@@ -1327,8 +1567,10 @@
   "box": "drum",
   "jp": "確率が高いぞ。　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e1ff",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e26b",
@@ -1337,9 +1579,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "パルマータがいないときは、",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Without a Palmata, you must fight with your own flamethrower.[n]It's weak, and you can't guard with it, so build a Palmata soon.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e26b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e286",
@@ -1349,8 +1593,10 @@
   "box": "drum",
   "jp": "君自ら持っている火炎放射器",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e26b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e2a1",
@@ -1360,8 +1606,10 @@
   "box": "drum",
   "jp": "で戦わなければならない。　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e26b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e2bc",
@@ -1371,8 +1619,10 @@
   "box": "drum",
   "jp": "火炎放射器での攻撃は、威力",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e26b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e2d7",
@@ -1382,8 +1632,10 @@
   "box": "drum",
   "jp": "も弱くガードもできないので",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e26b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e2f2",
@@ -1393,8 +1645,10 @@
   "box": "drum",
   "jp": "早くパルマータをつくろう。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e26b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e30d",
@@ -1403,9 +1657,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "通常時はＲ２，Ｌ２でサイド",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Out of battle, try R2 or L2 for a sidestep.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e30d",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e328",
@@ -1415,8 +1671,10 @@
   "box": "drum",
   "jp": "ステップできるぞ。　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e30d",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e343",
@@ -1425,9 +1683,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "パルマータをセットしている",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Care to put your Palmata away for a while? Just press Select.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e343",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e35e",
@@ -1437,8 +1697,10 @@
   "box": "drum",
   "jp": "ときに一時的に使用を中止す",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e343",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e379",
@@ -1448,8 +1710,10 @@
   "box": "drum",
   "jp": "る場合はセレクトボタンだ。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e343",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e394",
@@ -1458,9 +1722,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "戦闘時、左右で攻撃する敵を",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "In battle, press left or right to switch targets. Also, walking around with your Palmata out burns through its spring, so I can't really recommend it.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e394",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e3af",
@@ -1470,8 +1736,10 @@
   "box": "drum",
   "jp": "切り替えることができるぞ。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e394",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e3ca",
@@ -1481,8 +1749,10 @@
   "box": "drum",
   "jp": "それからパルマータを出した",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e394",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e3e5",
@@ -1492,8 +1762,10 @@
   "box": "drum",
   "jp": "状態での移動はゼンマイを大",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e394",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e400",
@@ -1503,8 +1775,10 @@
   "box": "drum",
   "jp": "量に消費するのであまりお薦",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e394",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e41b",
@@ -1514,8 +1788,10 @@
   "box": "drum",
   "jp": "めできないな。　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e394",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e436",
@@ -1524,9 +1800,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "戦闘時、□ボタンを押し続け",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "In battle, hold the Square button and the cursor on the enemy starts to spin. Attack then for more damage than usual. But it takes time and uses a lot of spring power, so use it wisely.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e436",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e451",
@@ -1536,8 +1814,10 @@
   "box": "drum",
   "jp": "ると敵にあったカーソルが回",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e436",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e46c",
@@ -1547,8 +1827,10 @@
   "box": "drum",
   "jp": "転し始める。こうなってから",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e436",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e487",
@@ -1558,8 +1840,10 @@
   "box": "drum",
   "jp": "攻撃すると、通常攻撃よりも",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e436",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e4a2",
@@ -1569,8 +1853,10 @@
   "box": "drum",
   "jp": "大きなダメージを与えること",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e436",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e4bd",
@@ -1580,8 +1866,10 @@
   "box": "drum",
   "jp": "が出来る。だが時間がかかる",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e436",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e4d8",
@@ -1591,8 +1879,10 @@
   "box": "drum",
   "jp": "し、ゼンマイの消費量も大き",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e436",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e4f3",
@@ -1602,8 +1892,10 @@
   "box": "drum",
   "jp": "い。よく考えて使うんだ。　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e436",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e50e",
@@ -1612,9 +1904,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "イビルマータを倒すと、熟練",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "The more Evil Mata you defeat, the more skill you gain. In time you'll charge special attacks faster, and use less spring power.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e50e",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e529",
@@ -1624,8 +1918,10 @@
   "box": "drum",
   "jp": "度が手に入る。熟練度がある",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e50e",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e544",
@@ -1635,8 +1931,10 @@
   "box": "drum",
   "jp": "程度たまると特殊攻撃のチャ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e50e",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e55f",
@@ -1646,8 +1944,10 @@
   "box": "drum",
   "jp": "ージ時間が短縮される。また",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e50e",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e57a",
@@ -1657,8 +1957,10 @@
   "box": "drum",
   "jp": "全体のゼンマイの消費効率も",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e50e",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e595",
@@ -1668,8 +1970,10 @@
   "box": "drum",
   "jp": "よくなるぞ。　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e50e",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e5b0",
@@ -1678,9 +1982,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "私が初めてハンターとして仕",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "My first job as a hunter was in that village, the one where you were born.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e5b0",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e5cb",
@@ -1690,8 +1996,10 @@
   "box": "drum",
   "jp": "事をしたのが、キミの生まれ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e5b0",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e5e6",
@@ -1701,8 +2009,10 @@
   "box": "drum",
   "jp": "たあの村だったな。　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e5b0",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e601",
@@ -1711,9 +2021,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "これほどの大きなオートマー",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "It's been years since automata ran wild on this scale. Not since the terrible accident that took your parents in that village.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e601",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e61c",
@@ -1723,8 +2035,10 @@
   "box": "drum",
   "jp": "タの暴走事故は久しぶりだ。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e601",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e637",
@@ -1734,8 +2048,10 @@
   "box": "drum",
   "jp": "あの村でキミの両親が亡くな",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e601",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e652",
@@ -1745,8 +2061,10 @@
   "box": "drum",
   "jp": "ったあの痛ましい事故以来だ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e601",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e66d",
@@ -1756,8 +2074,10 @@
   "box": "drum",
   "jp": "よ。　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e601",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e688",
@@ -1766,9 +2086,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "もう１０年以上まえに、小さ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "I met you when you were small, you know, over ten years ago. Yes, at your father's funeral.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e688",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e6a3",
@@ -1778,8 +2100,10 @@
   "box": "drum",
   "jp": "かったキミに会ったことがあ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e688",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e6be",
@@ -1789,8 +2113,10 @@
   "box": "drum",
   "jp": "るよ。そう、キミのお父さん",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e688",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e6d9",
@@ -1800,8 +2126,10 @@
   "box": "drum",
   "jp": "のお葬式の時だったっけ。　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e688",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e6f4",
@@ -1810,9 +2138,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "私がハンターを続けているの",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "I don't keep hunting for the bounties, or for fame. I can't stand to see automata rule our cities.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e6f4",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e70f",
@@ -1822,8 +2152,10 @@
   "box": "drum",
   "jp": "は賞金稼ぎのためでも功名心",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e6f4",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e72a",
@@ -1833,8 +2165,10 @@
   "box": "drum",
   "jp": "でもない。都市がオートマー",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e6f4",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e745",
@@ -1844,8 +2178,10 @@
   "box": "drum",
   "jp": "タに支配されるのを見ていら",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e6f4",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e760",
@@ -1855,8 +2191,10 @@
   "box": "drum",
   "jp": "れないんだ。　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e6f4",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e77b",
@@ -1865,9 +2203,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "一旦解放された都市がこんな",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "To think a city we'd freed could end up like this... In all my years as a hunter, it's a first.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e77b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e796",
@@ -1877,8 +2217,10 @@
   "box": "drum",
   "jp": "ことになるなんて。長年ハン",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e77b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e7b1",
@@ -1888,8 +2230,10 @@
   "box": "drum",
   "jp": "ターをやってるがこんなこと",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e77b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e7cc",
@@ -1899,8 +2243,10 @@
   "box": "drum",
   "jp": "は初めてだ。　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e77b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e7e7",
@@ -1909,9 +2255,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "キミのギアドライブはお父さ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Your father treasured that Gear Drive of yours. And that same Gear Drive once saved my life.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e7e7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e802",
@@ -1921,8 +2269,10 @@
   "box": "drum",
   "jp": "んが大切にしていたもの。そ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e7e7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e81d",
@@ -1932,8 +2282,10 @@
   "box": "drum",
   "jp": "のギアドライブが私の命を救",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e7e7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e838",
@@ -1943,8 +2295,10 @@
   "box": "drum",
   "jp": "ってくれたんだよ。　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e7e7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e853",
@@ -1953,9 +2307,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ケイジ君、キミならきっとこ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Cage-kun, I know you can solve this case.[n]You have your father's blood in you, after all, and he was a great hunter.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e853",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e86e",
@@ -1965,8 +2321,10 @@
   "box": "drum",
   "jp": "の事件を解決できる。　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e853",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e889",
@@ -1976,8 +2334,10 @@
   "box": "drum",
   "jp": "キミには名ハンターだったお",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e853",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e8a4",
@@ -1987,8 +2347,10 @@
   "box": "drum",
   "jp": "父さんの血が流れているんだ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e853",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e8bf",
@@ -1998,8 +2360,10 @@
   "box": "drum",
   "jp": "からね。　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e853",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e8da",
@@ -2008,9 +2372,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "あのティズって女の子はキミ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "That girl Tiz, is she your girlfriend? Something about her reminds me of your late mother.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e8da",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e8f5",
@@ -2020,8 +2386,10 @@
   "box": "drum",
   "jp": "のガールフレンドかい？亡く",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e8da",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e910",
@@ -2031,8 +2399,10 @@
   "box": "drum",
   "jp": "なったキミのお母さんにどこ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e8da",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e92b",
@@ -2042,8 +2412,10 @@
   "box": "drum",
   "jp": "か似ている気がする。　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e8da",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e946",
@@ -2052,9 +2424,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "パルマータは何台手に入れた",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "How many Palmata do you have now? Once we each have nine, shall we play baseball, my team against yours?",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e946",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e961",
@@ -2064,8 +2438,10 @@
   "box": "drum",
   "jp": "かな？お互い９台ずつになっ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e946",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e97c",
@@ -2075,8 +2451,10 @@
   "box": "drum",
   "jp": "たら、野球チームでも作って",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e946",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e997",
@@ -2086,8 +2464,10 @@
   "box": "drum",
   "jp": "対戦しようか。　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e946",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e9b2",
@@ -2096,9 +2476,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "オートマータは諸刃の剣だ。",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Automata cut both ways. Friend or foe of man? It's all in how we use them.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e9b2",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e9cd",
@@ -2108,8 +2490,10 @@
   "box": "drum",
   "jp": "使い方次第で人間の敵にも味",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e9b2",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5e9e8",
@@ -2119,8 +2503,10 @@
   "box": "drum",
   "jp": "方にもなる。　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5e9b2",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ea03",
@@ -2129,9 +2515,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ハンターっていうのは孤独な",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Hunting is lonely work. But now and then we join forces, as we're doing now. Just as your father and I did, back then.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ea03",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ea1e",
@@ -2141,8 +2529,10 @@
   "box": "drum",
   "jp": "仕事だ。しかし、時にはこう",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ea03",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ea39",
@@ -2152,8 +2542,10 @@
   "box": "drum",
   "jp": "して協力しあう場合もある。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ea03",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ea54",
@@ -2163,8 +2555,10 @@
   "box": "drum",
   "jp": "あのときの、私とキミのお父",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ea03",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ea6f",
@@ -2174,8 +2568,10 @@
   "box": "drum",
   "jp": "さんのように。　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ea03",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ea8a",
@@ -2184,9 +2580,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ケイジくん、引くべき時は引",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "It takes courage to know when to retreat, Cage-kun. Die, and it's all over.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ea8a",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5eaa5",
@@ -2196,8 +2594,10 @@
   "box": "drum",
   "jp": "くのも勇気だぞ。死んでしま",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ea8a",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5eac0",
@@ -2207,8 +2607,10 @@
   "box": "drum",
   "jp": "ったら元も子もないからな。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ea8a",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5eadb",
@@ -2217,9 +2619,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "キミくらいの年の頃、いつも",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "When I was about your age, I always wanted to be a hunter like your father.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5eadb",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5eaf6",
@@ -2229,8 +2633,10 @@
   "box": "drum",
   "jp": "キミのお父さんみたいなハン",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5eadb",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5eb11",
@@ -2240,8 +2646,10 @@
   "box": "drum",
   "jp": "ターになりたいと思っていた",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5eadb",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5eb2c",
@@ -2251,8 +2659,10 @@
   "box": "drum",
   "jp": "もんだ。　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5eadb",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5eb47",
@@ -2261,9 +2671,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "この先は、キミ１人では危険",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "It's too dangerous to go on alone. Get as many Palmata on your side as you can.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5eb47",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5eb62",
@@ -2273,8 +2685,10 @@
   "box": "drum",
   "jp": "だ。１台でも多くのパルマー",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5eb47",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5eb7d",
@@ -2284,8 +2698,10 @@
   "box": "drum",
   "jp": "タを味方に付けた方がいい。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5eb47",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5eb98",
@@ -2294,9 +2710,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "キミがまだヨチヨチ歩きのこ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "I came to your house to see your father once, when you were still toddling about. To think that baby has grown so big... No wonder I feel old.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5eb98",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ebb3",
@@ -2306,8 +2724,10 @@
   "box": "drum",
   "jp": "ろ、お父さんを訪ねてキミの",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5eb98",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ebce",
@@ -2317,8 +2737,10 @@
   "box": "drum",
   "jp": "家へ行ったことがある。あの",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5eb98",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ebe9",
@@ -2328,8 +2750,10 @@
   "box": "drum",
   "jp": "時の赤ん坊がこんなに大きく",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5eb98",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ec04",
@@ -2339,8 +2763,10 @@
   "box": "drum",
   "jp": "なったなんて・・・私も年を",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5eb98",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ec1f",
@@ -2350,8 +2776,10 @@
   "box": "drum",
   "jp": "とるはずだ。　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5eb98",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ec3a",
@@ -2360,9 +2788,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ケイジ君、まだまだキミには",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "I won't lose to you yet, Cage-kun. Now then, the real fun starts here!",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ec3a",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ec55",
@@ -2372,8 +2802,10 @@
   "box": "drum",
   "jp": "負けないぞ。さあ、お楽しみ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ec3a",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ec70",
@@ -2383,8 +2815,10 @@
   "box": "drum",
   "jp": "はこれからだ！　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ec3a",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ec8b",
@@ -2393,9 +2827,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "恥ずかしい話だが、私はシル",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "I'm ashamed to say I didn't even know Silka's name, let alone her music. The hunt was my whole life. I never had time to sit and listen.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ec8b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5eca6",
@@ -2405,8 +2841,10 @@
   "box": "drum",
   "jp": "カの名前はもちろんシルカの",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ec8b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ecc1",
@@ -2416,8 +2854,10 @@
   "box": "drum",
   "jp": "曲も知らなかったんだよ。ハ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ec8b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ecdc",
@@ -2427,8 +2867,10 @@
   "box": "drum",
   "jp": "ントに明け暮れて、ゆっくり",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ec8b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ecf7",
@@ -2438,8 +2880,10 @@
   "box": "drum",
   "jp": "と音楽を聴くことがなかった",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ec8b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ed12",
@@ -2449,8 +2893,10 @@
   "box": "drum",
   "jp": "のでね。　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ec8b",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ed2d",
@@ -2459,9 +2905,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "どうやらシルカはかなり弱っ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "It seems Silka has grown very weak. We must hurry.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ed2d",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ed48",
@@ -2471,8 +2919,10 @@
   "box": "drum",
   "jp": "ているようだ。急ごう。　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ed2d",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ed63",
@@ -2481,9 +2931,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "キミのような少年が私と互角",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "A boy your age, fighting on par with me? I'm amazed. You really are the son of a legendary hunter.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ed63",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ed7e",
@@ -2493,8 +2945,10 @@
   "box": "drum",
   "jp": "に戦うことができるなんて、",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ed63",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ed99",
@@ -2504,8 +2958,10 @@
   "box": "drum",
   "jp": "驚きだよ。さすがは伝説のハ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ed63",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5edb4",
@@ -2515,8 +2971,10 @@
   "box": "drum",
   "jp": "ンターの息子だ。　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ed63",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5edcf",
@@ -2525,9 +2983,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "シルカの近くには、とてつも",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "There's a monstrously strong Evil Mata near Silka. Watch yourself.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5edcf",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5edea",
@@ -2537,8 +2997,10 @@
   "box": "drum",
   "jp": "なく強いイビルマータがいる",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5edcf",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ee05",
@@ -2548,8 +3010,10 @@
   "box": "drum",
   "jp": "ぞ。気をつけろ。　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5edcf",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ee20",
@@ -2558,9 +3022,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "「旋律のかけら」は見つけた",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Have you found a \"Melody Fragment\" yet? They may be the key to this space's mystery.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ee20",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ee3b",
@@ -2570,8 +3036,10 @@
   "box": "drum",
   "jp": "か？どうやらこの空間の謎を",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ee20",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ee56",
@@ -2581,8 +3049,10 @@
   "box": "drum",
   "jp": "解く鍵になっているようだ。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ee20",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ee71",
@@ -2591,9 +3061,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "気を付けろ！この辺りには質",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Be careful! This place is crawling with some very nasty Evil Mata.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ee71",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ee8c",
@@ -2603,8 +3075,10 @@
   "box": "drum",
   "jp": "の悪いイビルマータがうよう",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ee71",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5eea7",
@@ -2614,8 +3088,10 @@
   "box": "drum",
   "jp": "よいるぞ。　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ee71",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5eec2",
@@ -2624,9 +3100,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "このステージは縦３０×横３",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "This stage seems to be a grid of areas, 30 by 30. It has four towers. Visit them out of order, and you won't be able to get inside.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5eec2",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5eedd",
@@ -2636,8 +3114,10 @@
   "box": "drum",
   "jp": "０エリアで構成されているら",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5eec2",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5eef8",
@@ -2647,8 +3127,10 @@
   "box": "drum",
   "jp": "しい。塔の数は４つだ。４つ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5eec2",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ef13",
@@ -2658,8 +3140,10 @@
   "box": "drum",
   "jp": "の塔はまわる順番があって、",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5eec2",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ef2e",
@@ -2669,8 +3153,10 @@
   "box": "drum",
   "jp": "順番通りにまわらないと塔の",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5eec2",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ef49",
@@ -2680,8 +3166,10 @@
   "box": "drum",
   "jp": "中に入ることは出来ないぞ。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5eec2",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ef64",
@@ -2690,9 +3178,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "シルカの居場所を知る手がか",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "It seems the \"Melody Fragments\" can tell us where Silka is. Time to go find them.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ef64",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ef7f",
@@ -2702,8 +3192,10 @@
   "box": "drum",
   "jp": "りは、「旋律のかけら」にあ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ef64",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5ef9a",
@@ -2713,8 +3205,10 @@
   "box": "drum",
   "jp": "るらしい。こいつを捜すとす",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ef64",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5efb5",
@@ -2724,8 +3218,10 @@
   "box": "drum",
   "jp": "るか。　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ef64",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5efd0",
@@ -2734,9 +3230,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "やあ、ケイジ君。やっとここ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Well, Cage-kun. You made it here at last. I looked around first, but it seems Li-Li isn't anywhere near here. I gather the place she's locked up in can be reached from one of the ordinary areas. There should be a blue warp plate there.[n]Use the information drums from here on to find it. Of course, take too long and I'll find it first.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5efd0",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5efeb",
@@ -2746,8 +3244,10 @@
   "box": "drum",
   "jp": "にたどりついたね。先に私が",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5efd0",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f006",
@@ -2757,8 +3257,10 @@
   "box": "drum",
   "jp": "調べてみたんだが、どうやら",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5efd0",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f021",
@@ -2768,8 +3270,10 @@
   "box": "drum",
   "jp": "このあたりにリィリィはいな",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5efd0",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f03c",
@@ -2779,8 +3283,10 @@
   "box": "drum",
   "jp": "いみたいだ。どうやら彼女が",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5efd0",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f057",
@@ -2790,8 +3296,10 @@
   "box": "drum",
   "jp": "幽閉されているところは、ど",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5efd0",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f072",
@@ -2801,8 +3309,10 @@
   "box": "drum",
   "jp": "こか通常のエリアから行くこ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5efd0",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f08d",
@@ -2812,8 +3322,10 @@
   "box": "drum",
   "jp": "とができるらしい。そこに青",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5efd0",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f0a8",
@@ -2823,8 +3335,10 @@
   "box": "drum",
   "jp": "い色をした転送プレートがあ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5efd0",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f0c3",
@@ -2834,8 +3348,10 @@
   "box": "drum",
   "jp": "るはずだ。　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5efd0",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f0de",
@@ -2845,8 +3361,10 @@
   "box": "drum",
   "jp": "今後の、情報ドラムを頼りに",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5efd0",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f0f9",
@@ -2856,8 +3374,10 @@
   "box": "drum",
   "jp": "して、そのエリアを見つけだ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5efd0",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f114",
@@ -2867,8 +3387,10 @@
   "box": "drum",
   "jp": "すんだ。まあ、あまり遅いと",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5efd0",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f12f",
@@ -2878,8 +3400,10 @@
   "box": "drum",
   "jp": "私が先に見つけてしまうだろ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5efd0",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f14a",
@@ -2889,8 +3413,10 @@
   "box": "drum",
   "jp": "うがね。　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5efd0",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f165",
@@ -2899,9 +3425,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "おや、これを見つけたという",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Well, now. If you've found this, Cage-kun, you were slower than me. The Key Drum that was here, a \"Melody Fragment,\" is coming with me.[n]Do try to beat me to the next tower.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f165",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f180",
@@ -2911,8 +3439,10 @@
   "box": "drum",
   "jp": "ことはケイジ君、キミは私よ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f165",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f19b",
@@ -2922,8 +3452,10 @@
   "box": "drum",
   "jp": "り遅かったということだね。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f165",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f1b6",
@@ -2933,8 +3465,10 @@
   "box": "drum",
   "jp": "ここにあったキードラム「旋",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f165",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f1d1",
@@ -2944,8 +3478,10 @@
   "box": "drum",
   "jp": "律のかけら」は私が持ってい",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f165",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f1ec",
@@ -2955,8 +3491,10 @@
   "box": "drum",
   "jp": "くよ。　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f165",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f207",
@@ -2966,8 +3504,10 @@
   "box": "drum",
   "jp": "次の塔には私より先に着ける",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f165",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f222",
@@ -2977,8 +3517,10 @@
   "box": "drum",
   "jp": "ようがんばってくれ。　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f165",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f23d",
@@ -2987,9 +3529,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "どうやら遅かったようだね。",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Too late, it seems. I took the Key Drum here, the \"Melody Fragment.\"[n]The Evil Mata will only get stronger. Do you have the courage to go on, I wonder?",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f23d",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f258",
@@ -2999,8 +3543,10 @@
   "box": "drum",
   "jp": "ここのキードラム「旋律のか",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f23d",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f273",
@@ -3010,8 +3556,10 @@
   "box": "drum",
   "jp": "けら」は私がもらったよ。　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f23d",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f28e",
@@ -3021,8 +3569,10 @@
   "box": "drum",
   "jp": "これから、イビルマータ達も",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f23d",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f2a9",
@@ -3032,8 +3582,10 @@
   "box": "drum",
   "jp": "強くなってくるだろう。果た",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f23d",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f2c4",
@@ -3043,8 +3595,10 @@
   "box": "drum",
   "jp": "してキミにこの先に進む勇気",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f23d",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f2df",
@@ -3054,8 +3608,10 @@
   "box": "drum",
   "jp": "はあるかな。　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f23d",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f2fa",
@@ -3064,9 +3620,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "かなり遅かったなケイジ君。",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "You're very late, Cage-kun. I took the Key Drum here, the \"Melody Fragment.\" No more dawdling. This space is losing stability, and it's dangerous. Catch up, and quickly.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f2fa",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f315",
@@ -3076,8 +3634,10 @@
   "box": "drum",
   "jp": "ここにあったキードラム「旋",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f2fa",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f330",
@@ -3087,8 +3647,10 @@
   "box": "drum",
   "jp": "律のかけら」は私が手に入れ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f2fa",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f34b",
@@ -3098,8 +3660,10 @@
   "box": "drum",
   "jp": "た。もう、ぐずぐずしてはい",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f2fa",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f366",
@@ -3109,8 +3673,10 @@
   "box": "drum",
   "jp": "られないぞ。空間の安定度が",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f2fa",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f381",
@@ -3120,8 +3686,10 @@
   "box": "drum",
   "jp": "悪くなってきて危険だ。キミ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f2fa",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f39c",
@@ -3131,8 +3699,10 @@
   "box": "drum",
   "jp": "も早く、私に追いつけ。　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f2fa",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f3b7",
@@ -3141,9 +3711,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ケイジ君、どうもこの塔には",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Cage-kun, there seems to be no Key Drum, no \"Melody Fragment,\" in this tower. But a warp plate leading to Silka should be in one of the areas now.[n]Look for the last \"Melody Fragment\" on your way to her. Hurry, you've almost reached her. As for me, I'm... this... for you... it's your chance...",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f3b7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f3d2",
@@ -3153,8 +3725,10 @@
   "box": "drum",
   "jp": "キードラム「旋律のかけら」",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f3b7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f3ed",
@@ -3164,8 +3738,10 @@
   "box": "drum",
   "jp": "はないらしい。だが、これで",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f3b7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f408",
@@ -3175,8 +3751,10 @@
   "box": "drum",
   "jp": "どこかのエリアに、シルカの",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f3b7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f423",
@@ -3186,8 +3764,10 @@
   "box": "drum",
   "jp": "いる場所へ通じる転送プレー",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f3b7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f43e",
@@ -3197,8 +3777,10 @@
   "box": "drum",
   "jp": "トが出現しているはずだ。　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f3b7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f459",
@@ -3208,8 +3790,10 @@
   "box": "drum",
   "jp": "この先、最後の「旋律のかけ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f3b7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f474",
@@ -3219,8 +3803,10 @@
   "box": "drum",
   "jp": "ら」を探しつつ、シルカの所",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f3b7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f48f",
@@ -3230,8 +3816,10 @@
   "box": "drum",
   "jp": "へと向かうのがいいだろう。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f3b7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f4aa",
@@ -3241,8 +3829,10 @@
   "box": "drum",
   "jp": "急げ、彼女はもう目の前だ。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f3b7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f4c5",
@@ -3252,8 +3842,10 @@
   "box": "drum",
   "jp": "私は今、・・・・これ・キミ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f3b7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f4e0",
@@ -3263,8 +3855,10 @@
   "box": "drum",
   "jp": "にとって・・チャンスだ・・",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f3b7",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f4fb",
@@ -3273,9 +3867,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ここは１つ目の塔だ。　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "This is the first tower.[n]Listen, Cage-kun. This stage means nothing if you don't return alive. Stay sharp.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f4fb",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f516",
@@ -3285,8 +3881,10 @@
   "box": "drum",
   "jp": "いいかケイジ君、このステー",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f4fb",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f531",
@@ -3296,8 +3894,10 @@
   "box": "drum",
   "jp": "ジは生還してこそ意味がある",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f4fb",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f54c",
@@ -3307,8 +3907,10 @@
   "box": "drum",
   "jp": "んだ。決して気を抜くな。　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f4fb",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f567",
@@ -3317,9 +3919,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ここは２つ目の塔だ。　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "This is the second tower.[n]Now you need only find the warp plate.[n]I hope you set a good record.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f567",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f582",
@@ -3329,8 +3933,10 @@
   "box": "drum",
   "jp": "さあ、後はどこかにある転送",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f567",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f59d",
@@ -3340,8 +3946,10 @@
   "box": "drum",
   "jp": "プレートを探すだけだ。　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f567",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f5b8",
@@ -3351,8 +3959,10 @@
   "box": "drum",
   "jp": "いい記録を出せることを祈っ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f567",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f5d3",
@@ -3362,8 +3972,10 @@
   "box": "drum",
   "jp": "ているよ。　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f567",
+  "speaker": "J.B."
  },
  {
   "id": "1429_5f5ee",
@@ -3372,9 +3984,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ずいぶんたくさんの曲をつく",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "I have written so very many songs. But I don't suppose I will ever be able to write a new one.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f5ee",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f609",
@@ -3384,8 +3998,10 @@
   "box": "drum",
   "jp": "ってきたわ。でも、もう新し",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f5ee",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f624",
@@ -3395,8 +4011,10 @@
   "box": "drum",
   "jp": "い曲をつくることはできない",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f5ee",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f63f",
@@ -3406,8 +4024,10 @@
   "box": "drum",
   "jp": "でしょうね。　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f5ee",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f65a",
@@ -3416,9 +4036,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "どんなものにも命があるわ。",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "All things have a life of their own, and it ends. But a song remains forever. That people will go on singing mine is my greatest joy.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f65a",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f675",
@@ -3428,8 +4050,10 @@
   "box": "drum",
   "jp": "でも歌は永遠に残る。私の歌",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f65a",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f690",
@@ -3439,8 +4063,10 @@
   "box": "drum",
   "jp": "がずっと人々に歌いつがれて",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f65a",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f6ab",
@@ -3450,8 +4076,10 @@
   "box": "drum",
   "jp": "いくことがわたしにとって最",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f65a",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f6c6",
@@ -3461,8 +4089,10 @@
   "box": "drum",
   "jp": "高の幸せなの。　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f65a",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f6e1",
@@ -3471,9 +4101,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "私がこの都市にやってこなけ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "If only I had never come to this city, none of this would have happened.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f6e1",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f6fc",
@@ -3483,8 +4115,10 @@
   "box": "drum",
   "jp": "れば、こんなことにはならな",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f6e1",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f717",
@@ -3494,8 +4128,10 @@
   "box": "drum",
   "jp": "かったのに。　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f6e1",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f732",
@@ -3504,9 +4140,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "リィリィは、助かったのかし",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Was Li-Li saved, I wonder? It is my fault she was caught up in this accident. Never mind me. Please, just save her.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f732",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f74d",
@@ -3516,8 +4154,10 @@
   "box": "drum",
   "jp": "ら？私のせいでリィリィをこ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f732",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f768",
@@ -3527,8 +4167,10 @@
   "box": "drum",
   "jp": "んな事故に巻き込んでしまっ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f732",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f783",
@@ -3538,8 +4180,10 @@
   "box": "drum",
   "jp": "たわ。私はいいから、どうか",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f732",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f79e",
@@ -3549,8 +4193,10 @@
   "box": "drum",
   "jp": "彼女だけは助けてあげて。　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f732",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f7b9",
@@ -3559,9 +4205,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "花は散るからこそ美しい。散",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Flowers are beautiful because they fall. One that never falls can bear no fruit. Will I be like that, too?",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f7b9",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f7d4",
@@ -3571,8 +4219,10 @@
   "box": "drum",
   "jp": "らない花は何も実を結びはし",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f7b9",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f7ef",
@@ -3582,8 +4232,10 @@
   "box": "drum",
   "jp": "ない。私も、そうなるのかし",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f7b9",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f80a",
@@ -3593,8 +4245,10 @@
   "box": "drum",
   "jp": "ら。　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f7b9",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f825",
@@ -3603,9 +4257,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "私の曲は多くの人々に愛され",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Many people have loved my songs. And yet I am always alone... How sad that is.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f825",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f840",
@@ -3615,8 +4271,10 @@
   "box": "drum",
   "jp": "た。でも、私はいつもひとり",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f825",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f85b",
@@ -3626,8 +4284,10 @@
   "box": "drum",
   "jp": "・・・悲しいものね。　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f825",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f876",
@@ -3636,9 +4296,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "今思えば、ひたすら曲を作り",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Looking back, all I ever did was write songs. No family, no friends, no romance. Nothing but music...",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f876",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f891",
@@ -3648,8 +4310,10 @@
   "box": "drum",
   "jp": "続けただけの人生だったわ。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f876",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f8ac",
@@ -3659,8 +4323,10 @@
   "box": "drum",
   "jp": "家族も友達も恋人もいない、",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f876",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f8c7",
@@ -3670,8 +4336,10 @@
   "box": "drum",
   "jp": "音楽だけの人生・・・　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f876",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f8e2",
@@ -3680,9 +4348,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "旧都市には哀しみが渦巻いて",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Sorrow swirls in the old city. The sorrow of automata, made and broken by human hands...",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f8e2",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f8fd",
@@ -3692,8 +4362,10 @@
   "box": "drum",
   "jp": "いるわ。人間の手で造られて",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f8e2",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f918",
@@ -3703,8 +4375,10 @@
   "box": "drum",
   "jp": "人間の手で壊されてゆくオー",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f8e2",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f933",
@@ -3714,8 +4388,10 @@
   "box": "drum",
   "jp": "トマータたちの哀しみが・・",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f8e2",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f94e",
@@ -3724,9 +4400,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "私がいなくなってもリイリイ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Even when I am gone, please go on loving Li-Li, and my music.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f94e",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f969",
@@ -3736,8 +4414,10 @@
   "box": "drum",
   "jp": "と、そして私の音楽を愛して",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f94e",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f984",
@@ -3747,8 +4427,10 @@
   "box": "drum",
   "jp": "ください。　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f94e",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f99f",
@@ -3757,9 +4439,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "もう、私の時代は終わったの",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "My time is over now. The days ahead belong to Li-Li... Whatever it takes, please get her out of here, if no one else.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f99f",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f9ba",
@@ -3769,8 +4453,10 @@
   "box": "drum",
   "jp": "よ。これからはリイリイの時",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f99f",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f9d5",
@@ -3780,8 +4466,10 @@
   "box": "drum",
   "jp": "代・・・彼女だけはなんとし",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f99f",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5f9f0",
@@ -3791,8 +4479,10 @@
   "box": "drum",
   "jp": "ても助け出してやってくださ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f99f",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fa0b",
@@ -3802,8 +4492,10 @@
   "box": "drum",
   "jp": "い。　　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5f99f",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fa26",
@@ -3812,9 +4504,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "いつかこういう日が来ること",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "I always knew this day would come. Perhaps it was my fate.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fa26",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fa41",
@@ -3824,8 +4518,10 @@
   "box": "drum",
   "jp": "は分かっていたわ。こうなる",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fa26",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fa5c",
@@ -3835,8 +4531,10 @@
   "box": "drum",
   "jp": "ことが私の運命だったのかも",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fa26",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fa77",
@@ -3846,8 +4544,10 @@
   "box": "drum",
   "jp": "しれない。　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fa26",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fa92",
@@ -3856,9 +4556,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "もし、もしも私の下にたどり",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "If... if you ever do find me... please do not be startled by what you see.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fa92",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5faad",
@@ -3868,8 +4570,10 @@
   "box": "drum",
   "jp": "ついたら・・・どうか私の姿",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fa92",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fac8",
@@ -3879,8 +4583,10 @@
   "box": "drum",
   "jp": "を見て驚かないで。　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fa92",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fae3",
@@ -3889,9 +4595,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "私のいる場所を見つけても油",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Even once you know where I am, stay on your guard![n]The moment you reach me, a giant Evil Mata is sure to attack...",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fae3",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fafe",
@@ -3901,8 +4609,10 @@
   "box": "drum",
   "jp": "断しないで！　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fae3",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fb19",
@@ -3912,8 +4622,10 @@
   "box": "drum",
   "jp": "あなたがたどり着けば、必ず",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fae3",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fb34",
@@ -3923,8 +4635,10 @@
   "box": "drum",
   "jp": "巨大なイビルマータが攻撃し",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fae3",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fb4f",
@@ -3934,8 +4648,10 @@
   "box": "drum",
   "jp": "てくるはず・・・　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fae3",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fb6a",
@@ -3944,9 +4660,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "このメッセージを読んだどな",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "To whoever reads this message: I do not have much longer. Please, take Li-Li safely out of this space, if no one else.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fb6a",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fb85",
@@ -3956,8 +4674,10 @@
   "box": "drum",
   "jp": "たかへ。私はもうながくあり",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fb6a",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fba0",
@@ -3967,8 +4687,10 @@
   "box": "drum",
   "jp": "ません。どうかリイリイだけ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fb6a",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fbbb",
@@ -3978,8 +4700,10 @@
   "box": "drum",
   "jp": "は無事にこの空間から連れ出",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fb6a",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fbd6",
@@ -3989,8 +4713,10 @@
   "box": "drum",
   "jp": "して下さい。　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fb6a",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fbf1",
@@ -3999,9 +4725,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ふるびたこの都市はきっとも",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "This worn old city must surely want to sleep in peace now. And so do I...",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fbf1",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fc0c",
@@ -4011,8 +4739,10 @@
   "box": "drum",
   "jp": "う、静かに眠りたいに違いあ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fbf1",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fc27",
@@ -4022,8 +4752,10 @@
   "box": "drum",
   "jp": "りません。そして私も・・・",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fbf1",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fc42",
@@ -4032,9 +4764,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "昔はこの都市もとてもきれい",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Long ago this was a lovely city, always full of people. But now no one comes here anymore. How quickly humans turn to whatever is new, don't they?",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fc42",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fc5d",
@@ -4044,8 +4778,10 @@
   "box": "drum",
   "jp": "な都で、いつも大勢の人々で",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fc42",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fc78",
@@ -4055,8 +4791,10 @@
   "box": "drum",
   "jp": "賑わっていたものでした。で",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fc42",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fc93",
@@ -4066,8 +4804,10 @@
   "box": "drum",
   "jp": "もいまではこの都市にやって",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fc42",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fcae",
@@ -4077,8 +4817,10 @@
   "box": "drum",
   "jp": "くるものは誰もいなくなって",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fc42",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fcc9",
@@ -4088,8 +4830,10 @@
   "box": "drum",
   "jp": "しまいました。人間はいつも",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fc42",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fce4",
@@ -4099,8 +4843,10 @@
   "box": "drum",
   "jp": "新しいものが生まれると、す",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fc42",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fcff",
@@ -4110,8 +4856,10 @@
   "box": "drum",
   "jp": "ぐにそちらに目を奪われてし",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fc42",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fd1a",
@@ -4121,8 +4869,10 @@
   "box": "drum",
   "jp": "まうものなのですね。　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fc42",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fd35",
@@ -4131,9 +4881,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "私のいるこの部屋の扉は固く",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "The door to this room is shut fast. To unlock it, you must gather the four Melody Fragments I made.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fd35",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fd50",
@@ -4143,8 +4895,10 @@
   "box": "drum",
   "jp": "閉じられています。この部屋",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fd35",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fd6b",
@@ -4154,8 +4908,10 @@
   "box": "drum",
   "jp": "の鍵を開けるには私が作った",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fd35",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fd86",
@@ -4165,8 +4921,10 @@
   "box": "drum",
   "jp": "旋律のかけらを４つ集めなけ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fd35",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fda1",
@@ -4176,8 +4934,10 @@
   "box": "drum",
   "jp": "ればなりません。　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fd35",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fdbc",
@@ -4186,9 +4946,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "この辺りは危険よ！イビルマ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "It's dangerous here! There are Evil Mata everywhere! Please be careful!",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fdbc",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fdd7",
@@ -4198,8 +4960,10 @@
   "box": "drum",
   "jp": "ータがいっぱいいるわ！気を",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fdbc",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fdf2",
@@ -4209,8 +4973,10 @@
   "box": "drum",
   "jp": "付けて！　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fdbc",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fe0d",
@@ -4219,9 +4985,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "最後の旋律のかけらのありか",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "The last Melody Fragment...? Try watching the Evil Mata.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fe0d",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fe28",
@@ -4231,8 +4999,10 @@
   "box": "drum",
   "jp": "は・・・イビルマータに注目",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fe0d",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fe43",
@@ -4242,8 +5012,10 @@
   "box": "drum",
   "jp": "してみるといいわ。　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fe0d",
+  "speaker": "Silka"
  },
  {
   "id": "1429_5fe5e",
@@ -4252,9 +5024,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "シルカが作曲家になる前のこ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "I don't know a thing about Silka before she was a composer. No family stories, no dating gossip. She's one big mystery.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fe5e",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_5fe79",
@@ -4264,8 +5038,10 @@
   "box": "drum",
   "jp": "とはあたしも全然知らない。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fe5e",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_5fe94",
@@ -4275,8 +5051,10 @@
   "box": "drum",
   "jp": "家族の話も恋の噂も聞いたこ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fe5e",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_5feaf",
@@ -4286,8 +5064,10 @@
   "box": "drum",
   "jp": "とないし。彼女は本当に謎だ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fe5e",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_5feca",
@@ -4297,8 +5077,10 @@
   "box": "drum",
   "jp": "らけなのよ。　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fe5e",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_5fee5",
@@ -4307,9 +5089,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "いつになったらここから出ら",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "When do I get out of here? I mean, my concert tour starts next week!",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fee5",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_5ff00",
@@ -4319,8 +5103,10 @@
   "box": "drum",
   "jp": "れるの。来週からコンサート",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fee5",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_5ff1b",
@@ -4330,8 +5116,10 @@
   "box": "drum",
   "jp": "ツアーだって始まるっていう",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fee5",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_5ff36",
@@ -4341,8 +5129,10 @@
   "box": "drum",
   "jp": "のに。　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5fee5",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_5ff51",
@@ -4351,9 +5141,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "こわいわ、早くここから助け",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "I'm scared! Get me out of here! I can't find the exit, and there are Evil Mata roaming around.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ff51",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_5ff6c",
@@ -4363,8 +5155,10 @@
   "box": "drum",
   "jp": "て。出口が見つからないの。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ff51",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_5ff87",
@@ -4374,8 +5168,10 @@
   "box": "drum",
   "jp": "イビルマータがうろうろして",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ff51",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_5ffa2",
@@ -4385,8 +5181,10 @@
   "box": "drum",
   "jp": "るわ。　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ff51",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_5ffbd",
@@ -4395,9 +5193,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "シルカはこの都市に来るとき",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Silka said she had a bad feeling about coming here. I never thought it'd actually come true.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ffbd",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_5ffd8",
@@ -4407,8 +5207,10 @@
   "box": "drum",
   "jp": "何か嫌な予感がするって言っ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ffbd",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_5fff3",
@@ -4418,8 +5220,10 @@
   "box": "drum",
   "jp": "てたわ。それが本当になっち",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ffbd",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_6000e",
@@ -4429,8 +5233,10 @@
   "box": "drum",
   "jp": "ゃうなんて。　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_5ffbd",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60029",
@@ -4439,9 +5245,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "あたしは暗い部屋に閉じこめ",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "I'm locked up in a dark room. A huge Evil Mata took Silka away. Hurry! Hurry up and save us!",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60029",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60044",
@@ -4451,8 +5259,10 @@
   "box": "drum",
   "jp": "られているの。シルカは大き",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60029",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_6005f",
@@ -4462,8 +5272,10 @@
   "box": "drum",
   "jp": "なイビルマータに連れて行か",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60029",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_6007a",
@@ -4473,8 +5285,10 @@
   "box": "drum",
   "jp": "れたわ。早く！早く助けて！",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60029",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60095",
@@ -4483,9 +5297,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "突然大きな音がして空間が崩",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "There was this huge noise, and the whole space came crashing down. When I came to... I was locked in this room, all alone.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60095",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_600b0",
@@ -4495,8 +5311,10 @@
   "box": "drum",
   "jp": "れ落ちてきたの。そして気が",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60095",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_600cb",
@@ -4506,8 +5324,10 @@
   "box": "drum",
   "jp": "ついたら・・・ひとりでこの",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60095",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_600e6",
@@ -4517,8 +5337,10 @@
   "box": "drum",
   "jp": "部屋の中に閉じこめられてい",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60095",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60101",
@@ -4528,8 +5350,10 @@
   "box": "drum",
   "jp": "たわ。　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60095",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_6011c",
@@ -4538,9 +5362,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ここから出られるのかしら・",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Will I ever get out...? Will I ever get to sing for everybody again...?",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_6011c",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60137",
@@ -4550,8 +5376,10 @@
   "box": "drum",
   "jp": "・・？またみんなの前で歌え",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_6011c",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60152",
@@ -4561,8 +5389,10 @@
   "box": "drum",
   "jp": "るのかしら・・・？　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_6011c",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_6016d",
@@ -4571,9 +5401,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "シルカ！シルカどこなの！？",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Silka! Silka, where are you!? Come back! Please, don't leave me all alone!",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_6016d",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60188",
@@ -4583,8 +5415,10 @@
   "box": "drum",
   "jp": "帰ってきて！お願い、あたし",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_6016d",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_601a3",
@@ -4594,8 +5428,10 @@
   "box": "drum",
   "jp": "を独りにしないで！　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_6016d",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_601be",
@@ -4604,9 +5440,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ここはどこなの！？真っ暗で",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Where am I!? It's so dark, I can't see a thing...",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_601be",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_601d9",
@@ -4616,8 +5454,10 @@
   "box": "drum",
   "jp": "なにも見えないわ・・・　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_601be",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_601f4",
@@ -4626,9 +5466,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "どこからか機械のような不気",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "There's this creepy sound from somewhere, like a machine... What is that...?",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_601f4",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_6020f",
@@ -4638,8 +5480,10 @@
   "box": "drum",
   "jp": "味な音が聞こえてくるわ・・",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_601f4",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_6022a",
@@ -4649,8 +5493,10 @@
   "box": "drum",
   "jp": "あれは何なの・・・？　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_601f4",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60245",
@@ -4659,9 +5505,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "あたしはこの暗い部屋の中に",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "I'm in this dark room. Hurry up and save me!",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60245",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60260",
@@ -4671,8 +5519,10 @@
   "box": "drum",
   "jp": "います。早くたすけにきて！",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60245",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_6027b",
@@ -4681,9 +5531,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "気を失う前にぼんやりとシル",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Right before I passed out, I sort of heard Silka's voice. What was it she said...?[n]\"This is my last song.\" Something like that, I think. Will that help you save her?",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_6027b",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60296",
@@ -4693,8 +5545,10 @@
   "box": "drum",
   "jp": "カの声が聞こえたの。なんて",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_6027b",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_602b1",
@@ -4704,8 +5558,10 @@
   "box": "drum",
   "jp": "言ってたのかしら・・・？　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_6027b",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_602cc",
@@ -4715,8 +5571,10 @@
   "box": "drum",
   "jp": "「これが私の最後の曲」そん",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_6027b",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_602e7",
@@ -4726,8 +5584,10 @@
   "box": "drum",
   "jp": "な風に言ってたような気がす",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_6027b",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60302",
@@ -4737,8 +5597,10 @@
   "box": "drum",
   "jp": "るわ。彼女を救うヒントにな",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_6027b",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_6031d",
@@ -4748,8 +5610,10 @@
   "box": "drum",
   "jp": "るかしら。　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_6027b",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60338",
@@ -4758,9 +5622,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "聞こえるわ！誰かの足音が・",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "I hear something! Footsteps... And that's no automaton! Somebody's come to save me! I'm in here!",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60338",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60353",
@@ -4770,8 +5636,10 @@
   "box": "drum",
   "jp": "・・これはオートマータじゃ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60338",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_6036e",
@@ -4781,8 +5649,10 @@
   "box": "drum",
   "jp": "ない！誰か助けに来てくれた",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60338",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60389",
@@ -4792,8 +5662,10 @@
   "box": "drum",
   "jp": "のね。あたしはここよ！　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60338",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_603a4",
@@ -4802,9 +5674,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "シルカから聞いたんだけど、",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "You know what Silka told me? The Evil Mata were the old city's security robots!",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_603a4",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_603bf",
@@ -4814,8 +5688,10 @@
   "box": "drum",
   "jp": "イビルマータって旧都市を守",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_603a4",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_603da",
@@ -4825,8 +5701,10 @@
   "box": "drum",
   "jp": "る警備ロボットだったらしい",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_603a4",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_603f5",
@@ -4836,8 +5714,10 @@
   "box": "drum",
   "jp": "わよ。　　　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_603a4",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60410",
@@ -4846,9 +5726,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "あたし、いつからここにいる",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "How long have I been in here...? I'm starting to lose track of time.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60410",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_6042b",
@@ -4858,8 +5740,10 @@
   "box": "drum",
   "jp": "のかな・・・もう時間の感覚",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60410",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60446",
@@ -4869,8 +5753,10 @@
   "box": "drum",
   "jp": "がなくなってきたよ。　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60410",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60461",
@@ -4879,9 +5765,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "誰かがこのメッセージを見て",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Is anybody even seeing this? I can't believe this happened to me... And just when things were taking off, too!",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60461",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_6047c",
@@ -4891,8 +5779,10 @@
   "box": "drum",
   "jp": "るのかな。こんなことになる",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60461",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60497",
@@ -4902,8 +5792,10 @@
   "box": "drum",
   "jp": "なんてあたし・・・、やっと",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60461",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_604b2",
@@ -4913,8 +5805,10 @@
   "box": "drum",
   "jp": "これから本格的に活動してい",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60461",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_604cd",
@@ -4924,8 +5818,10 @@
   "box": "drum",
   "jp": "こうとしてたのに。　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60461",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_604e8",
@@ -4934,9 +5830,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ねえ、これを見てる人、誰で",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Hey, whoever's seeing this, just get me out of here. I'm about to go crazy!",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_604e8",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60503",
@@ -4946,8 +5844,10 @@
   "box": "drum",
   "jp": "もいいからここから出して。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_604e8",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_6051e",
@@ -4957,8 +5857,10 @@
   "box": "drum",
   "jp": "どうにかなっちゃいそうよ！",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_604e8",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60539",
@@ -4967,9 +5869,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "あたしとシルカが出会ったの",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Silka and I met on a hill at sunset. She was playing her flute, and before I knew it I was singing along. We've known each other, what, ten years now...?",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60539",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60554",
@@ -4979,8 +5883,10 @@
   "box": "drum",
   "jp": "は、夕暮れの丘。彼女の演奏",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60539",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_6056f",
@@ -4990,8 +5896,10 @@
   "box": "drum",
   "jp": "してたフルートにあわせて、",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60539",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_6058a",
@@ -5001,8 +5909,10 @@
   "box": "drum",
   "jp": "あたしはいつの間にか歌って",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60539",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_605a5",
@@ -5012,8 +5922,10 @@
   "box": "drum",
   "jp": "いたの。それからだからもう",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60539",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_605c0",
@@ -5023,8 +5935,10 @@
   "box": "drum",
   "jp": "１０年くらいかな、おつきあ",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60539",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_605db",
@@ -5034,8 +5948,10 @@
   "box": "drum",
   "jp": "いは・・・　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60539",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_605f6",
@@ -5044,9 +5960,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "シルカはね、最近１人で沈み",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Silka's been off by herself a lot, looking so down. She's taught me so many things, but I've never done anything for her. I...",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_605f6",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60611",
@@ -5056,8 +5974,10 @@
   "box": "drum",
   "jp": "込むことが多かったわ。彼女",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_605f6",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_6062c",
@@ -5067,8 +5987,10 @@
   "box": "drum",
   "jp": "はあたしに色々なことを教え",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_605f6",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60647",
@@ -5078,8 +6000,10 @@
   "box": "drum",
   "jp": "てくれたけど、あたしは彼女",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_605f6",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60662",
@@ -5089,8 +6013,10 @@
   "box": "drum",
   "jp": "に何もしてあげてない。あた",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_605f6",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_6067d",
@@ -5100,8 +6026,10 @@
   "box": "drum",
   "jp": "しは・・・　　　　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_605f6",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60698",
@@ -5110,9 +6038,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ねえ、シルカって何か不思議",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Hey, don't you think there's something strange about Silka?[n]I mean, it's like...",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60698",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_606b3",
@@ -5122,8 +6052,10 @@
   "box": "drum",
   "jp": "な感じがしない？　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60698",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_606ce",
@@ -5133,8 +6065,10 @@
   "box": "drum",
   "jp": "どこかこう・・・　　　　　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60698",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_606e9",
@@ -5143,9 +6077,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "そういえば、会場にはあの名",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Oh, right, I heard that famous hunter J.B. was at the event. Is he coming for me? Then one hour, tops, and I'll be fine...",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_606e9",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60704",
@@ -5155,8 +6091,10 @@
   "box": "drum",
   "jp": "ハンターＪ．Ｂ．がいたって",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_606e9",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_6071f",
@@ -5166,8 +6104,10 @@
   "box": "drum",
   "jp": "きいたわ。彼が助けてくれる",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_606e9",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_6073a",
@@ -5177,8 +6117,10 @@
   "box": "drum",
   "jp": "のかな。それじゃあ、１時間",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_606e9",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60755",
@@ -5188,8 +6130,10 @@
   "box": "drum",
   "jp": "もあれば、大丈夫か・・・　",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_606e9",
+  "speaker": "Li-Li"
  },
  {
   "id": "1429_60770",
@@ -5198,9 +6142,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ボディ：パルティータ　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Body: Partita",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60770",
+  "speaker": ""
  },
  {
   "id": "1429_6078b",
@@ -5211,7 +6157,9 @@
   "jp": "　　　　　　　　　　　　　",
   "en": "",
   "status": "padding",
-  "notes": ""
+  "notes": "",
+  "msg": "1429_6078b",
+  "speaker": ""
  },
  {
   "id": "1429_607a6",
@@ -5220,9 +6168,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ソルダート×１　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Soldat x1",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_607a6",
+  "speaker": ""
  },
  {
   "id": "1429_607c1",
@@ -5231,9 +6181,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ファウスト×１　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Faust x1",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_607c1",
+  "speaker": ""
  },
  {
   "id": "1429_607dc",
@@ -5242,9 +6194,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ボディ：リブレッティ　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Body: Libretti",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_607dc",
+  "speaker": ""
  },
  {
   "id": "1429_607f7",
@@ -5255,7 +6209,9 @@
   "jp": "　　　　　　　　　　　　　",
   "en": "",
   "status": "padding",
-  "notes": ""
+  "notes": "",
+  "msg": "1429_607f7",
+  "speaker": ""
  },
  {
   "id": "1429_60812",
@@ -5264,9 +6220,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "クライス×１　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Kreis x1",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60812",
+  "speaker": ""
  },
  {
   "id": "1429_6082d",
@@ -5275,9 +6233,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "レムンク×１　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Lemunk x1",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_6082d",
+  "speaker": ""
  },
  {
   "id": "1429_60848",
@@ -5286,9 +6246,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ボディ：カリヨン　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Body: Carillon",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60848",
+  "speaker": ""
  },
  {
   "id": "1429_60863",
@@ -5299,7 +6261,9 @@
   "jp": "　　　　　　　　　　　　　",
   "en": "",
   "status": "padding",
-  "notes": ""
+  "notes": "",
+  "msg": "1429_60863",
+  "speaker": ""
  },
  {
   "id": "1429_6087e",
@@ -5308,9 +6272,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "アドラー×１　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Adler x1",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_6087e",
+  "speaker": ""
  },
  {
   "id": "1429_60899",
@@ -5319,9 +6285,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "リッター×１　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Ritter x1",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60899",
+  "speaker": ""
  },
  {
   "id": "1429_608b4",
@@ -5330,9 +6298,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ボディ：カデンツァ　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Body: Cadenza",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_608b4",
+  "speaker": ""
  },
  {
   "id": "1429_608cf",
@@ -5343,7 +6313,9 @@
   "jp": "　　　　　　　　　　　　　",
   "en": "",
   "status": "padding",
-  "notes": ""
+  "notes": "",
+  "msg": "1429_608cf",
+  "speaker": ""
  },
  {
   "id": "1429_608ea",
@@ -5352,9 +6324,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "オルナート×２　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Ornat x2",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_608ea",
+  "speaker": ""
  },
  {
   "id": "1429_60905",
@@ -5363,9 +6337,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "メッサー×２　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Messer x2",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60905",
+  "speaker": ""
  },
  {
   "id": "1429_60920",
@@ -5374,9 +6350,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ボディ：ハーモニウム　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Body: Harmonium",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60920",
+  "speaker": ""
  },
  {
   "id": "1429_6093b",
@@ -5387,7 +6365,9 @@
   "jp": "　　　　　　　　　　　　　",
   "en": "",
   "status": "padding",
-  "notes": ""
+  "notes": "",
+  "msg": "1429_6093b",
+  "speaker": ""
  },
  {
   "id": "1429_60956",
@@ -5396,9 +6376,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "シュトス×２　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Stoss x2",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60956",
+  "speaker": ""
  },
  {
   "id": "1429_60971",
@@ -5407,9 +6389,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "テスラ×１　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Tesla x1",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60971",
+  "speaker": ""
  },
  {
   "id": "1429_6098c",
@@ -5418,9 +6402,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ボディ：クイントン　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Body: Quinton",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_6098c",
+  "speaker": ""
  },
  {
   "id": "1429_609a7",
@@ -5431,7 +6417,9 @@
   "jp": "　　　　　　　　　　　　　",
   "en": "",
   "status": "padding",
-  "notes": ""
+  "notes": "",
+  "msg": "1429_609a7",
+  "speaker": ""
  },
  {
   "id": "1429_609c2",
@@ -5440,9 +6428,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ガイエ×２　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Geier x2",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_609c2",
+  "speaker": ""
  },
  {
   "id": "1429_609dd",
@@ -5451,9 +6441,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "グラーフ×２　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Graf x2",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_609dd",
+  "speaker": ""
  },
  {
   "id": "1429_609f8",
@@ -5462,9 +6454,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ボディ：ヘッケルフォーン　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Body: Heckelphone",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_609f8",
+  "speaker": ""
  },
  {
   "id": "1429_60a13",
@@ -5475,7 +6469,9 @@
   "jp": "　　　　　　　　　　　　　",
   "en": "",
   "status": "padding",
-  "notes": ""
+  "notes": "",
+  "msg": "1429_60a13",
+  "speaker": ""
  },
  {
   "id": "1429_60a2e",
@@ -5484,9 +6480,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "トルナード×３　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Tornado x3",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60a2e",
+  "speaker": ""
  },
  {
   "id": "1429_60a49",
@@ -5495,9 +6493,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ガーベル×２　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Gabel x2",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60a49",
+  "speaker": ""
  },
  {
   "id": "1429_60a64",
@@ -5506,9 +6506,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ボディ：クラヴィコード　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Body: Clavichord",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60a64",
+  "speaker": ""
  },
  {
   "id": "1429_60a7f",
@@ -5519,7 +6521,9 @@
   "jp": "　　　　　　　　　　　　　",
   "en": "",
   "status": "padding",
-  "notes": ""
+  "notes": "",
+  "msg": "1429_60a7f",
+  "speaker": ""
  },
  {
   "id": "1429_60a9a",
@@ -5528,9 +6532,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ヘルツァス×１　ドルン×２",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Herzas x1  Dorn x2",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60a9a",
+  "speaker": ""
  },
  {
   "id": "1429_60ab5",
@@ -5539,9 +6545,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "テスラ×１　　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Tesla x1",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60ab5",
+  "speaker": ""
  },
  {
   "id": "1429_60ad0",
@@ -5550,9 +6558,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ボディ：サクルソン　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Body: Saxhorn",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60ad0",
+  "speaker": ""
  },
  {
   "id": "1429_60aeb",
@@ -5563,7 +6573,9 @@
   "jp": "　　　　　　　　　　　　　",
   "en": "",
   "status": "padding",
-  "notes": ""
+  "notes": "",
+  "msg": "1429_60aeb",
+  "speaker": ""
  },
  {
   "id": "1429_60b06",
@@ -5572,9 +6584,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "メーヴェ×４　　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Moewe x4",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60b06",
+  "speaker": ""
  },
  {
   "id": "1429_60b21",
@@ -5583,9 +6597,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "ヘルツォーク×２　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Herzog x2",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60b21",
+  "speaker": ""
  },
  {
   "id": "1429_60b3c",
@@ -5594,9 +6610,11 @@
   "ptr": [],
   "box": "drum",
   "jp": "旋律のかけら。　　　　　　",
-  "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "en": "Melody Fragment.[n]Gear Drive can't play it.",
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60b3c",
+  "speaker": ""
  },
  {
   "id": "1429_60b57",
@@ -5606,7 +6624,9 @@
   "box": "drum",
   "jp": "ギアドライブでは再生不可。",
   "en": "",
-  "status": "untranslated",
-  "notes": ""
+  "status": "done",
+  "notes": "",
+  "msg": "1429_60b3c",
+  "speaker": ""
  }
 ]

@@ -13,6 +13,8 @@ ROOT = Path(__file__).resolve().parents[1]
 PY = [sys.executable, "-X", "utf8"]
 JOBS = {
     "tests": PY + ["-m", "pytest", "-q", "tests"],
+    "text": PY + ["tools/batches.py", "lint"],
+    "graphics": PY + ["tools/gfx.py", "--check"],
 }
 
 

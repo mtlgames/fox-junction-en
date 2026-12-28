@@ -6,8 +6,8 @@
   "ptr": [],
   "box": "menu_format",
   "jp": "%s．%s　を消します　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Delete  %s．%s?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "ptr": [],
   "box": "menu_format",
   "jp": "%s　を　　　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "Copy  %s",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "ptr": [],
   "box": "menu_format",
   "jp": "%s　に写します　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "into  %s?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "ptr": [],
   "box": "menu_format",
   "jp": "すか？　%s%s　%s%s　",
-  "en": "",
-  "status": "untranslated",
+  "en": "        %s%s  %s%s",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "ptr": [],
   "box": "menu_format",
   "jp": "－－：－－｜・・・・｜－－－－－",
-  "en": "",
-  "status": "untranslated",
+  "en": "－－：－－｜－－－－｜－－－－－",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "ptr": [],
   "box": "menu_format",
   "jp": "ます（必要ブロック１　空き%s%s）",
-  "en": "",
-  "status": "untranslated",
+  "en": "(Needs 1 block, %s%s free)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "ptr": [],
   "box": "ranking_format",
   "jp": "総クリア回数%s%s%s",
-  "en": "",
-  "status": "untranslated",
+  "en": "Total clears%s%s%s",
+  "status": "done",
   "notes": ""
  },
  {

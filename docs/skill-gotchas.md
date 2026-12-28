@@ -14,3 +14,8 @@ One line each: the skill reference file it belongs in, then the fact.
 - platform-ps1.md: a dumpsxiso STR file that is not a multiple of 2336 may be a dummy of zeros (here `ENDING.STR`); `tools/str_frames.py` reads sectors from the raw .bin instead, and one file can hold several movies of different sizes (parse the 0x0160 sector headers).
 - graphics.md: a `10 00 00 00` TIM header does not mean raw pixels; if a TIM sweep finds almost nothing, log the upload routine's source pointer (`tools/debug/ctimlog.lua`) before assuming a custom archive.
 - pipeline.md §Extract: a NUL scan joined 16 blank cells to a separately addressed prompt and took colour bytes as an ASCII prefix on another message. Verify both ends against pointer words and MIPS references.
+- translation.md §Voiced FMV: whisper merges several spoken lines into one long segment and drops quiet ones; transcribing short clips again gave usable timings. faster-whisper needed `av<17`.
+- graphics.md: in a column-chained compressed TIM the cheapest code per cell is an exact shortest-path problem per column, so an optimal encoder is short and never came out larger than the original.
+- translation.md: `batches.py` merge must not touch the status of blank rows inside a message, and lint must not take a message for padding because its first row is blank (one line went untranslated that way; the story reviewer found it).
+- translation.md: story reviewers keep reporting fixed-width printf rows as run-on text. Name those ids in the story brief.
+- SKILL.md §Ground rules: the Edit tool also drops the tab that ends an edit string, so a TSV row loses its empty last column.
