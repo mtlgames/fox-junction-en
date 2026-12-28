@@ -1,5 +1,5 @@
-"""check_translation.py: phase 6 gate. Exit 0 only when every line is translated and passes the text checks, every
-chapter's current text passed the story review, and every graphics row draws in English and fits its place on the disc.
+"""check_translation.py: phase 6 gate. Exit 0 only when every line is translated and passes the text checks, a batch
+review saw its current English with no Critical or Important finding left open (tools/review.py check), every chapter's current text passed the story review, and every graphics row draws in English and fits its place on the disc.
 
     python -X utf8 tools/check_translation.py
 
@@ -14,6 +14,7 @@ PY = [sys.executable, "-X", "utf8"]
 GATE, MANIFEST = PY + ["tools/skill.py", "qa_gate.py"], "work/qa/story/manifest.tsv"
 STEPS = [  # each list runs in order, the lists side by side
     [PY + ["tools/batches.py", "lint"]],
+    [PY + ["tools/review.py", "check"]],
     [PY + ["tools/gfx.py", "--check"]],
     [PY + ["tools/batches.py", "chapters"],
      GATE + ["init", MANIFEST, "work/qa/story/chapters", "--glob", "*.txt"],

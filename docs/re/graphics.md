@@ -24,7 +24,10 @@ All eight pictures and 45 cards were looked at zoomed in, offline. Not yet seen 
   whole between start and end; between cards the picture changes in vertical strips, which phase 7 must rebuild.
 - Movie subtitles: `script/fmv.tsv`, seconds from the start of each movie, two lines of 40 at most. The Japanese was
   transcribed by `tools/fmv_transcribe.py` and corrected against the plot; the speakers were checked on the frame at
-  the middle of every line (15 frames a second). m1_30 to m1_36 could be either official; the English fits both.
+  the middle of every line (15 frames a second). Four lines by one of the two officials are marked `Announcer?`: the
+  picture shows J.B. (m1_30) or both men with J.B. and then the staff man (m1_33, m1_35, m1_36). Pitch and timbre
+  against their sure lines lean to the announcer for m1_33 and m1_35 and settle nothing for m1_30 and m1_36. The
+  English fits both. `batches.py check` fails a cue under 1 second or over 15.5 letters a second.
 - The karaoke scene shows only the music box: no lyrics on screen.
 
 ## Survey (phase 1)

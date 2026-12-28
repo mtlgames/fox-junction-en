@@ -24,16 +24,16 @@ cr08_2	493	542	credit-name	24	三井 明雄	Akio Mitsui
 cr09_1	548	597	credit-role	30	プロデューサー	Producer
 cr09_2	548	597	credit-name	24	三井 博士	Hiroshi Mitsui
 cr10_1	603	652	credit-role	30	オリジナルプラン	Original Concept
-cr10_2	603	652	credit-name	24	須藤 森	Shin Sudo
+cr10_2	603	652	credit-name	24	須藤 森	Mori Sudo
 cr11_1	658	707	credit-role	30	システムプラン	System Planning
 cr11_2	658	707	credit-name	24	杉原 大策	Daisaku Sugihara
-cr11_3	658	707	credit-name	24	杉山 剛	Tsuyoshi Sugiyama
+cr11_3	658	707	credit-name	24	杉山 剛	Go Sugiyama
 cr11_4	658	707	credit-name	24	後藤 志乃武	Shinobu Goto
 cr12_1	713	762	credit-role	30	メインプログラム	Main Programming
-cr12_2	713	762	credit-name	24	北澤 達也	Tatsuya Kitazawa
+cr12_2	713	762	credit-name	24	北澤 達也	Tatsuya Kitasawa
 cr13_1	768	817	credit-role	30	プログラム	Programming
-cr13_2	768	817	credit-name	24	諸永 力	Tsutomu Moronaga
-cr13_3	768	817	credit-name	24	大野 竜	Ryu Ono
+cr13_2	768	817	credit-name	24	諸永 力	Chikara Moronaga
+cr13_3	768	817	credit-name	24	大野 竜	Ryo Ono
 cr13_4	768	817	credit-name	24	白土 学	Manabu Shirato
 cr14_1	823	872	credit-role	30	グラフィックディレクター	Graphics Director
 cr14_2	823	872	credit-name	24	しみず けい	Kei Shimizu
@@ -51,7 +51,7 @@ cr18_1	1102	1151	credit-role	30	メカニックデザイン	Mechanical Design
 cr18_2	1102	1151	credit-name	24	岡地 伸晃	Nobuaki Okachi
 cr18_3	1102	1151	credit-name	24	高倉 武史	Takeshi Takakura
 cr18_4	1102	1151	credit-role	30	美術デザイン	Art Design
-cr18_5	1102	1151	credit-name	24	佐藤 明機	Akinori Sato
+cr18_5	1102	1151	credit-name	24	佐藤 明機	Akitoki Sato
 cr19_1	1157	1206	credit-role	30	シナリオ	Scenario
 cr19_2	1157	1206	credit-org	30	ケンローズオフィス	Kenrose Office
 cr19_3	1157	1206	credit-name	24	畔柳 賢朗	Kenro Kuroyanagi
@@ -78,7 +78,7 @@ cr23_5	1429	1481	credit-org	30	ダーツ	Darts
 cr23_6	1429	1481	credit-name	24	柿沼 秀樹	Hideki Kakinuma
 cr24_1	1487	1536	credit-role	30	作画	Animation
 cr24_2	1487	1536	credit-name	24	沙倉 拓実	Takumi Sakura
-cr24_3	1487	1536	credit-name	24	桂 樹	Itsuki Katsura
+cr24_3	1487	1536	credit-name	24	桂 樹	Keiju
 cr24_4	1487	1536	credit-org	30	ゴリラ	Gorilla
 cr24_5	1487	1536	credit-name	24	大宅 光子	Mitsuko Oya
 cr24_6	1487	1536	credit-name	24	神戸 環	Tamaki Kanbe
@@ -114,7 +114,7 @@ cr30_5	1872	1921	credit-name	24	高橋 章	Akira Takahashi
 cr31_1	1927	1977	credit-role	30	テーマソング	Theme Song
 cr31_2	1927	1977	credit-name	24	「ゼンマイ仕掛けのRuby Angel」	"Clockwork Ruby Angel"
 cr31_3	1927	1977	credit-role	30	作詞	Lyrics
-cr31_4	1927	1977	credit-name	24	須藤 森	Shin Sudo
+cr31_4	1927	1977	credit-name	24	須藤 森	Mori Sudo
 cr31_5	1927	1977	credit-role	30	作曲[n]編曲	Music & Arrangement
 cr31_6	1927	1977	credit-name	24	松岡 基樹	Motoki Matsuoka
 cr31_7	1927	1977	credit-note	34	（ヴァーゴミュージック）	(Virgo Music)
@@ -150,12 +150,12 @@ cr38_1	2445	2487	credit-role	30	協力	Special Thanks
 cr38_2	2445	2487	credit-org	30	FMサウンズ	FM Sounds
 cr38_3	2445	2487	credit-name	24	内田 義夫	Yoshio Uchida
 cr38_4	2445	2487	credit-org	30	81プロデュース	81 Produce
-cr38_5	2445	2487	credit-name	24	南沢 道義	Michiyoshi Minamizawa
+cr38_5	2445	2487	credit-name	24	南沢 道義	Michiyoshi Minamisawa
 cr38_6	2445	2487	credit-name	24	中野 徹	Toru Nakano
 cr38_7	2445	2487	credit-name	24	森 正一	Shoichi Mori
 cr39_1	2493	2534	credit-role	30	協力	Special Thanks
 cr39_2	2493	2534	credit-org	30	俳協	Haikyo
-cr39_3	2493	2534	credit-name	24	垂木 勉	Tsutomu Taruki
+cr39_3	2493	2534	credit-name	24	垂木 勉	Tsutomu Tareki
 cr39_4	2493	2534	credit-name	24	佐藤 康則	Yasunori Sato
 cr39_5	2493	2534	credit-org	30	ヴァーゴミュージック	Virgo Music
 cr39_6	2493	2534	credit-name	24	高橋 淳	Jun Takahashi
@@ -175,6 +175,6 @@ cr42_2	2683	2724	credit-name	24	安田 哲彦	Tetsuhiko Yasuda
 cr42_3	2683	2724	credit-name	24	荒井 智康	Tomoyasu Arai
 cr42_4	2683	2724	credit-name	24	吉田 康一郎	Koichiro Yoshida
 cr43_1	2780	2814	credit-role	30	ディレクター	Director
-cr43_2	2780	2814	credit-name	24	須藤 森	Shin Sudo
+cr43_2	2780	2814	credit-name	24	須藤 森	Mori Sudo
 cr44_1	2917	3011	credit-role	30	制作	Produced by
 cr44_2	2917	3011	credit-name	24	株式会社トリップス	Trips Inc.

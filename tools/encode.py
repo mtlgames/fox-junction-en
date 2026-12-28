@@ -10,7 +10,8 @@ import messages
 import widths
 
 ANSWERS = re.compile(r"(?:\[n\])?　+はい　+いいえ$")
-CONTROL = re.compile(r"(%s|\[n\]|＄[１２]?|＠)")
+CURSOR = re.compile(r"＄[１２]?|＠")  # cursor spots and numbered variables: filled in by position, so the order is fixed
+CONTROL = re.compile(rf"(%s|\[n\]|{CURSOR.pattern})")
 SYMBOLS = set("：｜．－～／＜＞▼⇒×・" + "０１２３４５６７８９" + "ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ")
 # columns, rows per box (docs/boxes.tsv has the measured widths). Boxes not listed: one row of the group's line_max.
 WRAPPED = {"description": (26, 2), "option_help": (26, 2), "destination": (26, 2), "bearings": (26, 2),
@@ -45,11 +46,20 @@ def pool(row):
     return next((p[2:] for p in messages.POOLS.values() if row["box"] == p[1]), None)
 
 
+def message(row, en):
+    """The screen rows a message takes from its pool; row["rows"] is the Japanese count. A prompt the game finishes
+    itself keeps all of its rows, blank ones included."""
+    lines = messages.wrap(en, pool(row)[0])
+    if row["id"] in OVERDRAWN:
+        lines += [""] * (row["rows"] - len(lines))
+    return lines
+
+
 def fields(row, en):
     """[bytes] for the row's field; one item per screen row for a message. Never pads to the slot: the build does."""
     formatted = "%s" in row["jp"]
     if pool(row):
-        return [cells(line) for line in messages.wrap(en, pool(row)[0])]
+        return [cells(line) for line in message(row, en)]
     tail = ANSWERS.search(row["jp"])
     group = widths.group(row)
     if tail:
@@ -76,16 +86,19 @@ def problems(row, en):
     bad = [c for c in dict.fromkeys(re.sub(r"\[\w+\]|＄[１２]?|＠", "", en)) if not (" " <= c <= "~" or c in SYMBOLS)]
     if bad:
         return [f"unencodable characters {bad}"]
+    want, have = CURSOR.findall(row["jp"]), CURSOR.findall(en)
+    if want != have:
+        return [f"game controls differ: JP {want} EN {have}"]
     try:
         data = fields(row, en)
     except ValueError as e:
         return [str(e)]
     if box := pool(row):
         cols, _ = box
-        long = [line for line in messages.wrap(en, cols) if messages.columns(line) > cols]
-        out = [f"word over {cols} columns: {line!r}" for line in long]
-        if len(data) > OVERDRAWN.get(row["id"], 99):
-            out.append(f"takes {len(data)} rows, the game draws over row {OVERDRAWN[row['id']] + 1}")
+        text = messages.wrap(en, cols)
+        out = [f"word over {cols} columns: {line!r}" for line in text if messages.columns(line) > cols]
+        if len(text) > OVERDRAWN.get(row["id"], 99):
+            out.append(f"takes {len(text)} rows, the game draws over row {OVERDRAWN[row['id']] + 1}")
         if len(data) > row["rows"] + 1:
             out.append(f"takes {len(data)} rows, the Japanese has {row['rows']} (one more is the limit)")
         return out

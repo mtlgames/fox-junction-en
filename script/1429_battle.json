@@ -80,7 +80,7 @@
   ],
   "box": "battle",
   "jp": "を入手！",
-  "en": " found!",
+  "en": " gained!",
   "status": "done",
   "notes": ""
  },
@@ -1466,7 +1466,7 @@
   ],
   "box": "battle",
   "jp": "時限装置をふんでしまった！",
-  "en": "You set off a time bomb!",
+  "en": "You triggered a timer!",
   "status": "done",
   "notes": ""
  },
@@ -1631,7 +1631,7 @@
   "ptr": [],
   "box": "destination",
   "jp": "次の目的地まで＄１－＄２　から＄１エリア　　　　　　",
-  "en": "Next goal from ＄１－＄２＄１ areas away",
+  "en": "Next goal from ＄１－＄２Distance in areas: ＄１",
   "status": "done",
   "notes": ""
  },

@@ -10,9 +10,12 @@ Return the report as your final message.
 - `[n]` is a line break; `%s`, `＄１`, `＠`, `[yesno]` are filled in by the game, at fixed widths. In `1429_0078c`,
   `1429_62794` and `1429_627cc` the row ends right after the filled-in name or numbers, so the next word starts a new
   row: that is correct, don't report it.
+- A speaker ending in `?` (movie 1, the officials) could not be settled from the voice or the picture: the line must fit
+  either one.
 - An entry with symbols, digits, Latin letters or a format only, and no English under it, is drawn as it is.
 - Menus, item names and system messages sit in small fixed fields. Drum messages share a fixed number of rows, so a
-  suggested wording must not be longer than the present one by more than a few letters. Subtitles: two lines of 40.
+  suggested wording must not be longer than the present one by more than a few letters. Subtitles: two lines of 40, 15 letters a
+  second, so some are condensed; suggest nothing longer.
 - The drums are found in an order the player chooses, and Tiz's talk lines are picked by progress: neither is one
   continuous scene.
 

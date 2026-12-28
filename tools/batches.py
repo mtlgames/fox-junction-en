@@ -33,7 +33,6 @@ from collections import Counter
 from pathlib import Path
 
 import encode
-import messages
 import widths
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -58,6 +57,7 @@ LISTS = set()  # box groups whose line breaks separate records (place lists, "NA
 # script/*.csv and *.tsv: this game's header name for each field; a file without the id and jp columns
 # (a name map, a lookup table) is not script and is skipped.
 COLUMNS = {"id": "id", "jp": "jp", "en": "en", "max": "max", "speaker": "speaker", "box": "box", "dup": "dup"}
+SUBTITLE_MIN, SUBTITLE_SPEED = 1.0, 15.5  # seconds on screen, letters a second (the skill's target is about 15)
 ENTRIES = "entries"  # script/*.json: a list of entries, or an object holding it under this key ("strings"); an object
 # without the key (a width table) is skipped
 
@@ -185,7 +185,13 @@ def width_problems(entry, en):
     """Over the box's real limit; add lines per page here when boxes have a page limit."""
     if entry.get("box") == "subtitle":
         wide = [line for line in lines(en) if len(line) > 40]
-        return ["over 2 subtitle lines of 40"] if wide or len(lines(en)) > 2 else []
+        out = ["over 2 subtitle lines of 40"] if wide or len(lines(en)) > 2 else []
+        shown = round(float(entry["_row"]["end"]) - float(entry["_row"]["start"]), 2)
+        if shown < SUBTITLE_MIN:
+            out.append(f"on screen {shown} s, the minimum is {SUBTITLE_MIN}")
+        if (speed := len("".join(lines(en))) / shown) > SUBTITLE_SPEED:
+            out.append(f"{speed:.1f} letters a second, the limit is {SUBTITLE_SPEED}")
+        return out
     if "_rows" not in entry:  # text drawn into pictures and movies: tools/gfx.py measures the pixels
         out = [f"over {entry['max']} letters a line: {line!r}" for line in lines(en) if len(line) > entry["max"]]
         if entry["box"] == "intro" and len(lines(en)) != len(lines(entry["jp"])):
@@ -469,8 +475,10 @@ def pool_problems(entries):
     for e in entries.values():
         if box := encode.pool(e):
             have, need = rows.get(e["box"], (0, 0))
-            rows[e["box"]] = (have + len(e["_rows"]), need + len(messages.wrap(e["en"], box[0])))
-    return [f"{box}: the messages need {need} rows, the pool has {have}" for box, (have, need) in rows.items()
+            taken = encode.message({**e, "rows": len(e["_rows"])}, e["en"])  # as the build lays them out
+            rows[e["box"]] = (have + len(e["_rows"]), need + len(taken))
+    print(", ".join(f"{box}: {need} of {have} rows" for box, (have, need) in rows.items()))
+    return[f"{box}: the messages need {need} rows, the pool has {have}" for box, (have, need) in rows.items()
             if need > have]
 
 

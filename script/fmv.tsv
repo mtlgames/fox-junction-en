@@ -1,14 +1,14 @@
 id	movie	start	end	speaker	box	jp	en
 m1_01	M1	18.78	21.20	Tiz	subtitle	シルカの曲を聴いているの？	Are you listening to Silka's music?
-m1_02	M1	21.36	23.40	Tiz	subtitle	本当にシルカが好きなんだ。	You really do love Silka, don't you?
+m1_02	M1	21.36	23.55	Tiz	subtitle	本当にシルカが好きなんだ。	You really love Silka, don't you?
 m1_03	M1	23.60	26.70	Tiz	subtitle	ねえ、明日はお祭りだよ。ワクワクするな。	Hey, tomorrow's the festival![n]I'm so excited!
-m1_04	M1	26.90	28.80	Tiz	subtitle	シルカもゲスト出演するんだよ。	Silka's going to be a guest, too!
-m1_05	M1	28.90	31.90	Cage	subtitle	俺は記念式典を見に行くなんて一言も言ってない。	I never said a word about going[n]to any ceremony.
-m1_06	M1	32.10	33.80	Cage	subtitle	ティズが勝手にはしゃいでるんじゃないか。	You're the one getting[n]all worked up, Tiz.
+m1_04	M1	26.75	28.85	Tiz	subtitle	シルカもゲスト出演するんだよ。	Silka's one of the guests, too!
+m1_05	M1	28.90	32.02	Cage	subtitle	俺は記念式典を見に行くなんて一言も言ってない。	I never said a word about going[n]to any ceremony.
+m1_06	M1	32.10	33.88	Cage	subtitle	ティズが勝手にはしゃいでるんじゃないか。	You're all worked up, Tiz!
 m1_07	M1	33.92	35.35	Tiz	subtitle	またそんなこと言ってる。	There you go again.
-m1_08	M1	35.50	39.05	Tiz	subtitle	明日の式典は有名なハンターたちに会えるチャンスなんだよ。	Tomorrow's our chance to meet[n]all those famous hunters!
+m1_08	M1	35.50	39.15	Tiz	subtitle	明日の式典は有名なハンターたちに会えるチャンスなんだよ。	Tomorrow's our chance to meet[n]all those famous hunters!
 m1_09	M1	39.20	44.50	Tiz	subtitle	あのＪ．Ｂ．ランドシーカーも街に来てるって噂だし。	They say even J.B. Landseeker[n]is in town!
-m1_10	M1	44.64	48.60	Tiz	subtitle	あの伝説のハンターが、５年ぶりに姿を現したのよ。	The legendary hunter, back in public[n]for the first time in five years!
+m1_10	M1	44.64	48.75	Tiz	subtitle	あの伝説のハンターが、５年ぶりに姿を現したのよ。	The legendary hunter, back[n]for the first time in five years!
 m1_11	M1	50.50	53.00	Cage	subtitle	何？　Ｊ．Ｂ．だって？	What? Did you say J.B.?
 m1_12	M1	66.42	71.70	Announcer	subtitle	それでは、解放の地に第一歩を記すゲストのお二人をお迎えいたしましょう。	And now, please welcome our two guests,[n]the first to enter the freed city!
 m1_13	M1	71.98	78.40	Announcer	subtitle	この街の名誉市民であり、大ヒット連発の作曲家でもあるシルカ・ミスティーナさん。	Our honorary citizen, composer of[n]hit after hit, Silka Mystina-san!
@@ -19,31 +19,31 @@ m1_17	M1	93.26	95.40	Tiz	subtitle	ねえ、ケイジ見て。シルカだ。	Loo
 m1_18	M1	95.62	98.60	Tiz	subtitle	それにリィリィも。素敵。	And Li-Li, too! They're wonderful!
 m1_19	M1	100.20	102.70	Tiz	subtitle	ケイジ、私たちも後で行こうよ。	Cage, let's go in later, too!
 m1_20	M1	102.86	106.00	Tiz	subtitle	もしかしたら、あの二人に会えるかもしれないよ。	Maybe we'll get to meet them!
-m1_21	M1	109.84	113.20	Event Staff	subtitle	緊急事態です。解放されたはずの街が暴走しました。	It's an emergency! The city we thought[n]was freed has run wild!
+m1_21	M1	109.75	113.42	Event Staff	subtitle	緊急事態です。解放されたはずの街が暴走しました。	Emergency! The city we thought[n]was freed has run wild!
 m1_22	M1	113.50	114.65	Announcer	subtitle	何だって？	What!?
 m1_23	M1	114.80	118.50	Event Staff	subtitle	シルカさんとリィリィさんがフィールドの中に取り残されてしまったんです。	Silka-san and Li-Li-san are trapped[n]inside the field!
 m1_24	M1	118.64	120.25	Announcer	subtitle	ハンターたちはどうした？	What about the hunters?
 m1_25	M1	120.36	124.00	Event Staff	subtitle	それが、近くにいた数人のハンターが入っていこうとしたんですが、	Some hunters nearby tried to go in,
-m1_26	M1	124.05	127.80	Event Staff	subtitle	原因不明の爆発が起こって、どうにも手がつけられないんです。	but something blew up! We don't know[n]why, and there's nothing we can do!
+m1_26	M1	124.05	127.95	Event Staff	subtitle	原因不明の爆発が起こって、どうにも手がつけられないんです。	but an unexplained blast went off![n]There's nothing we can do!
 m1_27	M1	128.00	129.45	Announcer	subtitle	なんてことだ。	This is terrible...
 m1_28	M1	129.50	133.70	Announcer	subtitle	お二人の身に何かあったら、一体どうすればいいんだ。	If anything happens to them,[n]what are we to do!?
 m1_29	M1	133.96	135.10	J.B.	subtitle	私が行こう。	I'll go.
-m1_30	M1	135.20	137.70	Announcer	subtitle	あなたはＪ．Ｂ．ランドシーカー！	You're... J.B. Landseeker!
+m1_30	M1	135.20	137.70	Announcer?	subtitle	あなたはＪ．Ｂ．ランドシーカー！	You're... J.B. Landseeker!
 m1_31	M1	137.92	142.60	J.B.	subtitle	おそらく爆発は、ハンターたちの持っているギアドライブが原因だ。	Most likely the hunters' own Gear Drives[n]set off that explosion.
 m1_32	M1	142.84	147.85	J.B.	subtitle	暴走空間では、私のような旧型のギアドライブしか使えないことがよくあるんだよ。	When a space runs wild, often only[n]an old-model Gear Drive like mine works.
-m1_33	M1	147.98	150.50	Announcer	subtitle	しかし、いくらあなたでも一人では……	But even you can't go in there alone...
+m1_33	M1	147.90	150.50	Announcer?	subtitle	しかし、いくらあなたでも一人では……	But even you can't go in there alone...
 m1_34	M1	150.54	153.35	J.B.	subtitle	仕方なかろう。他に道はないんだから。	I must. There's no other way.
-m1_35	M1	153.48	155.40	Announcer	subtitle	わかりました。お願いします。	Very well. We're counting on you.
-m1_36	M1	155.54	157.60	Announcer	subtitle	あの二人を救い出してください。	Please, bring those two back safely.
+m1_35	M1	153.42	155.48	Announcer?	subtitle	わかりました。お願いします。	Very well. It's in your hands.
+m1_36	M1	155.54	157.82	Announcer?	subtitle	あの二人を救い出してください。	Please, bring them both back safe.
 m1_37	M1	157.90	159.70	Cage	subtitle	俺も行くよ。	I'm going, too.
 m1_38	M1	160.00	161.15	J.B.	subtitle	君は？	And you are?
-m1_39	M1	161.28	162.25	Cage	subtitle	ケイジ。	Cage.
+m1_39	M1	161.28	162.34	Cage	subtitle	ケイジ。	Cage.
 m1_40	M1	162.40	165.70	J.B.	subtitle	ケイジ？　ひょっとして君は……	Cage? Then you must be...
 m1_41	M1	165.86	169.60	Cage	subtitle	俺も同じ旧型のギアドライブを持ってる。	I've got the same old-model Gear Drive.
 m1_42	M1	170.34	172.60	J.B.	subtitle	よし、二人で行こう。	All right. We'll go together.
 m2_01	M2	10.22	12.45	Cage	subtitle	リィリィ、大丈夫か？	Li-Li, are you all right?
 m2_02	M2	12.60	14.80	Li-Li	subtitle	私は大丈夫。でもシルカが……	I'm fine. But Silka...
-m2_03	M2	14.86	15.85	Cage	subtitle	シルカはどこに？	Where's Silka?
+m2_03	M2	14.84	15.87	Cage	subtitle	シルカはどこに？	Where's Silka?
 m2_04	M2	15.90	18.20	Li-Li	subtitle	わ、わからない。	I... I don't know.
 m2_05	M2	19.80	22.60	Cage	subtitle	ここは危ない。脱出しよう。	It's not safe here. Let's get out.
 m2_06	M2	33.42	35.20	Tiz	subtitle	ケイジー！	Cage!
@@ -54,35 +54,35 @@ m2_10	M2	49.12	51.70	J.B.	subtitle	Ｊ．Ｂ．はここだよ。	J.B. is right 
 m2_11	M2	51.98	53.80	Cage	subtitle	Ｊ．Ｂ．！	J.B.!
 m2_12	M2	54.22	56.65	J.B.	subtitle	シルカはあの空間にはいなかった。	Silka wasn't in that space.
 m2_13	M2	56.78	60.40	Cage	subtitle	あの空間には？　まだ別の空間が？	In that space? You mean there's another?
-m2_14	M2	60.54	62.42	J.B.	subtitle	空間はまだ広がっている。	The space is still spreading.
+m2_14	M2	60.50	62.47	J.B.	subtitle	空間はまだ広がっている。	The space is still spreading.
 m2_15	M2	62.50	65.80	J.B.	subtitle	さあ行こう、シルカを探しに。	Come, let's go and find Silka.
 m3_01	TIM	12.10	14.80	Silka	subtitle	ケイジ君、ね？	You are Cage-kun, aren't you?
 m3_02	TIM	15.04	17.40	Cage	subtitle	あなたは？	Who are you?
 m3_03	TIM	17.64	22.20	Silka	subtitle	あなたが見つけてくれるのを、ずっと待っていました。	I have been waiting all this time[n]for you to find me.
-m3_04	TIM	22.52	23.90	Cage	subtitle	今、助けるから。	I'll get you out of here.
+m3_04	TIM	22.45	23.97	Cage	subtitle	今、助けるから。	I'll get you out now.
 m3_05	TIM	24.02	26.95	Silka	subtitle	ダメ。私に近づいてはいけません。	No. You must not come near me.
 m3_06	TIM	27.10	30.40	Cage	subtitle	ここは危ない。早く逃げよう。	It's not safe here! We have to run!
 m3_07	TIM	31.54	33.60	Silka	subtitle	ダメなの。来ないで。	I cannot. Please, stay back.
-m3_08	TIM	33.84	35.75	Silka	subtitle	私はここから出られないのです。	I can never leave this place.
-m3_09	TIM	35.84	37.90	Cage	subtitle	何を言ってるんだ！　急がないと！	What are you talking about!?[n]We have to hurry!
+m3_08	TIM	33.76	35.80	Silka	subtitle	私はここから出られないのです。	I can never leave this place.
+m3_09	TIM	35.84	38.06	Cage	subtitle	何を言ってるんだ！　急がないと！	What!? We have to hurry!
 m3_10	TIM	38.14	41.50	Silka	subtitle	私の正体はオートマータなのです。	The truth is that I am an automaton.
 m3_11	TIM	41.78	45.20	Silka	subtitle	それもすっかり古くなってしまった……	And one that has grown very old.
 m3_12	TIM	45.72	47.50	Cage	subtitle	ま、まさか……	No... You can't be...
 m3_13	TIM	47.76	52.40	Silka	subtitle	その昔、人間が音楽を作るためだけに作り上げた機械。	Long ago, people built a machine[n]for one purpose, to write music.
 m3_14	TIM	52.72	54.30	Silka	subtitle	それが私。	That machine is me.
-m3_15	TIM	54.70	58.70	Silka	subtitle	でも、長い年月を旅する間に、あちらこちらが傷んできて、	But I have journeyed for so many years,[n]and I am worn and broken.
+m3_15	TIM	54.62	58.72	Silka	subtitle	でも、長い年月を旅する間に、あちらこちらが傷んできて、	But I have journeyed for so long,[n]and I am worn and broken.
 m3_16	TIM	58.75	62.45	Silka	subtitle	もう自分で自分がコントロールできなくなってしまいました。	Now I can no longer control myself.
-m3_17	TIM	62.60	66.15	Silka	subtitle	空間が暴走したのも、この年老いた私が原因。	The space ran wild because of me,[n]because I have grown so old.
+m3_17	TIM	62.52	66.20	Silka	subtitle	空間が暴走したのも、この年老いた私が原因。	The space ran wild because of me,[n]old as I have become.
 m3_18	TIM	66.24	67.75	Cage	subtitle	それがどうしたって言うんだ！	So what!?
-m3_19	TIM	67.84	71.05	Cage	subtitle	誰が何と言おうと、あなたが作る音楽は世界一だ！	No matter what anyone says, your music[n]is the best in the world!
-m3_20	TIM	71.16	74.30	Cage	subtitle	それでいいじゃないか！　さあ、早く逃げ出そう！	Isn't that enough?[n]Come on, let's get out of here!
+m3_19	TIM	67.80	71.11	Cage	subtitle	誰が何と言おうと、あなたが作る音楽は世界一だ！	No matter what, your music[n]is the best in the world!
+m3_20	TIM	71.16	74.50	Cage	subtitle	それでいいじゃないか！　さあ、早く逃げ出そう！	Isn't that enough?[n]Come on, let's get out of here!
 m3_21	TIM	74.58	76.10	Silka	subtitle	いいのです。	It is all right.
 m3_22	TIM	76.30	81.20	Silka	subtitle	私がこのまま生き続ければ、また同じようなことが起こるでしょう。	If I go on living like this,[n]the same thing will happen again.
 m3_23	TIM	81.68	85.20	Silka	subtitle	だからあなたの手で、私を止めてほしいのです。	That is why I want you[n]to be the one to stop me.
 m3_24	TIM	85.48	88.30	Silka	subtitle	さあ、そこのスイッチに手を当てて。	Now, put your hand on that switch.
 m3_25	TIM	88.60	93.80	Silka	subtitle	そのスイッチを切れば、私のシステムが止まります。そして空間の暴走も。	Turn it off, and my system will stop.[n]And so will the chaos in this space.
 m3_26	TIM	94.14	96.50	Cage	subtitle	そんなことをしたら、あなたも……	But if I do that, you'll...
-m3_27	TIM	96.62	99.90	Silka	subtitle	放っておけば、暴走はさらに広がっていきます。	Left alone, the chaos will only[n]spread further and further.
+m3_27	TIM	96.56	99.95	Silka	subtitle	放っておけば、暴走はさらに広がっていきます。	Left alone, the chaos[n]will only keep spreading.
 m3_28	TIM	100.00	103.60	Silka	subtitle	それを防ぐには、こうするしかないのです。	This is the only way to prevent it.
 m3_29	TIM	104.12	105.35	Cage	subtitle	そんな……	No...
 m3_30	TIM	105.54	107.30	Silka	subtitle	いいから早く！	Please, hurry!

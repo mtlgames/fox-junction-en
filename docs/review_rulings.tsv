@@ -1,0 +1,5 @@
+# id	English the ruling holds for	why the reviewer's Critical or Important finding was not taken (tools/review.py check)
+1429_0078c	Assembled %sBut you can't carry more.	the name fills the row to column 26, so "But" starts the next row
+1429_61d20	Not yet!	the field holds eight letters ("Unfinished!" has eleven); leftover demo text
+1429_627cc	Next goal from ＄１－＄２Heading: about ＄１～＄２	the numbers have a fixed width and end the row, so "Heading" starts the next row
+m1_40	Cage? Then you must be...	J.B. echoes a name he has just heard; the Japanese has no honorific here either

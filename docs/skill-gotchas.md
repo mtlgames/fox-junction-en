@@ -19,3 +19,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - translation.md: `batches.py` merge must not touch the status of blank rows inside a message, and lint must not take a message for padding because its first row is blank (one line went untranslated that way; the story reviewer found it).
 - translation.md: story reviewers keep reporting fixed-width printf rows as run-on text. Name those ids in the story brief.
 - SKILL.md §Ground rules: the Edit tool also drops the tab that ends an edit string, so a TSV row loses its empty last column.
+- translation.md §Review: lines fixed after a batch review were never read for accuracy again (118 of 909 here); compare the reviewed English (`pairs` .hashes) with the shipped English, as `tools/review.py check` does.
+- translation.md: a message the game draws over keeps its blank rows, so count the rows the build will insert, not the rows the English wraps to.

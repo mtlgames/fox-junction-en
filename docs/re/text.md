@@ -87,7 +87,11 @@ English of a message sits on its first row.
   The build has to re-lay the rows and rewrite first/end in the tables.
 - **Prompts the game finishes itself:** format 1425_00104 (yes/no) is drawn over the row where すか？ sits, and
   1425_0017c (free blocks) over the ます row. `encode.OVERDRAWN` lists these six messages and the rows their English
-  may use; the build must keep their Japanese row count, blank rows included.
+  may use; they keep their Japanese row count, blank rows included. `encode.message` gives the rows a message takes
+  that way: the pool check counts it, and the build must insert exactly it.
+- **Rows needed:** talk 169 of 169, drums 508 of 510 (`batches.py check` prints them). The talk count takes the
+  all-blank message 1425_082e9 as one row instead of its three (**guess**: try it in the game at insertion). If it
+  needs all three, the rows of 07a67, 07aa9 and 07aca, which no table entry shows, can be given up.
 
 ## Pointers (verified: word and lui/addiu scan)
 - `ptr` lists file offsets of direct 32-bit RAM pointer words. 1429 at 0x61994-0x61D1C has 160 pointers and
