@@ -213,8 +213,8 @@ CORE, GLOW = (255, 246, 236), (214, 120, 84)
 SONG = "cr31"  # two columns: what they did, then who
 
 
-def credit_layers():
-    """{card: RGBA layer}: the lines of each card stacked and centred on the screen, with the original's warm glow."""
+def credit_layout():
+    """{card: [(x, y, text, face, size)]}: the lines of each card stacked and centred on the screen."""
     cards = {}
     for r in table("credits.tsv").values():
         cards.setdefault(r["id"].split("_")[0], []).append(r)
@@ -245,14 +245,23 @@ def credit_layers():
                 x = 160 - mask.width // 2
             if x + mask.width > 300:
                 raise ValueError(f"{r['id']}: {r['en']!r} ends at x {x + mask.width}")
-            lines.append((x, y, mask))
+            lines.append((x, y, r["en"], f"{CRIMSON}{face}", size))
             y += pitch
         if y > 200:
             raise ValueError(f"{name}: {y} px tall")
+        out[name] = [(x, 120 - y // 2 + dy, text, face, size) for x, dy, text, face, size in lines]
+    return out
+
+
+def credit_layers():
+    """{card: RGBA layer} with the original's warm glow: what the movie player draws, for looking at offline."""
+    out = {}
+    for name, lines in credit_layout().items():
         text = Image.new("L", (320, 240))
-        for x, dy, mask in lines:
-            spot = (x, 120 - y // 2 + dy)
-            text.paste(ImageChops.lighter(mask, text.crop((*spot, spot[0] + mask.width, spot[1] + mask.height))), spot)
+        for x, y, words, face, size in lines:
+            mask = ink(words, face, size, gap=2)
+            under = text.crop((x, y, x + mask.width, y + mask.height))
+            text.paste(ImageChops.lighter(mask, under), (x, y))
         halo = text.filter(ImageFilter.GaussianBlur(2.2)).point(lambda v: min(255, int(v * 1.5)))
         a, b = np.asarray(text, np.float32)[..., None] / 255, np.asarray(halo, np.float32)[..., None] / 255 * 0.8
         alpha = a + b * (1 - a)

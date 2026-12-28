@@ -2,24 +2,33 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Putting the English into the build is next. Phase 6 passed on 2026-12-29, and again the same day after the fixes its review asked for.
-- **Last build:** 2026-12-29 04:49:19 Sydney, `build/foxjunction_en.cue` + BIN, still the phase 5 marker text (SHA-1 `e32d1c0f64e32c3460c905ba03a76157f7879e3c`). No build with the English text exists yet, and none of the English has been seen in the game.
-- **Done:** repo wired, emulator and disc tools, disc unpacked. Recon in `docs/re/` (index in its README): overlays, printers, text ranges, message tables, compressed TIM format with decoder and encoder (`tools/ctim.py`), graphics survey, movies, free-space candidates.
-- **Debug tool:** `tools/debug/warp.lua` + `scenes.tsv` (RE in `docs/re/flow.md`): title, every menu, memory-card screens (makes its own save), movies, karaoke, ending and credits, title cards, all 13 area types, status screen, string viewer. `work/states/` holds a state and shot per scene (1.2 GB, gitignored, rebuildable).
-- **Text:** every line in `script/*.json` has English; a talk or drum message has its English on its first row (`msg`). Movie subtitles are in `script/fmv.tsv` (103), the intro in `script/intro.tsv`, the credits in `script/credits.tsv` (45 cards). Names in `glossary.md`, voices in `docs/style-reference.md`. codex reviewed every batch and every chapter: no Critical or Important left, Minors in `docs/polish.md`.
-- **Graphics:** `python -X utf8 tools/gfx.py` draws every row of the survey in English into `build/gfx/` (`docs/re/graphics.md` §Redraws). Looked at zoomed in, offline only.
-- **Check for phase 6:** `python -X utf8 tools/check_translation.py` (text, batch reviews, graphics, story verdicts). An edited line fails it until both reviews have seen the new English: `tools/review.py todo sNN` then `batch work/review/sNN.txt`, and `batches.py chapters`, `qa_gate.py init`, `tools/review.py story <chapter>`, `qa_gate.py verdict`. A finding we reject needs a row in `docs/review_rulings.tsv`.
-- **Next (phase 7):**
-  1. Pilot first: no English has been in the game yet. Insert one small slice (a talk message, one `encode.OVERDRAWN` prompt, a drum with fewer rows than the Japanese, the blank message 1425_082e9), boot it and look at every box before inserting the rest.
-  2. Production insertion in `tools/build.py`, apart from `--markers`: `tools/encode.py` turns an entry into the bytes the check measured. Re-lay the talk and drum rows with `encode.message` and rewrite their tables (`docs/re/text.md` §Message tables). Pools: talk 169 of 169 rows, drums 508 of 510. The talk pool is full and counts 1425_082e9 as one row instead of three: check that the game accepts it. Three rows no table shows (07a67, 07aa9, 07aca) are the reserve.
-  3. The compass table 1429_010b0 has no English in `script/`; `tools/markers.py` has the mapping to N, E, S, W.
-  4. Put the `build/gfx/*.ctim` blocks back at their offsets.
-  5. Movie subtitles, and the credits text layers over the clean wall (frame 1702) with the strip transitions rebuilt. Try drawing at run time first; otherwise re-encode only the changed frames.
-  6. Check name entry and save/load with the final text. Typed names currently take five keys, with one key per cell.
-- **Note:** `tools/routes/boot.txt` ends on the intro scroll, not the main menu; it is only a smoke check. Use the `main_menu` scene to reach the menu.
-- **Not checked:** keyboard input in the PCSX-Redux window (unattended run), unused RAM candidates, text beyond the survey. The sound-test label widths were not traced in the code. The Japanese of the movies comes from speech recognition corrected by hand, not from a published script. Retest live battle composition, scrolling, transfer, save menus and assembly in phase 8, and the rows of 1429_0078c, 1429_62794 and 1429_627cc.
+- **Phase:** 8. QA in the emulator is next. Phase 7 passed on 2026-12-29.
+- **Build:** `python -X utf8 tools/build.py` makes the English disc in `build/` (`tools/insert.py`: text, talk/drum
+  tables, name grid, redrawn graphics, `tools/asm/name.asm` for 10-letter name entry, `tools/movie.py` +
+  `tools/asm/movie.asm` for movie subtitles and English credits drawn at run time). RE notes: `docs/re/movie.md`.
+- **Check for phase 7:** `python -X utf8 tools/check_build.py` (tests, lint, build, only intended bytes changed,
+  every line read back off the disc, polish list, boot smoke).
+- **Seen in game** (`work/states_en/`, `work/qa/en/`, both rebuildable): all 53 scenes boot on the English disc; menus,
+  talk box pages, memory-card screens and prompts, rankings, title, intro scroll, the three title cards, name entry
+  (typing and backspace), the first 90 seconds of the opening movie's subtitles, the credits roll up to the special
+  thanks.
+- **Next (phase 8):**
+  1. `work/qa/manifest.tsv` and contact sheets for read-only visual-QA verdicts (review agent codex, D8).
+  2. Not yet seen in game: drum and battle messages, item descriptions, assembly, transfer prompts and compass,
+     destination screen, options in a stage, talk messages other than the first few (use the viewer scenes, which read
+     the ORIGINAL files: pass English bytes with `VIEW_HEX`), movie 2 and 3 subtitles, the last credit cards, game
+     over, karaoke / sound player labels (`build/gfx/sound_test.png`), the signboards (entry 627).
+  3. Rename a save: backspace and retype (the position is recounted from the old name, never yet exercised).
+     Save and load with a 10-letter name.
+  4. The blank talk message 1425_082e9 is now one row instead of three: find where the game shows it.
+  5. `1430_00154` "atack" debug label: look for it. 1429_6261c "You triggered a timer!": look at the trap.
+- **Note:** `tools/routes/boot.txt` ends on the intro scroll, not the main menu; it is only a smoke check. Use the
+  `main_menu` scene to reach the menu. On the English build the card scenes press one extra page (`warp.lua`).
+- **Not checked:** real hardware (the movie drawing costs CPU during fades and strip wipes), keyboard input in the
+  PCSX-Redux window (unattended run), sound-test label widths in code. The Japanese of the movies comes from speech
+  recognition corrected by hand, not from a published script. Old saves with Japanese names.
 - **Open bugs:** none.
 - **Waiting on the user** (nothing here stops the work):
-  - Twenty staff names in the credits have no published reading; the most usual one was used (list in `docs/polish.md`). The rest follow the game's MobyGames listing. A staff list with readings would settle them.
+  - Twenty staff names in the credits have no published reading; the most usual one was used (list in
+    `docs/polish.md`). The rest follow the game's MobyGames listing. A staff list with readings would settle them.
   - The lyrics of the credits song are not subtitled (D11). Say so if you want them.
-  - The credits are burned into video, so English credits (D3) may mean the patch carries re-encoded footage of that movie.

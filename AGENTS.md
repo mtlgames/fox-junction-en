@@ -6,6 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Setup:    `git config core.hooksPath tools/hooks` (once per clone)
 - Build:    `python -X utf8 tools/build.py`        -> build/foxjunction_en.bin + .cue (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint, run in parallel; the pre-commit hook runs this)
+- Phase 7:  `python -X utf8 tools/check_build.py` (builds, checks every changed byte and reads the text back off the disc)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/foxjunction_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 tools/skill.py emu.py build/foxjunction_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
 - States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/foxjunction_en.cue --warp tools/debug/warp.lua --out work/states --jobs 4` (all scenes from cold boot, ~6 min)

@@ -13,6 +13,7 @@ import gfx
 import latin
 import markers
 import messages
+import movie
 import re_scan
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -166,4 +167,6 @@ def insert(stage):
     text(tree)
     pictures(tree)
     overlay(stage, tree, 1425, "name.asm")
+    movie.code(stage, tree)
+    movie.wall_frames(stage)
     tree.save()

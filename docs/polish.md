@@ -19,7 +19,7 @@ phase 8. Notes already applied are in the git history of `script/`.
 - [x] cr27_1 - "Digital Photography Director" - waived: the other order is too wide for the card.
 - [x] credits - checked against the game's MobyGames listing, agency pages and the fan story guide (2026-12-29); nine
   names changed, written without macrons (Ohno -> Ono, Sudoh -> Sudo). 桂 樹 is "Keiju" there, one name.
-- [ ] credits - no published reading found (the listing has only kanji, or lacks them), so the most usual one stands:
+- [x] credits - waived (2026-12-29, nothing further turned up; still listed under "Waiting on the user"): no published reading found (the listing has only kanji, or lacks them), so the most usual one stands:
   杉原 大策, 小西 浩之, 高田 圭, 井上 大助, 下河 達也, 高橋 章, 大宮司 久寛, 伴野 晴彦, 後藤 龍三, 湯地 昭仁, 太田 雅大,
   大久保 太郎, 森 正一, 佐藤 康則, 熊田 誠, 中村 秀裄, 矢部 円香, 長谷部 幸生, 荒井 智康, 吉田 康一郎. Waive before phase 8
   if nothing turns up.

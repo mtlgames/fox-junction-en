@@ -2,6 +2,9 @@
 
 One line each: the skill reference file it belongs in, then the fact.
 
+- graphics.md: this game's TIM decompressor reads stale memory, not zeros, before the image start; an encoder that copies from there looks right offline and shows noise in game.
+- platform-ps1.md: a PS1 STR player needs only a slice-upload hook (before LoadImage) plus the sector-header frame number for run-time subtitles; hand-written MIPS and a glyph set fit in the oversized bitstream buffers. Burned-in cards over a still background: copy an empty frame's bitstream into a black frame and capture it at run time, nothing re-encoded.
+- emulator-qa.md: a longer English line can add a dialogue page and desync a warp's timed presses; detect the English build in the warp script.
 - emulator-qa.md: when patching data during a PS1 overlay load, wait for the actual data word. An earlier code word matched before the later sectors loaded and the next CD read replaced the test glyphs.
 
 - pipeline.md: prefix the header in **both** TSVs with `#`. Otherwise boxes.py treats the header as a group called group.
