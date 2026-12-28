@@ -1,0 +1,28 @@
+# Bytes that decode as Japanese but aren't text (tools/verify_build.py). file<TAB>hex offset<TAB>reason, one run a row.
+1429	3ED30	two MIPS instructions at 0x80180148 (lhu v1 and sw v0): code, disassembled 2026-12-29
+1432	16238	pixel data of the compressed 320x512 TIM at 0x754-0x4C65C (results screen, already English)
+1432	1AF2B	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	1D5CE	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	21888	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	233D5	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	235F9	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	2B1E7	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	2B663	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	2CA28	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	2EEE6	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	2F428	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	2FAA3	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	31544	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	3179E	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	31A00	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	32C49	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	34287	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	362DC	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	366C2	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	38D54	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	38FD1	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	3AC6A	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	4192E	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	4409D	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	45803	pixel data of the compressed TIM at 0x754-0x4C65C
+1432	45A47	pixel data of the compressed TIM at 0x754-0x4C65C

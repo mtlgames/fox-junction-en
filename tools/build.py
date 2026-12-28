@@ -35,6 +35,14 @@ def verify_identity(image):
     print(f"Identity passed: all {image.stat().st_size:,} bytes match the original.")
 
 
+def write_log(folder, writes):
+    """One romdiff --writes file per changed file: OFFSET ORIGINAL NEW writer."""
+    folder.mkdir(exist_ok=True)
+    for name, rows in writes.items():
+        (folder / f"{name}.txt").write_text(
+            "".join(f"{off:X} {old.hex()} {new.hex()} {who}\n" for off, old, new, who in rows), encoding="utf-8")
+
+
 def build(identity, markers=False):
     check_rom.check()
     work = ROOT / "work"
@@ -48,7 +56,7 @@ def build(identity, markers=False):
             probes.insert(stage / "tree")
         elif not identity:
             import insert
-            insert.insert(stage / "tree")
+            writes = insert.insert(stage / "tree")
         image = stage / "foxjunction_en.bin"
         cue = image.with_suffix(".cue")
         run("mkpsxiso", "-y", "-o", image.name, "-c", cue.name, "layout.xml", cwd=stage)
@@ -60,6 +68,8 @@ def build(identity, markers=False):
         else:
             out = ROOT / "build"
             out.mkdir(exist_ok=True)
+            if not markers:
+                write_log(out / "writes", writes)
             image = image.replace(out / image.name)
             cue.replace(out / cue.name)
             print(f"Built {image} and {cue.name}")

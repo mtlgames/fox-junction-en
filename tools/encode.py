@@ -46,12 +46,20 @@ def pool(row):
     return next((p[2:] for p in messages.POOLS.values() if row["box"] == p[1]), None)
 
 
+def buffers(row):
+    """The talk rows a message ends on blank: the game writes into them at run time (the slot's play time and area,
+    the answers, and all three rows of 1425_082e9, where it builds the delete and copy questions)."""
+    if row["box"] != "talk":
+        return 0
+    blank = [not r["jp"].strip(" 　") for r in row.get("_rows", [])]
+    return next((i for i, b in enumerate(reversed(blank)) if not b), len(blank))
+
+
 def message(row, en):
     """The screen rows a message takes from its pool; row["rows"] is the Japanese count. A prompt the game finishes
-    itself keeps all of its rows, blank ones included. A message with no English that isn't blank (the fullwidth
-    "READY GO" rows) keeps its own text."""
+    itself, or writes into, keeps all of its rows, blank ones included."""
     lines = messages.wrap(en or row["jp"].rstrip(" 　"), pool(row)[0])
-    if row["id"] in OVERDRAWN:
+    if row["id"] in OVERDRAWN or buffers(row):
         lines += [""] * (row["rows"] - len(lines))
     return lines
 
@@ -66,14 +74,18 @@ def fields(row, en):
     if tail:
         # Yes and No go where はい and いいえ were: the cursor positions are fixed.
         prompt = row["jp"][:tail.start()]
-        lines = messages.wrap(en.replace("[yesno]", ""), 32)
+        text, blank = en.replace("[yesno]", ""), ""
+        while text.endswith("[n]"):  # a trailing break is a blank row the Japanese has too: joining would drop it
+            text, blank = text[:-3], blank + "[n]"
+        lines = messages.wrap(text, 32)
         breaks = tail[0].count("[n]")
         room = -(-len(prompt) // 16) * 32 if breaks else len(prompt) * 2
         body = "".join(line.ljust(32) for line in lines).rstrip()
         if len(body) > room:
             raise ValueError(f"prompt takes {len(body)} columns, the answers start after {room}")
         answers = tail[0].replace("　", "  ").replace("はい", "Yes ").replace("いいえ", "No    ")
-        return [cells(body.ljust(len(body) + len(body) % 2 if breaks else room)) + cells(answers)]
+        body = body.ljust(len(body) + len(body) % 2 if breaks else room)
+        return [cells(body) + cells(blank) + cells(answers)]
     if formatted or "＄" in en:
         return [cells(en, formatted)]
     if group in WRAPPED and "[n]" not in row["jp"]:
@@ -100,6 +112,8 @@ def problems(row, en):
         out = [f"word over {cols} columns: {line!r}" for line in text if messages.columns(line) > cols]
         if len(text) > OVERDRAWN.get(row["id"], 99):
             out.append(f"takes {len(text)} rows, the game draws over row {OVERDRAWN[row['id']] + 1}")
+        elif buffers(row) and en and len(text) > row["rows"] - buffers(row):
+            out.append(f"takes {len(text)} rows, the game writes into row {row['rows'] - buffers(row) + 1}")
         if len(data) > row["rows"] + 1:
             out.append(f"takes {len(data)} rows, the Japanese has {row['rows']} (one more is the limit)")
         return out

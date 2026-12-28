@@ -197,7 +197,7 @@ def width_problems(entry, en):
         if entry["box"] == "intro" and len(lines(en)) != len(lines(entry["jp"])):
             out.append("the scroll needs as many lines as the Japanese")
         return out
-    return encode.problems({**entry["_row"], "rows": len(entry["_rows"])}, en)
+    return encode.problems({**entry["_row"], "rows": len(entry["_rows"]), "_rows": entry["_rows"]}, en)
 
 
 def story(synopsis):

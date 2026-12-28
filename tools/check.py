@@ -15,6 +15,7 @@ JOBS = {
     "tests": PY + ["-m", "pytest", "-q", "tests"],
     "text": PY + ["tools/batches.py", "lint"],
     "graphics": PY + ["tools/gfx.py", "--check"],
+    "disc": PY + ["tools/verify_build.py"],  # builds build/ once; no other job writes or reads it
 }
 
 

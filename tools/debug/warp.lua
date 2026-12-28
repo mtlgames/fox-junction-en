@@ -151,20 +151,8 @@ local function viewer(n)
   end
 end
 
--- Tiz's line after a lost stage takes one more page in English: on the English build (it redirects Krom2RawAdd
--- at 80055120) the card scenes turn that page at 7600 and press the rest 400 frames later.
-local function english_pages()
-  if not (scene and scene.keys and scene.keys:find("^" .. NAME_ENTRY .. "5600:circle 6600:circle 7600:")) then return end
-  if word(0x80055120)[0] ~= 0x08000000 + (0x80052ce0 % 0x10000000) / 4 then return end
-  local moved = {}
-  for f, b in pairs(presses) do moved[f >= 7600 and f + 400 or f] = b end
-  moved[7600] = "circle"
-  presses = moved
-end
-
 local last
 L.on_frame(function(n)
-  if n == 1200 then english_pages() end
   if scene and scene.boot ~= "none" then
     if not done.boot and word(0x800151d4)[0] == JAL_TITLE then
       word(0x800151a0)[0] = 0 -- skip the intro

@@ -677,8 +677,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ＧＨ－１　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "GH-1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -732,8 +732,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ＧＨ－２　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "GH-2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -787,8 +787,8 @@
   "ptr": [],
   "box": "item_name",
   "jp": "ＧＨ－３　　　　",
-  "en": "",
-  "status": "untranslated",
+  "en": "GH-3",
+  "status": "done",
   "notes": ""
  },
  {

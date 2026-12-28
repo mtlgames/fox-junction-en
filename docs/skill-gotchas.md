@@ -24,3 +24,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - SKILL.md §Ground rules: the Edit tool also drops the tab that ends an edit string, so a TSV row loses its empty last column.
 - translation.md §Review: lines fixed after a batch review were never read for accuracy again (118 of 909 here); compare the reviewed English (`pairs` .hashes) with the shipped English, as `tools/review.py check` does.
 - translation.md: a message the game draws over keeps its blank rows, so count the rows the build will insert, not the rows the English wraps to.
+- pipeline.md §Extract: blank rows at the end of a message can be run-time buffers (here the file-screen and delete/copy questions). Dropping them passed every text check and hid those prompts; only playing the screen next to the original showed it.
+- pipeline.md §Checks: a yes/no test must simulate the printer's cell wrap; joining wrapped lines and `rstrip()` silently dropped an explicit blank row.

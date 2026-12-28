@@ -6,11 +6,11 @@ set, the subtitle cues (script/fmv.tsv), the credit cards (script/credits.tsv) a
 empty-wall frames over black frames at the start of the credits, where the player takes the wall it paints with."""
 import csv
 import struct
-import subprocess
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter
 
+import assemble
 import gfx
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -164,21 +164,9 @@ def data():
     return struct.pack(f"<{len(sections)}I", *head) + bytes(body)
 
 
-def code(stage, tree):
-    """Assemble the player hooks with their data into the entry."""
-    start, count = tree.entries[ENTRY]
-    blob = stage / f"{ENTRY}.bin"
-    entry = tree.data["data"][start * 2048:(start + count) * 2048]
-    blob.write_bytes(entry)
-    (stage / "movie.dat").write_bytes(data())
-    subprocess.run([ROOT / "tools/armips/armips.exe", ROOT / "tools/asm/movie.asm", "-erroronwarning"],
-                   cwd=stage, check=True)
-    new = blob.read_bytes()
-    if len(new) != len(entry):
-        raise ValueError("the movie player grew")
-    tree.data["data"][start * 2048:(start + count) * 2048] = new
-    blob.unlink()
-    (stage / "movie.dat").unlink()
+def code(entry):
+    """(new player entry, written ranges): the hooks of movie.asm with their data."""
+    return assemble.assemble("movie.asm", f"{ENTRY}.bin", entry, [("movie.dat", data())])
 
 
 def video_sectors(pak, first, frame):
@@ -198,20 +186,22 @@ def video_sectors(pak, first, frame):
     raise ValueError(f"no frame {frame}")
 
 
-def wall_frames(tree):
-    """Copy the empty wall's bitstream over black frames of the credits."""
-    path = tree / "TIM.PAK"
-    pak = bytearray(path.read_bytes())
-    source = video_sectors(pak, CREDITS_AT, WALL_FRAME)
-    size, = struct.unpack_from("<I", pak, source[0] + 8 + 12)
-    picture = b"".join(pak[p + 40:p + 40 + 2016] for p in source)[:size]
-    start_of_stream = bytes(pak[source[0] + 8 + 20:source[0] + 8 + 28])
+def frame_data(pak, sectors):
+    """(bitstream, the header's copy of its first bytes) of one video frame."""
+    size, = struct.unpack_from("<I", pak, sectors[0] + 8 + 12)
+    picture = b"".join(pak[p + 40:p + 40 + 2016] for p in sectors)[:size]
+    return picture, bytes(pak[sectors[0] + 8 + 20:sectors[0] + 8 + 28])
+
+
+def wall_frames(pak):
+    """[(offset, bytes)] that copy the empty wall's bitstream over black frames of the credits (pak: TIM.PAK)."""
+    picture, start_of_stream = frame_data(pak, video_sectors(pak, CREDITS_AT, WALL_FRAME))
+    writes = []
     for frame in COPIES:
         target = video_sectors(pak, CREDITS_AT, frame)
-        if size > 2016 * len(target):
+        if len(picture) > 2016 * len(target):
             raise ValueError(f"frame {frame} has no room for the wall")
         for i, p in enumerate(target):
-            struct.pack_into("<I", pak, p + 8 + 12, size)
-            pak[p + 8 + 20:p + 8 + 28] = start_of_stream
-            pak[p + 40:p + 40 + 2016] = picture[i * 2016:(i + 1) * 2016].ljust(2016, b"\0")
-    path.write_bytes(pak)
+            writes += [(p + 8 + 12, struct.pack("<I", len(picture))), (p + 8 + 20, start_of_stream),
+                       (p + 40, picture[i * 2016:(i + 1) * 2016].ljust(2016, b"\0"))]
+    return writes

@@ -16,10 +16,10 @@ import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 import ctim
+import extract
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "build/gfx"
-EXE = ROOT / "work/disc/tree/SLPS_013.55"
 FIRA, CRIMSON = ROOT / "fonts/FiraSansCondensed/FiraSansCondensed-", ROOT / "fonts/CrimsonText/CrimsonText-"
 
 
@@ -58,8 +58,8 @@ def nearest(rgb, palette):
 class Picture:
     """A compressed TIM as palette indices, with what is drawn kept in its own colours."""
 
-    def __init__(self, path, off):
-        self.data, self.off = path.read_bytes(), off
+    def __init__(self, data, off):
+        self.data, self.off = bytes(data), off
         self.tim = t = ctim.parse(self.data, off)
         pixels, _ = ctim.decode(self.data, t)
         self.bits, raw = ctim.depth(t), np.frombuffer(pixels, np.uint8)
@@ -195,16 +195,28 @@ def gallery(p, rows):
     p.blend(layer, x, y, (240, 240, 232))
 
 
+# name: (bank as in extract.original(): "exe" or a DATAFILE entry number, offset, drawing)
 IMAGES = {
-    "card_departure": (EXE, 0x48DB0, lambda p, r: card(p, r["gx01"]["en"])),
-    "card_past": (EXE, 0x494F8, lambda p, r: card(p, r["gx02"]["en"])),
-    "card_time": (EXE, 0x49BF8, lambda p, r: card(p, r["gx03"]["en"])),
-    "intro_scroll": (ROOT / "work/datafile/1426.bin", 0x13B8, scroll),
-    "title": (ROOT / "work/datafile/1427.bin", 0x0, ribbon),
-    "sound_test": (ROOT / "work/datafile/1408.bin", 0x0, sound),
-    "sign_wall": (ROOT / "work/datafile/0627.bin", 0x7218, wall_sign),
-    "sign_gallery": (ROOT / "work/datafile/0627.bin", 0xED10, gallery),
+    "card_departure": ("exe", 0x48DB0, lambda p, r: card(p, r["gx01"]["en"])),
+    "card_past": ("exe", 0x494F8, lambda p, r: card(p, r["gx02"]["en"])),
+    "card_time": ("exe", 0x49BF8, lambda p, r: card(p, r["gx03"]["en"])),
+    "intro_scroll": ("1426", 0x13B8, scroll),
+    "title": ("1427", 0x0, ribbon),
+    "sound_test": ("1408", 0x0, sound),
+    "sign_wall": ("627", 0x7218, wall_sign),
+    "sign_gallery": ("627", 0xED10, gallery),
 }
+
+
+def draw(name, data, rows):
+    """(Picture, bytes for the disc) of one row of IMAGES; data: the original bytes of its bank."""
+    _, off, paint = IMAGES[name]
+    p = Picture(data, off)
+    paint(p, rows)
+    packed = p.packed()
+    if (p.new == p.old).all():
+        raise ValueError("still the original picture")
+    return p, packed
 
 STYLE = {"credit-title": ("SemiBoldItalic", 22, 22), "credit-role": ("SemiBoldItalic", 15, 18),
          "credit-org": ("SemiBoldItalic", 15, 18), "credit-name": ("SemiBoldItalic", 20, 21),
@@ -278,15 +290,12 @@ def main():
     if unknown := set(a.names) - {*IMAGES, "credits"}:
         ap.error(f"unknown: {', '.join(sorted(unknown))}")
     rows, failed = table("intro.tsv"), []
-    for name, (path, off, draw) in IMAGES.items():
+    files = extract.original()  # the verified disc: nothing needs a prior extraction in work/
+    for name, (bank, _, _) in IMAGES.items():
         if a.names and name not in a.names:
             continue
-        p = Picture(path, off)
         try:
-            draw(p, rows)
-            data = p.packed()
-            if (p.new == p.old).all():
-                raise ValueError("still the original picture")
+            p, data = draw(name, files[bank], rows)
         except ValueError as e:
             failed.append(f"{name}: {e}")
             continue

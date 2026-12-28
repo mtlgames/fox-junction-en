@@ -89,6 +89,11 @@ English of a message sits on its first row.
   1425_0017c (free blocks) over the ます row. `encode.OVERDRAWN` lists these six messages and the rows their English
   may use; they keep their Japanese row count, blank rows included. `encode.message` gives the rows a message takes
   that way: the pool check counts it, and the build must insert exactly it.
+- **Rows the game writes into (seen in game and in a RAM dump):** a talk message's trailing blank rows are buffers.
+  The file screens put the slot's play time and area in row 3 of their prompt, `これでいいかな？` takes the answers
+  there, and 1425_082e9 (three blank rows, table entry 61) is where the delete and copy questions are built. They keep
+  their Japanese row count (`encode.buffers`; `tools/verify_build.py` checks it on the built disc). The talk pool is
+  full (169 of 169), so an English message that runs longer has to be paid for by another.
 - **Rows needed:** talk 169 of 169, drums 508 of 510 (`batches.py check` prints them). The talk count takes the
   all-blank message 1425_082e9 as one row instead of its three (**guess**: try it in the game at insertion). If it
   needs all three, the rows of 07a67, 07aa9 and 07aca, which no table entry shows, can be given up.

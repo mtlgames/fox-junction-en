@@ -45,7 +45,7 @@ cd fox-junction-en
 # copy your dump to: rom/Fox Junction (Japan).bin and rom/Fox Junction (Japan).cue
 #   (.bin: 617646960 bytes, SHA-1 4e708569278b74b71fb712f5e32456fa8150570f; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/foxjunction_en.bin + .cue
-python -X utf8 tools/check.py                          # tests + text lint
+python -X utf8 tools/check.py                          # developer checks: tests, text lint, the built disc
 ```
 
 ## Support

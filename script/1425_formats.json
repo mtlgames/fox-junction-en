@@ -83,8 +83,8 @@
   "ptr": [],
   "box": "menu_format",
   "jp": "%s．ＮＯＤＡＴＡ",
-  "en": "",
-  "status": "untranslated",
+  "en": "%s．NO DATA",
+  "status": "done",
   "notes": ""
  },
  {
