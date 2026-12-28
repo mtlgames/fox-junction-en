@@ -1,6 +1,6 @@
 # Fox Junction (PS1, SLPS-01355) English translation
 
-Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `<SKILL_DIR>/SKILL.md`; `$SKILL` = the directory holding its SKILL.md, printed by `python tools/skill.py`). Read it before ROM, text or QA work.
+Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `SKILL.md` in the directory `python tools/skill.py` prints; `python tools/skill.py NAME.py ...` runs one of its scripts). Read it before ROM, text or QA work.
 
 ## Commands (run from repo root)
 - Setup:    `git config core.hooksPath tools/hooks` (once per clone)
