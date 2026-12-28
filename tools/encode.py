@@ -48,8 +48,9 @@ def pool(row):
 
 def message(row, en):
     """The screen rows a message takes from its pool; row["rows"] is the Japanese count. A prompt the game finishes
-    itself keeps all of its rows, blank ones included."""
-    lines = messages.wrap(en, pool(row)[0])
+    itself keeps all of its rows, blank ones included. A message with no English that isn't blank (the fullwidth
+    "READY GO" rows) keeps its own text."""
+    lines = messages.wrap(en or row["jp"].rstrip(" 　"), pool(row)[0])
     if row["id"] in OVERDRAWN:
         lines += [""] * (row["rows"] - len(lines))
     return lines

@@ -46,6 +46,9 @@ def build(identity, markers=False):
         if markers:
             import markers as probes
             probes.insert(stage / "tree")
+        elif not identity:
+            import insert
+            insert.insert(stage / "tree")
         image = stage / "foxjunction_en.bin"
         cue = image.with_suffix(".cue")
         run("mkpsxiso", "-y", "-o", image.name, "-c", cue.name, "layout.xml", cwd=stage)

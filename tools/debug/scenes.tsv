@@ -14,11 +14,11 @@ ranking_level	80149e9c=27	2400
 extras	80149eec=02	2100
 # memory card (the card_* and story_continue scenes make their own save first)
 card_menu_empty	80149e9c=16	1800
-card_menu	80149ee4=02	8400
-card_rename	80149e9c=20	9100
-card_copy	80149eec=01	9100
-card_delete	80149eec=02	9100
-story_continue	80149e9c=17	8600
+card_menu	80149ee4=02	9000
+card_rename	80149e9c=20	9700
+card_copy	80149eec=01	9700
+card_delete	80149eec=02	9700
+story_continue	80149e9c=17	9200
 # movies and karaoke (overlay 5c = movie player)
 movie_opening	80141418=5c	1800
 movie_2	80141418=5c	1800

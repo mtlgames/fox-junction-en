@@ -1,7 +1,6 @@
 """Generate original-size probes without ever changing script/ or the unpacked disc."""
 import json
 import re
-import subprocess
 from pathlib import Path
 
 import latin
@@ -68,9 +67,8 @@ def insert(tree):
     exe = tree / "SLPS_013.55"
     archive = tree / "DATAFILE.DAT"
     entries, _ = re_scan.index(exe.read_bytes(), archive.stat().st_size)
-    (tree / "latin.bin").write_bytes(latin.font())
-    subprocess.run([ROOT / "tools/armips/armips.exe", ROOT / "tools/asm/latin.asm",
-                    "-erroronwarning"], cwd=tree, check=True)
+    import insert as production
+    production.renderer(tree)
     with exe.open("r+b") as main, archive.open("r+b") as data:
         for i, r in enumerate(records()):
             payload = probe(i, r)
@@ -85,4 +83,3 @@ def insert(tree):
                 raise ValueError(r["id"])
             stream.seek(off)
             stream.write(payload)
-    (tree / "latin.bin").unlink()

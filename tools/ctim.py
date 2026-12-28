@@ -87,7 +87,8 @@ def encode(pixels, w, h):
     cost[:, 0] = 16
     for n, (rows, words) in enumerate(BACK, 1):
         back = rows * w + words
-        before = np.concatenate([np.zeros(back, np.int32), px[:-back]])  # the decoder reads 0 before the start
+        # never copy from before the start: what lies there in the game's memory is not zero (title cards in game)
+        before = np.concatenate([np.full(back, -1, np.int32), px[:-back]])
         cost[before == px, n] = 0
     cost = cost.reshape(h, w // 2, 2, 16)
     pair = (cost[:, :, 0, :, None] + cost[:, :, 1, None, :]).reshape(h, w // 2, 256)
