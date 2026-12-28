@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator is next. Phase 7 passed on 2026-12-29; its review findings are fixed.
+- **Phase:** 8. QA in the emulator is next. Phase 7 passed on 2026-12-29; both reviews' findings are fixed.
 - **Build:** `python -X utf8 tools/build.py` makes the English disc in `build/` (`tools/insert.py`: text, talk/drum
   tables, name grid, redrawn graphics, `tools/asm/name.asm` for 10-letter name entry, `tools/movie.py` +
   `tools/asm/movie.asm` for movie subtitles and English credits drawn at run time). RE notes: `docs/re/movie.md`.
@@ -15,6 +15,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   found and fixed while testing: the copy and delete questions and the file screens' play-time row were missing
   (blank buffer rows dropped, `docs/re/text.md`). Seen in game now: file screens, copy and delete confirmations,
   the overwrite prompt (`work/qa/card_delete`, `work/qa/save_over`).
+- **Second phase 7 review** (`.harness/reviews/fox-junction-en-phase7-r2.md`): fixed. TIM.PAK may change only in
+  the wall copies' size, header copy and picture bytes; lint and the disc check count rows as the printers do
+  (`messages.screen`); the build checks each hook site's original bytes and interior jumps (`tools/sites.py`, add new
+  hooks there). No English line needed a change. Name typing and backspace re-run in game on this build.
 - **Seen in game** (`work/states_en/`, `work/qa/en/`, both rebuildable): all 53 scenes boot on the English disc; menus,
   talk box pages, memory-card screens and prompts, rankings, title, intro scroll, the three title cards, name entry
   (typing and backspace), the first 90 seconds of the opening movie's subtitles, the credits roll up to the special

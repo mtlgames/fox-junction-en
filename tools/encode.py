@@ -9,6 +9,8 @@ import latin
 import messages
 import widths
 
+PAD = "　".encode("cp932")
+NUL_PADDED = {"memory_card"}  # NUL-terminated messages: trailing spaces would run past the box
 ANSWERS = re.compile(r"(?:\[n\])?　+はい　+いいえ$")
 CURSOR = re.compile(r"＄[１２]?|＠")  # cursor spots and numbered variables: filled in by position, so the order is fixed
 CONTROL = re.compile(rf"(%s|\[n\]|{CURSOR.pattern})")
@@ -39,6 +41,18 @@ def cells(text, formatted=False):
             for run in re.findall(r"[ -~]+|[^ -~]+", part):
                 out += latin.pair(run) if run.isascii() else run.encode("cp932")
     return bytes(out)
+
+
+def pad(row, data):
+    """The bytes filled out to the field, as the build stores them."""
+    room = row["max"] - len(data)
+    if room < 0:
+        raise ValueError(f"{row['id']}: {len(data)} bytes, the field holds {row['max']}")
+    if row["box"] in NUL_PADDED:
+        return data + bytes(room)
+    if room % 2:
+        raise ValueError(f"{row['id']}: odd number of bytes left")
+    return data + PAD * (room // 2)
 
 
 def pool(row):
@@ -130,10 +144,10 @@ def problems(row, en):
     cols, rows = WRAPPED.get(group, (ONE_ROW.get(group, 32), 1))
     if "[n]" in row["jp"]:
         cols, rows = 32, 3
-    lines = []
-    for line in shown.split("\n"):  # the game breaks only at the box edge: this is the picture it draws
-        width = messages.columns(line.rstrip())
-        lines += [line] * max(1, -(-width // cols))
-    if len(lines) > rows:
+    if (group in WRAPPED or "[n]" in row["jp"]) and row["box"] not in NUL_PADDED:
+        shown += "　" * ((row["max"] - len(data[0])) // 2)  # the padding the build adds is drawn too
+    elif rows == 1:
+        shown = shown.rstrip()
+    if len(messages.screen(shown, cols)) > rows:
         out.append(f"over {rows} x {cols} columns: {shown!r}")
     return out

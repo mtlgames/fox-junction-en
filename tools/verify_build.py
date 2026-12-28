@@ -28,6 +28,7 @@ import messages
 import movie
 import re_scan
 import romdiff
+import sites
 import widths
 from skill import SKILL
 from str_frames import root_files
@@ -36,8 +37,9 @@ ROOT = Path(__file__).resolve().parents[1]
 BUILT = ROOT / "build/foxjunction_en.bin"
 PY = [sys.executable, "-X", "utf8"]
 EXE, DATA, PAK = insert.FILES
-EXE_RAM, OVERLAY_RAM = 0x8000F800, 0x80141418
+OVERLAY_RAM = sites.OVERLAY_RAM
 XA = 2336  # bytes a sector of TIM.PAK as unpacked: subheader, data, EDC and ECC
+WALL_COPIES = range(3, 13)  # the black credits frames the empty wall goes over (docs/re/movie.md)
 # rows the game wraps by itself: (columns, rows)
 PAGED = {"battle": (32, 3), "memory_card": (32, 3), "name_grid": (30, 6),
          **{g: (26, 2) for g in ("description", "assembly", "destination", "bearings", "option_help")}}
@@ -85,7 +87,7 @@ def outside(changed, allowed):
 def allowed_ranges(old):
     """(ranges of the EXE, ranges of DATAFILE.DAT) the build may change, listed apart from the write log."""
     entries = entries_of(old)
-    exe = [(a - EXE_RAM, b - EXE_RAM) for a, b in ((0x80052CE0, 0x800532B8), (0x80055120, 0x80055128))]
+    exe = sites.offsets("exe")
     data = []
 
     def span(name, a, b):
@@ -107,31 +109,37 @@ def allowed_ranges(old):
     rows = gfx.table("intro.tsv")
     for name, (which, off, _) in gfx.IMAGES.items():
         span(which, off, off + len(gfx.draw(name, bank(old, which), rows)[1]))
-    # name entry (tools/asm/name.asm) and the movie player (tools/asm/movie.asm)
-    for a, b in ((0x80143CF4, 0x80143DCC), (0x80145E80, 0x80145EA4), (0x80146028, 0x80146128),
-                 (0x801461A0, 0x801461EC), (0x8014624C, 0x801462D4)):
-        span("1425", a - OVERLAY_RAM, b - OVERLAY_RAM)
-    for a, b in ((0x80141A28, 0x80141A2C), (0x80141DAC, 0x80141DB0), (0x8014166C, 0x80141670),
-                 (0x8014187C, 0x80141884), (movie.BASE, movie.LIMIT)):
-        span(str(movie.ENTRY), a - OVERLAY_RAM, b - OVERLAY_RAM)
+    # name entry (tools/asm/name.asm), the movie player (tools/asm/movie.asm) and the player's data
+    for which in ("1425", str(movie.ENTRY)):
+        for a, b in sites.offsets(which):
+            span(which, a, b)
+    span(str(movie.ENTRY), movie.BASE - OVERLAY_RAM, movie.LIMIT - OVERLAY_RAM)
     return exe, data
+
+
+def wall_sectors(pak):
+    """[(offset, chunk)] of TIM.PAK's sectors the wall copies go into: credits frames 3 to 12 of the original."""
+    return [(at, i) for frame in WALL_COPIES
+            for i, at in enumerate(movie.video_sectors(pak, movie.CREDITS_AT, frame))]
 
 
 def check_writes(old, new, writes):
     """writes: {file: [(offset, original, new, writer)]} as insert.insert() returns them."""
     problems = []
     pak = bytearray(new[PAK])
-    for off, _, data, _ in writes[PAK]:  # mkpsxiso makes the EDC and ECC again; check_disc tests the EDC
-        sector = off // XA
-        pak[sector * XA + 2056:(sector + 1) * XA] = old[PAK][sector * XA + 2056:(sector + 1) * XA]
+    allowed_pak = []
+    for at, _ in wall_sectors(old[PAK]):  # the frame's size, the header's copy of its start, the picture
+        allowed_pak += [(at + 20, at + 24), (at + 28, at + 36), (at + 40, at + 40 + 2016)]
+        if len(pak) == len(old[PAK]):  # mkpsxiso makes the EDC and ECC again; check_disc tests the EDC
+            pak[at + 2056:at + XA] = old[PAK][at + 2056:at + XA]
     for name, built in ((EXE, new[EXE]), (DATA, new[DATA]), (PAK, bytes(pak))):
         if len(built) != len(old[name]):
             problems.append(f"{name} changed size")
             continue
         problems += [f"{name} {e}" for e in romdiff.check(old[name], built, [], writes[name])[0][:10]]
     exe, data = allowed_ranges(old)
-    for name, allowed in ((EXE, exe), (DATA, data)):
-        stray = outside(diff_positions(old[name], new[name]), allowed)
+    for name, built, allowed in ((EXE, new[EXE], exe), (DATA, new[DATA], data), (PAK, bytes(pak), allowed_pak)):
+        stray = outside(diff_positions(old[name], built), allowed)
         if len(stray):
             problems.append(f"{name}: {len(stray)} bytes changed outside the allowed ranges, first {stray[0]:#x}")
     return problems
@@ -217,15 +225,14 @@ def check_resources(old, new):
     if movie.data() not in bank(new, player):
         problems.append("subtitle cues and credit cards are not on the disc")
     pak = old[PAK]
-    wall = movie.frame_data(pak, movie.video_sectors(pak, movie.CREDITS_AT, movie.WALL_FRAME))
-    for frame in movie.COPIES:
-        try:
-            got = movie.frame_data(new[PAK], movie.video_sectors(new[PAK], movie.CREDITS_AT, frame))
-        except ValueError as e:
-            problems.append(f"wall copy: {e}")
-            continue
-        if got != wall:
-            problems.append(f"credits frame {frame} is not a copy of the wall")
+    picture, start = movie.frame_data(pak, movie.video_sectors(pak, movie.CREDITS_AT, movie.WALL_FRAME))
+    size = struct.pack("<I", len(picture))
+    for frame in WALL_COPIES:  # every sector of the frame: the same size, header copy and padded share of the picture
+        for i, at in enumerate(movie.video_sectors(pak, movie.CREDITS_AT, frame)):
+            got = new[PAK][at + 20:at + 24], new[PAK][at + 28:at + 36], new[PAK][at + 40:at + 40 + 2016]
+            if got != (size, start, picture[i * 2016:(i + 1) * 2016].ljust(2016, b"\0")):
+                problems.append(f"credits frame {frame} is not a copy of the wall")
+                break
     return problems
 
 
@@ -268,25 +275,19 @@ def check_disc(old_path, new_path):
 
 
 def screen_lines(group, text, words=()):
-    """(the lines the game draws, what is wrong with them); words: the English words, none of which may be cut."""
+    """(the lines the game draws, what is wrong with them); text: the field as stored, padding and all; words: the
+    English words, none of which may be cut."""
     if group not in PAGED:
         return [part.rstrip(" 　") for part in text.split("\n")], []
     cols, limit = PAGED[group]
-    lines, bad = [], []
-    for part in text.split("\n"):
-        line = ""
-        for c in part.rstrip(" 　"):
-            if messages.columns(line + c) > cols:
-                rest = part[part.index(line) + len(line):]
-                if c != " " and not line.endswith(" ") and line.split()[-1] + rest.split()[0] in words:
-                    bad.append(f"breaks mid-word after {line!r}")
-                lines.append(line.rstrip(" 　"))
-                line = ""
-            line += c
-        lines.append(line.rstrip(" 　"))
+    lines, bad = messages.screen(text, cols), []
+    for line, after in zip(lines, lines[1:]):
+        if (after[:1].strip() and messages.columns(line + after[0]) > cols and line[-1:].strip()
+                and line.split()[-1] + after.split()[0] in words):
+            bad.append(f"breaks mid-word after {line!r}")
     if len(lines) > limit:
         bad.append(f"takes {len(lines)} rows of {limit}")
-    return lines, bad
+    return [line.rstrip(" 　") for line in lines], bad
 
 
 def box_text(old, new):

@@ -15,10 +15,9 @@ import markers
 import messages
 import movie
 import re_scan
+import sites
 
-PAD = "　".encode("cp932")
 COMPASS = dict(zip("東西南北　", "EWSN "))
-NUL_PADDED = {"memory_card"}  # NUL-terminated messages: trailing spaces would run past the box
 FILES = ("SLPS_013.55", "DATAFILE.DAT", "TIM.PAK")
 
 
@@ -85,17 +84,6 @@ def source(row):
     return row["jp"].replace("[n]", "\r\n").encode("cp932")
 
 
-def pad(row, data):
-    room = row["max"] - len(data)
-    if room < 0:
-        raise ValueError(f"{row['id']}: {len(data)} bytes, the field holds {row['max']}")
-    if row["box"] in NUL_PADDED:
-        return data + bytes(room)
-    if room % 2:
-        raise ValueError(f"{row['id']}: odd number of bytes left")
-    return data + PAD * (room // 2)
-
-
 def script():
     """{bank file stem: (rows as stored, entries as translated)} for the JSON banks."""
     return {path.stem: (doc, entries) for path, doc, entries in batches.docs() if path.suffix == ".json"}
@@ -122,9 +110,9 @@ def layout(rows, entries, tables, data):
     out, start, end = [], {}, {}
     for i, n, e in units:
         start[i] = len(out)
-        out += [pad(rows[i], line) for line in lines[i]]
+        out += [encode.pad(rows[i], line) for line in lines[i]]
         end[i + n] = len(out)
-    out += [PAD * (rows[0]["max"] // 2)] * (len(rows) - len(out))
+    out += [encode.PAD * (rows[0]["max"] // 2)] * (len(rows) - len(out))
     writes = []
     for pos, first, stop, _, table in messages.spans(data, tables):
         extra = next(t[4] for t in tables if t[0] == table)
@@ -164,7 +152,7 @@ def text(tree):
             elif row["box"] == "compass":
                 new = compass(row)
             elif e["en"]:
-                new = pad(row, encode.fields(row, e["en"])[0])
+                new = encode.pad(row, encode.fields(row, e["en"])[0])
             else:
                 continue
             tree.write(bank, row["offset"], new, source(row), row["id"])
@@ -187,6 +175,8 @@ def movies(tree):
 def insert(stage):
     """Change the unpacked files in stage; return {file: [(offset, original, new, writer)]}."""
     tree = Tree(stage)
+    if problems := sites.check(tree.original):
+        raise SystemExit("\n".join(problems))
     tree.patch("exe", renderer_code(tree.original("exe")), "latin.asm")
     text(tree)
     pictures(tree)

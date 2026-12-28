@@ -3,13 +3,14 @@
 
 ; Name entry types two letters to a cell, ten in all. The buffer stays five cells at 800F5C2A, so saves and every
 ; screen that shows a name are unchanged. The cursor position at 80149E88 now counts letters.
+; Every replacement is listed in tools/sites.py; ", 0" fills what is left of the old code with nops.
 ; 80149C90: the grid, two bytes a key (letter, space). fp+10: the key under the cursor.
 
 SOUND equ 0x80016b84
 
 ; Renaming a save: copy its name, then count its letters.
 .org 0x80143cf4
-.area 0x80143dcc - 0x80143cf4
+.area 0x80143dcc - 0x80143cf4, 0
     lui t0,0x8011
     lh t1,-0x6260(t0)           ; save slot
     li t2,2352
@@ -67,7 +68,7 @@ backspace_done:
 
 ; BS key
 .org 0x80146028
-.area 0x8014607c - 0x80146028
+.area 0x8014607c - 0x80146028, 0
     lui ra,0x8014               ; return to 80146128
     j backspace
     ori ra,ra,0x6128
@@ -97,7 +98,7 @@ count_cell:
 
 ; A letter key
 .org 0x8014607c
-.area 0x80146128 - 0x8014607c
+.area 0x80146128 - 0x8014607c, 0
     lui t0,0x8015
     lw t1,-0x6178(t0)
     nop
@@ -144,7 +145,7 @@ count_next:
 
 ; Backspace button
 .org 0x801461a0
-.area 0x801461ec - 0x801461a0
+.area 0x801461ec - 0x801461a0, 0
     jal backspace
     nop
     j 0x801461ec
@@ -153,7 +154,7 @@ count_next:
 
 ; END on an empty name: the default name
 .org 0x8014624c
-.area 0x801462d4 - 0x8014624c
+.area 0x801462d4 - 0x8014624c, 0
     lui t3,0x8015
     addiu t3,t3,-0x62b8
     lui t4,0x800f

@@ -94,9 +94,12 @@ English of a message sits on its first row.
   there, and 1425_082e9 (three blank rows, table entry 61) is where the delete and copy questions are built. They keep
   their Japanese row count (`encode.buffers`; `tools/verify_build.py` checks it on the built disc). The talk pool is
   full (169 of 169), so an English message that runs longer has to be paid for by another.
-- **Rows needed:** talk 169 of 169, drums 508 of 510 (`batches.py check` prints them). The talk count takes the
-  all-blank message 1425_082e9 as one row instead of its three (**guess**: try it in the game at insertion). If it
-  needs all three, the rows of 07a67, 07aa9 and 07aca, which no table entry shows, can be given up.
+- **Rows needed:** talk 169 of 169, drums 508 of 510 (`batches.py check` prints them). The talk total includes all
+  three buffer rows of 1425_082e9.
+- **Full rows (verified: disassembly, 0x8014E89C in 1429 and 0x8001A228 in the EXE):** the printer moves to the next
+  row once the last cell is taken, and CR LF moves on again, so a full row before `[n]` leaves an empty one. Any code
+  past the last row, blank padding included, scrolls the box. `messages.screen` is that model; lint and the disc
+  check use it.
 
 ## Pointers (verified: word and lui/addiu scan)
 - `ptr` lists file offsets of direct 32-bit RAM pointer words. 1429 at 0x61994-0x61D1C has 160 pointers and

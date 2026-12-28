@@ -56,6 +56,29 @@ def columns(text):
     return n
 
 
+def screen(text, cols):
+    """The rows a box of cols half-width columns fills with a stored string, "\\n" for CR LF. The printers (1429
+    0x8014E89C, EXE 0x8001A228) move on when the last cell is taken, before they look at the next code, and CR LF
+    moves on again: after a full row it leaves an empty one. Padding takes rows too, and a code past the last row
+    scrolls the box, so pass the field as stored."""
+    rows, row = [], ""
+    for i, part in enumerate(text.split("\n")):
+        if i:
+            if columns(row) >= cols:
+                rows.append(row)
+                row = ""
+            rows.append(row)  # the row the CR LF is on
+            row = ""
+        for c in part:
+            if columns(row + c) > cols:
+                rows.append(row)
+                row = ""
+            row += c
+    if row or not rows:
+        rows.append(row)
+    return rows
+
+
 def mark():
     """Read the tables from the verified disc and tag the rows; safe to run again."""
     import extract
