@@ -2,7 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release v1.0 built and verified on 2026-12-29 (not published). All phases 0-9 pass.
+- **Phase:** 9, done. v1.0 published on 2026-12-29 (D14): https://github.com/mtlgames/fox-junction-en/releases/tag/v1.0
+  (tag on `1470952`; the public download was checked against the SHA-1 below). All phases 0-9 pass.
+- **Disk cleaned after the release** (`clean.py`): `build/`, most of `work/` and `tools/pcsx`, `tools/armips`,
+  `tools/xdelta3` are gone. Before the next change, restore the tools with `fetch_emu.py` (`pcsx`, `armips`,
+  `xdelta3`; `tools/bios` was kept), unpack the disc to `work/disc/` again and run `tools/marker.py`, or the pre-commit check fails. For just
+  the patched disc, apply `release/FoxJunction_EN_v1.0.xdelta` to the dump in `rom/`.
 - **Build:** `python -X utf8 tools/build.py` makes the English disc in `build/` (`tools/insert.py`: text, talk/drum
   tables, name grid, redrawn graphics, `tools/asm/name.asm` for 10-letter name entry, `tools/asm/battle.asm`,
   `tools/movie.py` + `tools/asm/movie.asm` for movie subtitles and English credits drawn at run time). RE notes:
@@ -43,7 +48,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - **Page screenshots:** `docs/screenshots/01-title.png`, `02-dialogue.png`, `03-play.png`, `04-menu.png` committed.
 - **Stress cases:** ten W as the name, typed, saved, read back and shown on the rename, copy and delete screens
   (`stress_name`) and in both rankings (`stress_ranking`).
-- **Next:** ready for owner review/playtest and manual publishing (`gh release create` was not run, per D6).
+- **Next:** player bug reports (`gh issue list --label bug`); nothing else is planned.
 - **Optional wording** (review Minors, not done): 1425_074dc "Cage! You gotta find them both!", 1425_07f8f / 080fa.
 - **Note:** `tools/routes/boot.txt` ends on the intro scroll, not the main menu; it is only a smoke check. Use the
   `main_menu` scene to reach the menu. The `card_5e...` cases put every memory-card message into one prompt, so the
