@@ -18,8 +18,11 @@ Stone or noise packs badly; a patch that repeats the 16 rows beside it packs to 
 per credit card. `--check` does it in memory (part of `tools/check.py`). Nothing with the game's art in it is committed.
 All eight pictures and 45 cards were looked at zoomed in, offline. Not yet seen in the game: that is phase 7.
 - The title's katakana ribbon only spells the English logo above it, so its ornament closes into a plain bar.
-- The sound-test labels keep the original's blank alternate lines and stay inside the old labels' widths; the widths
-  the code draws were not traced.
+- The sound-test labels keep the original's blank alternate lines and stay inside the old labels' widths. **Never shown
+  in the game, not seen on screen**: the sound test is a leftover at `0x8014149c` of overlay 1424, no `jal` or pointer
+  leads to it (the karaoke choice calls `0x80141a4c`), and forcing the call gives a black screen on the original disc
+  too. Checked offline against its sprite table (u, v, w, h at 1424:0x6cc): it draws 0,0 208x38 ("Choose a song") and
+  0,80 214x32 ("Play", "Stop"), and the labels are inside; nothing draws "Playing".
 - Credits: frame numbers per card are in `credits.tsv`. Every card lies on the same wall (frame 1702 is empty), shown
   whole between start and end; between cards the picture changes in vertical strips, which phase 7 must rebuild.
 - Movie subtitles: `script/fmv.tsv`, seconds from the start of each movie, two lines of 40 at most. The Japanese was

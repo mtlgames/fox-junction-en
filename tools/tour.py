@@ -40,6 +40,8 @@ TAGS = {"exe": 0xE0000000, "1425": 0x25000000, "1429": 0x29000000}  # as in tour
 
 # how a case's shots go on its sheets (sheet.py options)
 FULL = ["--div", "1", "--cols", "4", "--max", "12"]
+LARGE = ["--div", "1", "--cols", "2", "--max", "4"]
+STATUS = ["--crop", "28,22,264,194", "--zoom", "2", "--cols", "2", "--max", "6"]
 TALK = ["--crop", "24,154,272,60", "--zoom", "2", "--cols", "2", "--max", "20"]
 WINDOW = ["--crop", "20,62,280,34", "--zoom", "2", "--cols", "2", "--max", "28"]
 DRUM = ["--crop", "40,160,240,48", "--zoom", "2", "--cols", "3", "--max", "33"]
@@ -204,6 +206,7 @@ STAGE_CASES = {
     # signboard town: taps of 6 frames, 6 apart, walk Cage to the redrawn signs
     "signs_1": steps("area_06", "up:6 " * 150 + "right:6 shot:motion right:6 right:6 shot:beta right:6 right:6 right:6 "
                      "shot:kaiju right:6 right:6 shot:all", 1500),
+    "signs_3": steps("area_06", "up:6 " * 162 + "right:6 " * 5 + "shot:motion right:6 shot:whole", 1500),
     "signs_2": steps("area_06", "up:6 " * 176 + "right:6 " * 6 + "up:6 " * 30 + "shot:gallery right:6 right:6 shot:near",
                      1500),
     "run_down": steps("status_screen", "w16:80091858:0 right:60 shot:palmata right:60 right:60 shot:drum left:60 inv:11 "
@@ -227,14 +230,21 @@ STAGE_CASES = {
     "card_part2": steps("card_part2", "every:30:12", 700),
     "card_trial": steps("card_trial", "every:30:12", 700),
 }
-AREAS = {f"area_{i:02d}": steps(f"area_{i:02d}", "shot:a start:90 select:90 shot:map", 1500) for i in range(1, 14)}
+AREAS = {f"area_{i:02d}": steps(f"area_{i:02d}", "shot:a start:200 select:200 shot:map", 1500) for i in range(1, 14)}
 
 
 def cases():
     talk = {f"talk_{n + 1}": case("main_menu", "talk", TALK, FROM=a, TO=a + 13)
             for n, a in enumerate(range(0, 70, 14))}
-    return {**talk, **message_cases(), **drum_cases(), **MENU_CASES, **STAGE_CASES, **AREAS, **card_message_cases(),
-            **movie_cases()}
+    out = {**talk, **message_cases(), **drum_cases(), **MENU_CASES, **STAGE_CASES, **AREAS, **card_message_cases(),
+           **movie_cases()}
+    for name, c in out.items():  # small or dim text: fewer tiles on a sheet, the status screen without its frame
+        if c["sheet"] is FULL and (c["scene"] == "status_screen" or name in ("destination", "status")):
+            c["sheet"] = STATUS
+        elif c["sheet"] is FULL and name.startswith(("bad_card", "card_copy", "card_rename", "name_", "stress", "signs",
+                                                     "options_", "trap_lost", "area_")):
+            c["sheet"] = LARGE
+    return out
 
 
 def strings():

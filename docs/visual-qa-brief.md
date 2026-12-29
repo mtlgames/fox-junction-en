@@ -47,6 +47,12 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - a drum or talk message continues over several tiles, two or three rows each: a tile may end mid-sentence when the next
   one goes on (small arrows above and below the box mark more text); the drum portraits' scan lines are the original's;
 - letters sit two to a 16-pixel cell, so a name with an odd number of letters has a double space before " gained!";
+- sheets named `card_5e...`: the tour puts each message into one and the same prompt, so the red arrow stays where that
+  prompt's answer is and can sit on "Yes" or はい; the original's sheet has the same overlap. In real prompts
+  (`save_prompt`, `bad_card_*3`) the arrow must stand clear of the word;
+- a subtitle may end with a comma or dash and go on in the next one: it follows the voice;
+- a last line of two words, and one word alone where the line above has only two words or the word needs the row;
+- symbols on the name-entry keyboard are 8 pixels wide like the letters: check that each is there and whole;
 - wide thin digits (ranking times and levels, file numbers, play time, block counts, goal coordinates, clear count) are the
   original's own full-width numerals beside the English font;
 - "Strode" is Cage's family name and the default name of a save file; default ranking names are the original's;

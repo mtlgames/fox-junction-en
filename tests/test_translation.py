@@ -21,6 +21,8 @@ def table(name):
 def test_wrap_breaks_between_words_and_at_codes():
     assert messages.wrap("one two three", 7) == ["one two", "three"]
     assert messages.wrap("one[n]two", 26) == ["one", "two"]
+    assert messages.wrap("one two three four", 13) == ["one two", "three four"]  # no word alone on the last row
+    assert messages.wrap("one two abcdefgh", 8) == ["one two", "abcdefgh"]  # unless it needs the row
     assert messages.columns("a：b") == 5  # a fullwidth character starts on an even column
 
 

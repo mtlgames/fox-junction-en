@@ -1700,7 +1700,7 @@
   "ptr": [],
   "box": "description",
   "jp": "　　無敵状態になった！　　　　　　　　　　　　　　　",
-  "en": "  You're invincible!",
+  "en": "    You're invincible!",
   "status": "done",
   "notes": ""
  },
@@ -1788,7 +1788,7 @@
   "ptr": [],
   "box": "description",
   "jp": "　　さびがなおった！　　　　　　　　　　　　　　　　",
-  "en": "  The rust is gone!",
+  "en": "    The rust is gone!",
   "status": "done",
   "notes": ""
  },

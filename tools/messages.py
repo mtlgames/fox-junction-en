@@ -35,16 +35,22 @@ def spans(data, tables):
 
 def wrap(text, cols):
     """Rows of at most cols half-width columns. [n] forces a break; fullwidth characters take two columns and must
-    start on an even one (one cell holds two letters)."""
+    start on an even one (one cell holds two letters). A last row of one word takes another from the row above, if
+    that leaves two there."""
     rows = []
     for part in text.split("[n]"):
         line, *words = part.split(" ")
+        first = len(rows)
         for word in words:
             if line.strip() and columns(f"{line} {word}") > cols:
                 rows.append(line)
                 line = word
             else:
                 line += f" {word}"
+        if len(rows) > first and line and " " not in line and len(rows[-1].split()) > 2:
+            above, word = rows[-1].rsplit(" ", 1)
+            if word and columns(f"{word} {line}") <= cols:
+                rows[-1], line = above, f"{word} {line}"
         rows.append(line)
     return rows
 
