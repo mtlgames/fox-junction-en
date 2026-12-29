@@ -25,4 +25,10 @@ One line each: the skill reference file it belongs in, then the fact.
 - translation.md §Review: lines fixed after a batch review were never read for accuracy again (118 of 909 here); compare the reviewed English (`pairs` .hashes) with the shipped English, as `tools/review.py check` does.
 - translation.md: a message the game draws over keeps its blank rows, so count the rows the build will insert, not the rows the English wraps to.
 - pipeline.md §Extract: blank rows at the end of a message can be run-time buffers (here the file-screen and delete/copy questions). Dropping them passed every text check and hid those prompts; only playing the screen next to the original showed it.
+- graphics.md §Survey: render every palette of a picture, not just the first. A poster in Japanese was unreadable in palette 0 and passed the survey, and a sign redrawn in palette 0 came out in wrong colours in the game.
+- graphics.md §Survey: walk through the areas whose textures hold signs; the walk found the poster that contact sheets had missed.
+- emulator-qa.md §Hooks: PCSX-Redux with -debugger kills a Lua coroutine that yields from a JIT-compiled loop ("cannot resume dead coroutine"); `jit.off()` at the top of the script fixes it.
+- emulator-qa.md §Hooks: a code hook in an overlay is lost when the overlay is loaded again; put it back whenever its site holds the original instruction.
+- emulator-qa.md §Text coverage: print calls carry their own row count; a string that wraps in English can lose its second row in one caller and not in another, so show a message from every place that prints it.
+- SKILL.md §Ground rules: stopping a tour script leaves its emu.py children running with the disc image open; stop the whole process tree by PID before building.
 - pipeline.md §Checks: a yes/no test must simulate the printer's cell wrap; joining wrapped lines and `rstrip()` silently dropped an explicit blank row.

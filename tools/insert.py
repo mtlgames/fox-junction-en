@@ -5,6 +5,7 @@ their tables rewritten, the compass lookup table, the name-entry grid, the paire
 pictures from gfx.py and the movie player. Every write checks that the bytes it replaces are the original's where the
 caller knows them, and is logged with the clean original's bytes for romdiff (insert() returns the log)."""
 import struct
+import unicodedata
 
 import assemble
 import batches
@@ -80,6 +81,10 @@ def name_entry_code(entry):
     return assemble.assemble("name.asm", "1425.bin", entry)
 
 
+def drum_code(entry):
+    return assemble.assemble("battle.asm", "1429.bin", entry)
+
+
 def source(row):
     return row["jp"].replace("[n]", "\r\n").encode("cp932")
 
@@ -123,7 +128,23 @@ def layout(rows, entries, tables, data):
 
 
 def compass(row):
-    return b"".join(latin.pair(COMPASS[c]) for c in row["jp"])
+    """Two cells a direction, copied together: " N" + "E " reads as NE. English says north or south first."""
+    out = b""
+    for a, b in zip(row["jp"][::2], row["jp"][1::2]):
+        a, b = sorted((COMPASS[a], COMPASS[b]), key=" NSEW".index)
+        out += latin.pair(f" {a}") + latin.pair(f"{b} ")
+    return out
+
+
+def letters(row):
+    """The bytes of a lookup row the build draws in its own letters, None for every other row."""
+    if row["box"] == "compass":
+        return compass(row)
+    if row["box"] == "name_grid":
+        return name_grid()
+    if row["box"] == "part_suffix":  # the body type and level put into "Body type %s  Level %s"
+        return latin.pair(unicodedata.normalize("NFKC", row["jp"]))
+    return None
 
 
 def name_grid():
@@ -147,10 +168,8 @@ def text(tree):
             row = e["_row"]
             if row["id"] in pooled:
                 continue
-            if row["box"] == "name_grid":
-                new = name_grid()
-            elif row["box"] == "compass":
-                new = compass(row)
+            if new := letters(row):
+                pass
             elif e["en"]:
                 new = encode.pad(row, encode.fields(row, e["en"])[0])
             else:
@@ -181,6 +200,7 @@ def insert(stage):
     text(tree)
     pictures(tree)
     tree.patch("1425", name_entry_code(tree.original("1425")), "name.asm")
+    tree.patch("1429", drum_code(tree.original("1429")), "battle.asm")
     movies(tree)
     tree.save()
     return tree.writes

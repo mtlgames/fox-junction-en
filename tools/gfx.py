@@ -67,9 +67,14 @@ class Picture:
             raw = np.stack([raw & 15, raw >> 4], axis=1)
         self.old = raw.reshape(t["h"], -1)
         self.new = self.old.copy()
-        clut = np.frombuffer(t["clut"], "<u2")[:1 << self.bits].astype(np.int32)
-        self.palette = np.stack([(clut & 31) << 3, (clut >> 5 & 31) << 3, (clut >> 10 & 31) << 3], axis=1)
+        clut = np.frombuffer(t["clut"], "<u2").astype(np.int32)
+        self.colours = np.stack([(clut & 31) << 3, (clut >> 5 & 31) << 3, (clut >> 10 & 31) << 3], axis=1)
+        self.use(0)
         self.rects = []
+
+    def use(self, n):
+        """Draw in palette n: the parts of a texture page can each have their own."""
+        self.palette = self.colours[n << self.bits:(n + 1) << self.bits]
 
     def rgb(self, pixels):
         return self.palette[pixels].astype(np.uint8)
@@ -165,6 +170,7 @@ def sound(p, rows):
 
 def wall_sign(p, rows):
     """Painted on the stone wall of signboard town: patch the wall from below the sign, then paint."""
+    p.use(4)
     x, y, w, h = 86, 201, 148, 31
     part = p.rect(x, y, w, h)
     part[:] = p.old[y + h + (np.arange(h) - h) % 16, x:x + w]  # the 16 rows below, repeated: copies pack to nothing
@@ -176,12 +182,13 @@ def wall_sign(p, rows):
     at = x + (w - mask.width) // 2, y + (h - mask.height) // 2
     shadow = Image.new("L", mask.size)
     shadow.paste(mask, (1, 1))
-    p.blend(ImageChops.lighter(shadow, Image.new("L", mask.size)), *at, (70, 16, 16))
+    p.blend(shadow, *at, p.palette[p.palette.sum(axis=1)[1:].argmin() + 1])  # the darkest but colour 0
     p.blend(mask, *at, colour)
 
 
 def gallery(p, rows):
-    """The shooting-gallery target: two lines of white lettering with a dark edge, over the target's own pattern."""
+    """The shooting-gallery target: two lines of pale stone lettering with a dark edge, over the target's own pattern."""
+    p.use(1)
     x, y, w, h = 64, 99, 64, 29
     part = p.rect(x, y, w, h)
     part[:] = p.old[y - 32:y - 32 + h, x:x + w]
@@ -191,8 +198,25 @@ def gallery(p, rows):
         box = mask.getbbox()
         layer.paste(mask.crop((0, box[1], mask.width, box[3])), ((w - mask.width) // 2, 3 + i * 13))
     edge = layer.filter(ImageFilter.MaxFilter(3))
-    p.blend(edge, x, y, (0, 0, 0))
-    p.blend(layer, x, y, (240, 240, 232))
+    p.blend(edge, x, y, p.palette[14], range(1, 16))  # colour 0 is a bright blue nothing here uses
+    p.blend(layer, x, y, p.palette[15], range(1, 16))
+
+
+def poster(p, rows):
+    """The monster poster in signboard town: its title runs down the right side, one letter a line."""
+    p.use(10)
+    x, y, w, h = 170, 195, 18, 53
+    part = p.rect(x, y, w, h)
+    part[:, 4:] = p.old[248 + np.arange(h) % 2, x + 4:x + w]  # the two bare rows under the title
+    part[:, :4] = part[:, 4:8]
+    layer = Image.new("L", (w, h))
+    letters = rows["gx11"]["en"].upper()
+    for i, letter in enumerate(letters):
+        mask = ink(letter, f"{CRIMSON}Bold", 56)
+        mask = mask.crop(mask.getbbox())
+        mask = mask.resize((round(mask.width * 13 / 40), 9), Image.Resampling.BOX)
+        layer.paste(mask, ((w - mask.width) // 2, i * (h - 9) // (len(letters) - 1)))
+    p.blend(layer.point(lambda v: min(255, v * 3 // 2)), x, y, p.palette[2])
 
 
 # name: (bank as in extract.original(): "exe" or a DATAFILE entry number, offset, drawing)
@@ -205,6 +229,7 @@ IMAGES = {
     "sound_test": ("1408", 0x0, sound),
     "sign_wall": ("627", 0x7218, wall_sign),
     "sign_gallery": ("627", 0xED10, gallery),
+    "sign_poster": ("627", 0x18, poster),
 }
 
 

@@ -40,6 +40,8 @@ def font():
             stretch = "000112234456"
         elif chr(code) == "j":
             stretch = "001223334456"
+        elif chr(code) in ",;":  # the tail hangs below the line, or it reads as a period
+            stretch = "001123445556"
         else:
             stretch = "0012234456"
         out.extend((rows[int(i)] << 1 for i in stretch))

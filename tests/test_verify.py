@@ -86,6 +86,7 @@ def test_every_omitted_resource_fails(disc):
     assert any("compass" in p for p in v.check_resources(old, broken))
     for label, which, make in (("paired-letter", "exe", insert.renderer_code),
                                ("name entry", "1425", insert.name_entry_code),
+                               ("drum code", "1429", insert.drum_code),
                                ("movie player", "1431", movie.code)):
         a, b = max(make(v.bank(old, which))[1], key=lambda r: r[1] - r[0])
         assert any(p.startswith(label) for p in v.check_resources(old, reverted(old, new, which, a, b)))

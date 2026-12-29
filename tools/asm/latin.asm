@@ -48,6 +48,12 @@ letters:
     .incbin "latin.bin"
 .endarea
 
+; The stage's message window and the memory-card box thicken every glyph by a pixel to the right. The letters have
+; two-pixel stems already, and their gaps (m, w) would close: leave glyphs as they are.
+.org 0x800195d0
+    jr ra
+    nop
+
 ; The EXE typewriter and standalone cell printer enter here.
 .org 0x80055120
     j lookup

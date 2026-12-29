@@ -1,0 +1,24 @@
+# id	why tools/tour.py's text log never has it (textcover.py --waive)
+1425_07a67	unused in the original: no entry of the talk table points at it
+1425_07aa9	unused in the original: no entry of the talk table points at it
+1425_07aca	unused in the original: no entry of the talk table points at it
+1425_08930	default name, copied into the save before it is drawn: "Strode" on the save_prompt and card_* sheets
+1425_0898c	second heading of the ranking page, drawn by the same call as the first: ranking_level sheet
+1425_089ac	column headings of the ranking page, drawn by the same call as the title: ranking_time sheet
+1425_089cc	column headings of the ranking page, drawn by the same call as the title: ranking_level sheet
+1429_61d20	copied into the message window by another routine: demo_notyet sheet
+1429_61d2c	copied into the message window by another routine: demo_end sheet
+1429_62794	copied to a buffer that the numbers go into: destination sheet
+1429_627cc	copied to a buffer that the numbers go into: destination sheet
+1429_5cfb1	unused in the original: no code address, and none of the 42 items shows it when used (uses_*, cures_*)
+1429_5cfe6	unused in the original: no code address, and none of the 42 items shows it when used (uses_*, cures_*)
+exe_5e360	default ranking name, copied into the ranking table at boot: ranking_level sheet
+exe_5e36c	default ranking name, copied into the ranking table at boot: ranking_level sheet
+exe_5e378	default ranking name, copied into the ranking table at boot: ranking_level sheet
+exe_5e384	default ranking name, copied into the ranking table at boot: ranking_level sheet
+exe_5e390	default ranking name, copied into the ranking table at boot: ranking_level sheet
+exe_5e39c	default ranking name, copied into the ranking table at boot: ranking_time sheet
+exe_5e3a8	default ranking name, copied into the ranking table at boot: ranking_time sheet
+exe_5e3b4	default ranking name, copied into the ranking table at boot: ranking_time sheet
+exe_5e3c0	default ranking name, copied into the ranking table at boot: ranking_time sheet
+exe_5e3cc	default ranking name, copied into the ranking table at boot: ranking_time sheet

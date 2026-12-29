@@ -109,8 +109,8 @@ def allowed_ranges(old):
     rows = gfx.table("intro.tsv")
     for name, (which, off, _) in gfx.IMAGES.items():
         span(which, off, off + len(gfx.draw(name, bank(old, which), rows)[1]))
-    # name entry (tools/asm/name.asm), the movie player (tools/asm/movie.asm) and the player's data
-    for which in ("1425", str(movie.ENTRY)):
+    # name entry (tools/asm/name.asm), drum codes (battle.asm), the movie player (movie.asm) and the player's data
+    for which in ("1425", "1429", str(movie.ENTRY)):
         for a, b in sites.offsets(which):
             span(which, a, b)
     span(str(movie.ENTRY), movie.BASE - OVERLAY_RAM, movie.LIMIT - OVERLAY_RAM)
@@ -209,14 +209,14 @@ def check_resources(old, new):
             problems.append(f"picture {name} is not on the disc")
     for stem, (script_rows, _) in insert.script().items():
         for row in script_rows:
-            if row["box"] not in ("compass", "name_grid"):
+            if not (want := insert.letters(row)):
                 continue
-            want = insert.compass(row) if row["box"] == "compass" else insert.name_grid()
             if bank(new, stem.split("_")[0])[row["offset"]:row["offset"] + len(want)] != want:
                 problems.append(f"{row['id']}: the {row['box']} letters are not on the disc")
     player = str(movie.ENTRY)
     for label, which, make in (("paired-letter renderer", "exe", insert.renderer_code),
-                               ("name entry", "1425", insert.name_entry_code), ("movie player", player, movie.code)):
+                               ("name entry", "1425", insert.name_entry_code),
+                               ("drum code", "1429", insert.drum_code), ("movie player", player, movie.code)):
         want, runs = make(bank(old, which))
         got = bank(new, which)
         missing = [a for a, b in runs if got[a:b] != want[a:b]]

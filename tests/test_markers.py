@@ -60,6 +60,7 @@ def test_widths(tmp_path):
         key, group, jp, en = s.split("\t")
         assert jp and max(map(len, en.split("\\n"))) <= limits[group], key
         used.add(group)
-    assert used == set(limits)
+    # letters the English build puts into other lines; the marker build leaves them in Japanese
+    assert used == set(limits) - {"part_code", "part_suffix"}
     with pytest.raises(ValueError):
         widths.pages("x" * 53, 26, 2)

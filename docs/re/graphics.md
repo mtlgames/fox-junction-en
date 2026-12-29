@@ -41,8 +41,13 @@ missed: none has shown up on screen or in VRAM.
 | Intro scroll over the music box | entry 1426 at 0x13B8; 832x512, 4bpp | the whole monologue | redraw |
 | Title screen | entry 1427 at 0x0; 640x509, 8bpp | ribbon フォックスジャンクション under the English logo | redraw (D5: the logo is already English; the katakana ribbon is the only Japanese) |
 | Sound test / music player | entry 1408 at 0x0; 320x248, 8bpp | 選曲できます, 演奏中, 再生○, 停止× | redraw |
-| Stage signboards (signboard town) | entry 627 (two 256x256 and one more texture page) | 動画的広告, 射的 | redraw |
+| Stage signboards (signboard town, area type 6) | entry 627: 0x7218 (palette 4), 0xED10 (palette 1), 0x18 (palette 10) | 動画的広告, 射的, 大怪獣 | redraw |
 | Ending credits movie | `TIM.PAK` sectors 41930-87094, 320x240, 3011 frames | every role and name | English credits (D3): burn into the video, or draw over it |
+
+Phase 8 found the third signboard (大怪獣) by walking through the town: the survey sheets showed every picture in its
+first palette only, and 84 of the 212 have more. All 84 were looked at again with each tile in its best palette: nothing
+else to redraw (the marks on the boss texture in entry 1399 are scribbles). The signs are drawn in the palette the game
+uses for them (`Picture.use`); in palette 0 the shooting gallery came out with bright blue pixels.
 
 Already English, no work: HUD (1406, 1407, 1416), results screen (1432), TRIPS logo (1428), DIRECTION/NSEW tiles,
 START/GOAL, robot-part status tags, `PUSH START`. The katakana fonts in 1406 and 1416 are glyph sheets: find what they

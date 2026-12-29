@@ -10,7 +10,8 @@ import messages
 import widths
 
 PAD = "　".encode("cp932")
-NUL_PADDED = {"memory_card"}  # NUL-terminated messages: trailing spaces would run past the box
+# NUL-terminated messages: trailing spaces would run past the box, or stand between a name and " gained!"
+NUL_PADDED = {"memory_card", "battle"}
 ANSWERS = re.compile(r"(?:\[n\])?　+はい　+いいえ$")
 CURSOR = re.compile(r"＄[１２]?|＠")  # cursor spots and numbered variables: filled in by position, so the order is fixed
 CONTROL = re.compile(rf"(%s|\[n\]|{CURSOR.pattern})")

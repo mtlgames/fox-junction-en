@@ -35,8 +35,32 @@ Verified by `scene_states.py regen tools/debug/scenes.tsv` (every scene cold-boo
 - The viewer points one call site at a 3-instruction trampoline that loads `0x801d3800` into a0. `%s` is shown as a
   fullwidth asterisk. A new box is one more entry in `BOXES` in `tools/debug/warp.lua`.
 
+## QA tour
+`tools/tour.py` runs `tools/debug/tour.lua` after `warp.lua` in one cold boot per case, on the English build and the
+original disc (the addresses are the same). In a stage it replaces the main loop's yield (`jal 0x80015fc0` at
+`0x80180538`) with a stub that first calls any routine of the game with up to four arguments.
+
+| Address (1429) | What |
+|---|---|
+| `0x801a2dac` | table of 227 message pointers; `0x8012b288` is the printer's read pointer |
+| `0x80195854(i)` | pickup: message i+4, then " gained!" (1-42 items, 64-115 parts; 0 = can't carry more) |
+| `0x801720c4(i)` | trap message 0-18 (16, 17: a lost item, its number in `0x801183a2`) |
+| `0x8019a780(ptr)` | any string in the message window |
+| `0x80198810(kind, n)` | "Drum No. J05 gained!"; the number is made in code (three copies, `tools/asm/battle.asm`) |
+| `0x80198fcc(0 or 1, x, y, n)` | writes the information drums' distance or heading text to `0x800918e4` / `0x80091924` |
+| `0x8014e6a4`, `0x8014ece4`, `0x8014f39c` | warp, go up, save-and-warp questions (the last: `0x8012bd08` not 0) |
+| `0x8018d9e8(0 or 1)` | demo end, "Not yet!" (left over from a demo; no caller seen in the retail flow) |
+| `0x80091872`, `0x8009189a` | inventory: 40 item ids, count. Ids: 1-42 items, 73-90 materials, 91-115 weapons |
+| `0x8009189e` | three Palmata bodies (halfwords, 0-8, -1 none) |
+| `0x800918aa` / `b6` / `c2` / `ce` / `da` / `dc` | drums owned, one bit each: J.B. 59, Li-Li 21, Silka 19, info 4, key 4, recipes 9 |
+| `0x801b14e8` / `ec` / `f0` / `0x801b149c` | status screen: menu level, category, top row of the drum text, page |
+| `0x80149e9c`, `0x80149ecc` (1425) | Tiz's line id and top row; her box is drawn again from both every frame |
+| `0x80092172` + 2352 a slot | area shown for a save file |
+
+- EXE `0x800195d0` thickens glyphs in the message window and the memory-card box; the build turns it off
+  (`tools/asm/latin.asm`), or m and w close up.
+- `tools/cards.py` makes a full and an unformatted memory card for the prompts about them.
+
 ## Not covered
-- In-stage screens beyond the status screen and its bank page (build/assembly, shops, item descriptions, message
-  drum, battle messages): reach them from `trial_stage`/`story_stage` with button routes when their text is worked on.
 - The results screen overlay 1432 (**guess**: shown after a trial record).
 - No save editor: the memory-card scenes make their own save by entering a name.

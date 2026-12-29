@@ -127,7 +127,7 @@
   "ptr": [],
   "box": "ranking_format",
   "jp": "総クリア回数%s%s%s",
-  "en": "Total clears%s%s%s",
+  "en": "Clear count %s%s%s",
   "status": "done",
   "notes": ""
  },
