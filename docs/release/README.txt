@@ -35,7 +35,7 @@ Use xdelta3 (https://github.com/jmacd/xdelta/releases) or Delta Patcher
 (https://github.com/marco-calautti/DeltaPatcher) against your clean Japanese
 .bin image:
 
-  xdelta3 -d -B 617646960 -s "Fox Junction (Japan).bin" FoxJunction_EN_v{VERSION}.xdelta foxjunction_en.bin
+  xdelta3 -d -s "Fox Junction (Japan).bin" FoxJunction_EN_v{VERSION}.xdelta foxjunction_en.bin
 
 Then create a .cue file beside foxjunction_en.bin with these three lines:
 

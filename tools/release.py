@@ -147,9 +147,12 @@ def make_patch(scripts, orig, built, out):
         # -W, -I: one big target window and no cap on matches, or blocks the original holds elsewhere go in the patch and
         # patchaudit.py refuses it. -C (coarser index) halves the memory of a disc: 2.6 GB instead of 5.6 GB for 547 MB.
         # -A=: no header, which otherwise names both files with their full local path, user name included
-        size = max(orig.stat().st_size, 1 << 20)
-        cmd = [xdelta(), "-f", "-e", "-9", "-A=", "-B", str(size), "-W", str(min(size, 1 << 26)), "-I", "0",
-               *(["-C", "16,8,4,128,16,64,128"] if size > 400 << 20 else []), "-s", str(orig), str(built), str(out)]
+        # In-place disc rebuild (all 262,605 sectors keep their LBA): a 64 MiB source window builds a 0.2 MB patch in
+        # ~8 s and applies with stock xdelta3/Delta Patcher without exceeding RAM (-B 617 MB rounds up to a 1 GiB
+        # window and OOMs on 16 GB shared hosts). -A=: no header (avoids leaking local paths).
+        buf = min(max(orig.stat().st_size, 1 << 20), 1 << 26)
+        cmd = [xdelta(), "-f", "-e", "-9", "-A=", "-B", str(buf), "-W", str(min(buf, 1 << 24)), "-I", "0",
+               "-s", str(orig), str(built), str(out)]
     return subprocess.run(cmd, cwd=ROOT).returncode and "patch tool failed"
 
 
@@ -160,7 +163,8 @@ def reapply(scripts, orig, built, patch):
         if patch.suffix == ".bps":
             cmd = PY + [f"{scripts}/bps.py", "apply", str(clean), str(patch), str(out)]
         else:
-            cmd = [xdelta(), "-f", "-d", "-B", str(max(clean.stat().st_size, 1 << 20)), "-s", str(clean), str(patch), str(out)]
+            buf = min(max(clean.stat().st_size, 1 << 20), 1 << 26)
+            cmd = [xdelta(), "-f", "-d", "-B", str(buf), "-s", str(clean), str(patch), str(out)]
         if subprocess.run(cmd, cwd=ROOT).returncode:
             return "applying the patch failed"
         if not filecmp.cmp(out, ROOT / built, shallow=False):

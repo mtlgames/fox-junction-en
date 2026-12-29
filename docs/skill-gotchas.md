@@ -34,3 +34,4 @@ One line each: the skill reference file it belongs in, then the fact.
 - pipeline.md §Checks: a yes/no test must simulate the printer's cell wrap; joining wrapped lines and `rstrip()` silently dropped an explicit blank row.
 - emulator-qa.md §Visual QA: reviewers pass a sheet whose shot missed its screen (a menu instead of the delete prompt); list named shots that are blank or equal to another shot of their case, and look at the last shots of long routes yourself.
 - emulator-qa.md §Visual QA: codex reports 320x240 frames at 1:1 as "unreadable at sheet scale"; make sheets of full screens with --zoom 2 --cols 2 --max 2 from the start.
+- pipeline.md §Release: xdelta3 rounds `-B <617 MB>` up to a 1 GiB source window/blksize, which silently exits 1 (OOM) on 16 GB shared hosts; for in-place disc rebuilds (no moved files), capping `-B` at 64 MiB (`-W 16 MiB -I 0`) finishes in ~8 s, produces a 0.2 MB clean patch, and applies with stock xdelta3/Delta Patcher without `-B`.
