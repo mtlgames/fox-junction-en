@@ -50,6 +50,8 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - sheets named `card_5e...`: the tour puts each message into one and the same prompt, so the red arrow stays where that
   prompt's answer is and can sit on "Yes" or はい; the original's sheet has the same overlap. In real prompts
   (`save_prompt`, `bad_card_*3`) the arrow must stand clear of the word;
+- a screen or string a sheet does not show: each sheet tours one thing and `textcover.py` checks that every string is
+  shown somewhere. Report only what is wrong in the tiles;
 - a subtitle may end with a comma or dash and go on in the next one: it follows the voice;
 - a last line of two words, and one word alone where the line above has only two words or the word needs the row;
 - symbols on the name-entry keyboard are 8 pixels wide like the letters: check that each is there and whole;

@@ -40,7 +40,7 @@ TAGS = {"exe": 0xE0000000, "1425": 0x25000000, "1429": 0x29000000}  # as in tour
 
 # how a case's shots go on its sheets (sheet.py options)
 FULL = ["--div", "1", "--cols", "4", "--max", "12"]
-LARGE = ["--div", "1", "--cols", "2", "--max", "4"]
+LARGE = ["--zoom", "2", "--cols", "2", "--max", "2"]
 STATUS = ["--crop", "28,22,264,194", "--zoom", "2", "--cols", "2", "--max", "6"]
 TALK = ["--crop", "24,154,272,60", "--zoom", "2", "--cols", "2", "--max", "20"]
 WINDOW = ["--crop", "20,62,280,34", "--zoom", "2", "--cols", "2", "--max", "28"]
@@ -143,6 +143,9 @@ MENU_CASES = {
            ("save_prompt", 3000, "wait:200 shot:a circle:120 shot:b circle:120 shot:c")), 1)},
     "menu_sound": steps("sound", "shot:a down:40 shot:b right:40 shot:c circle:60 shot:d", 1950),
     "ranking_time": steps("ranking_time", "shot:a down:60 shot:b", 1950),
+    "stress_ranking": steps("ranking_time", " ".join(  # ten W in every row: the EXE's defaults, before they are copied
+        f"w32:{at + 12 * i:x}:57575757 w32:{at + 12 * i + 4:x}:57575757 w16:{at + 12 * i + 8:x}:5757"
+        for at in (0x8006DB9C, 0x8006DB60) for i in range(5)) + " wait:1460 shot:time right:90 shot:level", 500),
     "ranking_level": steps("ranking_level", "shot:a down:60 shot:b", 2350),
     "name_entry": steps("name_entry", "shot:a circle:30 right:30 circle:30 down:30 circle:30 shot:b cross:30 shot:c "
                         "start:40 shot:d circle:90 shot:e", 2050),
@@ -159,8 +162,8 @@ MENU_CASES = {
     "stress_name": steps("card_rename", "wait:100 circle:90 " + "cross:14 " * 6 + "down:20 " + "right:20 " * 7
                          + "circle:14 " * 10 + "wait:20 shot:typed start:40 circle:90 shot:confirm circle:120 wait:600 "
                          "down:40 circle:300 circle:120 shot:list cross:90 down:40 circle:120 shot:copy circle:90 "
-                         "circle:90 shot:copy_ask cross:60 cross:60 down:40 circle:120 shot:delete circle:90 "
-                         "shot:delete_ask", 9500),
+                         "circle:90 shot:copy_ask cross:90 down:40 circle:700 down:40 down:40 circle:300 "
+                         "shot:delete circle:90 shot:delete_ask", 9500),
     "card_copy": steps("card_copy", "shot:a circle:90 shot:b down:40 circle:90 shot:c circle:90 shot:d circle:200 "
                        "shot:e wait:300 shot:f", 9600),
     "card_delete": steps("card_delete", "shot:a circle:90 shot:b circle:120 shot:c circle:200 shot:d wait:300 shot:e",
@@ -204,8 +207,7 @@ STAGE_CASES = {
     "only_one": steps("status_screen", "w16:80091966:18 right:60 right:60 inv:18 circle:60 circle:60 circle:60 circle:60 "
                       "shot:one"),
     # signboard town: taps of 6 frames, 6 apart, walk Cage to the redrawn signs
-    "signs_1": steps("area_06", "up:6 " * 150 + "right:6 shot:motion right:6 right:6 shot:beta right:6 right:6 right:6 "
-                     "shot:kaiju right:6 right:6 shot:all", 1500),
+    "signs_1": steps("area_06", "up:6 " * 150 + "right:6 " * 6 + "shot:kaiju right:6 right:6 shot:all", 1500),
     "signs_3": steps("area_06", "up:6 " * 162 + "right:6 " * 5 + "shot:motion right:6 shot:whole", 1500),
     "signs_2": steps("area_06", "up:6 " * 176 + "right:6 " * 6 + "up:6 " * 30 + "shot:gallery right:6 right:6 shot:near",
                      1500),
@@ -242,7 +244,7 @@ def cases():
         if c["sheet"] is FULL and (c["scene"] == "status_screen" or name in ("destination", "status")):
             c["sheet"] = STATUS
         elif c["sheet"] is FULL and name.startswith(("bad_card", "card_copy", "card_rename", "name_", "stress", "signs",
-                                                     "options_", "trap_lost", "area_")):
+                                                     "ranking", "options_", "trap_lost", "area_")):
             c["sheet"] = LARGE
     return out
 

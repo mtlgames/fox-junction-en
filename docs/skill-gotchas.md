@@ -32,3 +32,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - emulator-qa.md §Text coverage: print calls carry their own row count; a string that wraps in English can lose its second row in one caller and not in another, so show a message from every place that prints it.
 - SKILL.md §Ground rules: stopping a tour script leaves its emu.py children running with the disc image open; stop the whole process tree by PID before building.
 - pipeline.md §Checks: a yes/no test must simulate the printer's cell wrap; joining wrapped lines and `rstrip()` silently dropped an explicit blank row.
+- emulator-qa.md §Visual QA: reviewers pass a sheet whose shot missed its screen (a menu instead of the delete prompt); list named shots that are blank or equal to another shot of their case, and look at the last shots of long routes yourself.
+- emulator-qa.md §Visual QA: codex reports 320x240 frames at 1:1 as "unreadable at sheet scale"; make sheets of full screens with --zoom 2 --cols 2 --max 2 from the start.

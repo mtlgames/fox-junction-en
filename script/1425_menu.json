@@ -2802,7 +2802,7 @@
   "ptr": [],
   "box": "ranking",
   "jp": "　　　クリア時間ランキング　＞　",
-  "en": "      Clear Time Ranking    ＞",
+  "en": "       Clear Time Ranking   ＞",
   "status": "done",
   "notes": ""
  },
@@ -2835,7 +2835,7 @@
   "ptr": [],
   "box": "ranking",
   "jp": "　順位　　熟練度　　　名前　　　",
-  "en": "  Rank  Skill       Name",
+  "en": "  Rank    Skill     Name",
   "status": "done",
   "notes": ""
  }
