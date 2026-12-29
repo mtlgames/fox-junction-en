@@ -10,6 +10,7 @@ hook does too.
    picture, compass pair, assembly patch, subtitle cue, credit card and wall copy is the intended one.
 4. Widths: the rows as built fit their boxes (docs/boxes.tsv, the skill's boxes.py).
 5. Japanese: the skill's jp_left.py finds nothing in the built EXE and overlays beyond script/jp_known.tsv."""
+import argparse
 import struct
 import subprocess
 import sys
@@ -376,7 +377,35 @@ def load_writes():
     return {name: romdiff.load_writes(ROOT / "build/writes" / f"{name}.txt") for name in insert.FILES}
 
 
-def main():
+def check_debug_off(old, new):
+    """Prove no debug warp, string viewer, or phase-5 marker build leaked into the built disc."""
+    problems = []
+    for addr in (0x800151A0, 0x800151D4, 0x80014F2C):  # boot intro/scroll/menu JALs that warp.lua patches in RAM
+        off = addr - 0x8000F800
+        if new[EXE][off:off + 4] != old[EXE][off:off + 4]:
+            problems.append(f"EXE {addr:#x} modified (debug boot/menu hook present)")
+    for tag, blob in ((EXE, new[EXE]), (DATA, new[DATA])):
+        for marker in (b"[exe_", b"[1425_", b"[1429_", b"[1430_"):
+            if marker in blob:
+                problems.append(f"{tag} contains marker text {marker!r}")
+    problems += check_writes(old, new, load_writes())
+    return problems
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--jp-only", action="store_true", help="run only the leftover-Japanese check on build/")
+    ap.add_argument("--debug-off", action="store_true", help="verify no debug hooks or markers exist in build/")
+    args = ap.parse_args(argv)
+    if args.jp_only:
+        problems = check_japanese(disc_files(BUILT))
+        print("\n".join(problems[:40]) or "jp_left ok")
+        return 1 if problems else 0
+    if args.debug_off:
+        old, new = disc_files(build.DISC), disc_files(BUILT)
+        problems = check_debug_off(old, new)
+        print("\n".join(problems[:40]) or "debug_off ok")
+        return 1 if problems else 0
     build.build(identity=False)
     old, new = disc_files(build.DISC), disc_files(BUILT)
     problems = check_disc(build.DISC, BUILT) + check_files(old, new, load_writes())

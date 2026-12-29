@@ -1768,7 +1768,7 @@
   "ptr": [],
   "box": "talk",
   "jp": "トライアルモードは、時間を競うゲ",
-  "en": "Trial Mode is a race against the clock. Visit two towers, then get to the goal. How much time can you shave off? You've got to make it through first, of course. Okay, good luck!",
+  "en": "Trial Mode is a race against the clock. Visit two towers, then get to the goal.[n]How much time can you shave off? You've got to make it through first, of course. Good luck!",
   "status": "done",
   "notes": "",
   "msg": "1425_0813c",
@@ -2791,7 +2791,7 @@
   "ptr": [],
   "box": "choice",
   "jp": "作らない",
-  "en": "Don't",
+  "en": "No",
   "status": "done",
   "notes": ""
  },
